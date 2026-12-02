@@ -13,6 +13,13 @@ from localization import bootstrap, reverse_localized, apply_memory, validate, m
 import pipeline
 
 class LocalizationTests(unittest.TestCase):
+    def test_native_gui_escape_markers_are_preserved(self):
+        validate('"\\e#Version "', '"\\e#Verze "')
+        with self.assertRaises(ValueError):
+            validate('"\\e#Version "', '"Verze "')
+        with self.assertRaises(ValueError):
+            validate('"\\e#Version "', '"\\e!Verze "')
+
     def test_translation_only_merge_preserves_new_logic(self):
         old='void enter(){header("Enter seed"); save("Save");}\n'
         cz='void enter(){header("Zadejte seed"); save("Ulozit");}\n'

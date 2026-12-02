@@ -1,0 +1,17 @@
+App(
+    appid="subghz_raw_edit",
+    name="Editor Sub-GHz RAW",
+    apptype=FlipperAppType.EXTERNAL,
+    targets=["f7"],
+    entry_point="subghz_raw_edit_app",
+    stack_size=3 * 1024,
+    requires=["gui", "storage", "dialogs"],
+    sources=["src/*.c"],
+    fap_category="Sub-GHz",
+    fap_author="Lechnio",
+    fap_weburl="https://github.com/Lechnio/SubGHz-RAW-Edit",
+    fap_version="2.0",
+    fap_icon="icon.png",
+    fap_icon_assets="icons",
+    fap_description="Otevre zaznam RAW .sub, najde skutecny signal v sumu a umozni sipkami vybrat zacatek a konec a ulozit orezany signal.",
+)

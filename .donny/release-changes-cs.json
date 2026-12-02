@@ -1,12 +1,12 @@
 [
-  "Donny Boy se svislýma očima nahrazuje delfína při emulaci, příjmu a čtení signálů i ve sdílených výsledkových a varovných obrázcích NFC, RFID, Sub-GHz, iButton a infraportu.",
-  "Devět nových portrétů pasu rozlišuje tři nálady a tři úrovně. Donnyho mají také obě animace zvýšení úrovně, úvodní průvodce, Bluetooth, U2F, DFU, reset PINu a odpojení USB.",
-  "Aktualizátor zobrazuje přesný nápis NAHRAVAM vedle Donnyho kapuce; průběh a stavové hlášky zůstávají čitelné.",
-  "Výchozí SD kolekci tvoří pouze 12 scén DONNY BOY / DARK SIGNAL včetně čtyř automobilových scén, celkem 320 snímků. Je přímo v aktualizačním balíčku a nevyžaduje ruční kopírování ani přepínání motivu.",
-  "Ze zdrojů a nového SD balíčku je odstraněno 38 původních složek animací. Před přípravou SD prostředků se čistí generovaný výstup, aby se staré animace nevracely při inkrementálním sestavení.",
-  "Staré systémové prostředky aktualizátor odstraňuje podle dosavadního instalačního manifestu. Ručně kopírované soubory mimo manifest se hromadně nemažou a nový výchozí manifest je nevybírá.",
-  "Vestavěný DONNY BOY DARK SIGNAL funguje bez SD i při chybě načtení. Donnyho mají také blokující a záložní animace; uložená nálada, zkušenosti a úroveň zůstávají zachované.",
-  "Nahrazené jsou i samostatné kopie obrázků přibalených aplikací HID, T5577, testu Sub-GHz a ukázky obrázků. Soubory cizích FAP aplikací mohou mít vlastní grafiku.",
-  "Web a README mají přehled změn, aktuální galerii dvanácti GIFů a nové náhledy emulace, příjmu a nálad. Kontrola distribučního balíčku odmítá původní animace navíc.",
-  "Základ zůstává Unleashed dev 53818b18 z 16. listopadu 2026, API 88.27. Tato verze nepřidává nový upstream ani nové rádiové protokoly; zachovává funkce z DONNY BOY CZ 1.0.5."
+  "Aktualizovaný základ Unleashed dev k 29. listopadu 2026, commit 789ec24e: 55 nových commitů proti předchozímu základu 53818b18. Stabilní release zůstává unlshd-095; API je nadále 88.27.",
+  "Přibalený Sub-GHz RAW Editor 2.0: otevření uloženého RAW přímo z nabídky Další, úpravy se SD pracovní kopií, kopírování, vkládání, historie vracení, dekódování a nalezení části signálu. Rozhraní editoru je přeložené.",
+  "Nová aplikace SIM800 pro externí GSM modul na GPIO UART: hovory, SMS, přijaté zprávy, kontakty, vzory zpráv, USSD, DTMF, zvuk, napájení a terminál AT. Český návod je rozdělen do 13 čitelných stránek.",
+  "Archiv má záložku Telefon pro kontakty SIM800. BadUSB může příkazem DUCKY_LANG zvolit rozložení klávesnice skriptu; opravené je i zpracování příkazů myši bez argumentů.",
+  "Sub-GHz přebírá úpravy FAAC FIX, Alutech AT4L/AT-4N, Stilmatic, KeeLoq HR a Security+ 1.0/2.0, kontrolu součtu Feron a další opravy dekódování a ukládání parametrů. Technické názvy protokolů a datové klíče se nepřekládají.",
+  "Nastavení rádia a signálu Sub-GHz jsou nyní zásuvné .fal moduly načítané jen při otevření příslušné obrazovky. Zachované jsou naše české texty i nové kontroly kompatibility modulů.",
+  "Opravy souběžného přístupu k historii Sub-GHz, dlouhých názvů souborů, kurzoru a dlouhých textů, callbacků GPS a sítě, BLE HID, RFID Gallagher/EM4305 a NFC Texkom.",
+  "JavaScript přidává usbdisk.createImage(path, size) a opravu zjištění externího CC1101. Správa paměti bezpečněji řeší realloc a kontroluje přetečení calloc.",
+  "Ručně přeloženo 350 textových výskytů v nových a změněných obrazovkách; zachované existující překlady a jejich paměť. Kontrola zachovává formátovací parametry, AT příkazy a nativní značky formátování displeje.",
+  "Zachovaný motiv DONNY BOY, nápis NAHRAVAM, portréty nálad a úrovní, vestavěná záloha a výchozí kolekce 12 animací. Původní kolekce delfína se nevrací. Build, GitHub Actions ani release v této přípravě nebyly spuštěné."
 ]

@@ -8,7 +8,7 @@ import time
 
 TOKEN = re.compile(r'//[^\n]*|/\*[\s\S]*?\*/|"(?:\\.|[^"\\])*"|\'(?:\\.|[^\'\\])*\'|[A-Za-z_]\w*|\d+|[^\s]', re.M)
 FORMAT = re.compile(r'%(?:\d+\$)?[-+ #0]*(?:\d+|\*)?(?:\.(?:\d+|\*))?(?:hh|ll|[hljztL])?[diouxXfFeEgGaAcspn%]')
-ESCAPE = re.compile(r'\\(?:[abfnrtv\\\"\'?]|[0-7]{1,3}|x[0-9a-fA-F]+)')
+ESCAPE = re.compile(r'\\(?:[abefnrtv\\\"\'?]|[0-7]{1,3}|x[0-9a-fA-F]+)')
 SOURCE_EXT = {'.c', '.h', '.cpp', '.hpp', '.cc', '.js', '.fam'}
 
 
@@ -84,6 +84,8 @@ def validate(source, target, limit=None):
         raise ValueError('Zmenene formatovaci parametry')
     if ESCAPE.findall(source) != ESCAPE.findall(target):
         raise ValueError('Zmenene ridici sekvence')
+    if re.findall(r'\\e[#*!]', source) != re.findall(r'\\e[#*!]', target):
+        raise ValueError('Zmenene formatovani displeje')
     # Reject unknown C escapes rather than silently accepting implementation-defined syntax.
     for text in (source, target):
         body = ESCAPE.sub('', text[1:-1])

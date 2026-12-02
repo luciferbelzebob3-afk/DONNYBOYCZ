@@ -1,0 +1,38 @@
+App(
+    appid="sim800",
+    name="SIM800",
+    apptype=FlipperAppType.EXTERNAL,
+    targets=["f7"],
+    entry_point="sim800_app",
+    requires=[
+        "gui",
+        "storage",
+        "dialogs",
+        "notification",
+        "power",
+    ],
+    stack_size=4 * 1024,
+    fap_icon="icon.png",
+    fap_icon_assets="icons",
+    fap_icon_assets_symbol="sim800",
+    fap_category="GPIO",
+    fap_author="@xMasterX",
+    fap_description="Ovlada GSM modul SIM800 pres GPIO UART: odchozi i prichozi hovory, "
+    "odesilani SMS, telefonni seznam a vzory zprav. Z jednoho mista ovlada "
+    "sit, prijate SMS, USSD, DTMF, zvuk a napajeni modulu",
+    fap_version="1.0",
+    fap_exclude_libs=["gcc"],
+    sources=[
+        "*.c",
+        "!plugins/*.c",
+    ],
+)
+
+App(
+    appid="sim800_sms_plugin",
+    apptype=FlipperAppType.PLUGIN,
+    entry_point="sim800_sms_plugin_ep",
+    requires=["sim800"],
+    sources=["plugins/sim800_sms_plugin.c"],
+    fal_embedded=True,
+)

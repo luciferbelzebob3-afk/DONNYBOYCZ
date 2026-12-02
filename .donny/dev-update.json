@@ -1,26 +1,22 @@
 {
-  "upstream_sha": "53818b18f63e105baaf37ed8eac9a7def58ec8b1",
-  "previous_upstream_sha": "2f62b3ab5d767c41e09ab17c6b5fbd175c8c4c85",
-  "fork_base_sha": "e07f0d6da79ad791b2677f06ca0a63617f0707b8",
-  "source_version": "1.0.5",
+  "upstream_sha": "789ec24e18b20f4bba9fd0873ce5f668b832bcb0",
+  "previous_upstream_sha": "53818b18f63e105baaf37ed8eac9a7def58ec8b1",
+  "fork_base_sha": "020e00add3a744e5a72ca58281856311d64f560c",
+  "source_version": "1.0.7",
   "api": "88.27",
-  "date": "2026-11-16",
-  "status": "release_candidate_prepared",
+  "date": "2026-12-02",
+  "status": "translated_sources_prepared",
   "firmware_build": false,
   "github_actions_started": false,
   "release_published": false,
   "physical_device_test": false,
-  "animations": {
-    "collections": 12,
-    "total_frames": 320,
-    "eye_frames_reviewed": 192,
-    "blink_timing": "original"
-  },
+  "translations": 350,
+  "sim800_help_pages": 13,
   "checks": {
-    "python_tests": 35,
-    "animation_metadata": "passed",
+    "python_tests": 49,
     "native_font_widths": "passed",
-    "translation_format_parameters": "checked",
+    "translation_format_parameters": "passed",
+    "modem_wire_tokens": "passed",
     "git_diff_check": "passed"
   }
 }

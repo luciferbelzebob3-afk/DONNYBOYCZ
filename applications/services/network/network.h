@@ -130,11 +130,11 @@ static inline const char* network_error_to_string(NetworkError error) {
     case NetworkErrorTimeout:
         return "Casovy limit";
     case NetworkErrorConnectionRefused:
-        return "Connection refused";
+        return "Spojeni odmitnuto";
     case NetworkErrorNetworkUnreachable:
         return "Sit neni dostupna";
     case NetworkErrorHostUnreachable:
-        return "Host unreachable";
+        return "Host nedostupny";
     case NetworkErrorInvalidConnection:
         return "Neplatne spojeni";
     case NetworkErrorNotConnected:
@@ -144,7 +144,7 @@ static inline const char* network_error_to_string(NetworkError error) {
     case NetworkErrorReceiveFailed:
         return "Prijem selhal";
     case NetworkErrorMaxConnections:
-        return "Too many connections";
+        return "Prilis mnoho spojeni";
     case NetworkErrorInvalidProtocol:
         return "Neplatny protokol";
     case NetworkErrorInternal:
@@ -275,6 +275,11 @@ bool network_websocket_send(
     bool binary);
 
 /** Set the network event callback
+ *
+ * Once this returns, the callback that was set before is not running and will not be
+ * called again, so its context can be freed. To give that guarantee it waits for an event
+ * that is being delivered: do not call it while holding a lock the callback takes. Calling
+ * it from inside the callback is fine.
  *
  * @param      network   Network instance
  * @param      callback  NetworkEventCallback

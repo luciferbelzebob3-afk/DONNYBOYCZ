@@ -28230,5 +28230,3701 @@
     "translation": "\"Cert:%06lX zbyva %u\\r\\n\"",
     "context": "& & ( instance - > cert_cnt < NICE_O_CERT_SENDS ) ) { furi_string_cat_printf ( output , <TEXT> , instance - > cert , NICE_O_CERT_SENDS -",
     "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c4e382803910aa12b9dbaa106be5fa58445ea9c5a79c2d64ba5931ee19deec41",
+    "path": "applications/debug/lfrfid_debug/views/lfrfid_debug_view_tune.c",
+    "source": "\"Fine\"",
+    "translation": "\"Jemne\"",
+    "context": "; } canvas_draw_str_aligned ( canvas , 128 - 2 , 2 , AlignRight , AlignTop , <TEXT> ) ; canvas_set_color ( canvas , ColorBlack )",
+    "origin": "existing"
+  },
+  {
+    "id": "3499a3250dfc859232014161d9773eca9e56a06be502fe1e47d6e2c31a79eadf",
+    "path": "applications/debug/loader_chaining_a/loader_chaining_a.c",
+    "source": "\"Hello to you from the future\"",
+    "translation": "\"Pozdrav z budoucnosti\"",
+    "context": ", LoaderDeferredLaunchFlagGui ) ; loader_enqueue_launch ( app - > loader , furi_string_get_cstr ( self_path ) , <TEXT> , LoaderDeferredLaunchFlagGui ) ; break ; case LoaderChainingASubmenuLaunchNonexistentSilent",
+    "origin": "existing"
+  },
+  {
+    "id": "b152078bed187cb52f0f3a8b2dd34a24da1410cae500601921330f8940b8cb19",
+    "path": "applications/debug/loader_chaining_a/loader_chaining_a.c",
+    "source": "\"Hello to you from the future\"",
+    "translation": "\"Pozdrav z budoucnosti\"",
+    "context": ", LoaderDeferredLaunchFlagGui ) ; loader_enqueue_launch ( app - > loader , furi_string_get_cstr ( self_path ) , <TEXT> , LoaderDeferredLaunchFlagGui ) ; break ; } furi_string_free",
+    "origin": "existing"
+  },
+  {
+    "id": "cb212cd7b643bc0793cb78d11c3f55f2b24cc13168569f1cda690ddf499d3ec1",
+    "path": "applications/debug/subghz_test/scenes/subghz_test_scene_about.c",
+    "source": "\"This application is designed\\nto test the functionality of the\\nbuilt-in CC1101 module.\\n\\n\"",
+    "translation": "\"Tato aplikace slouzi\\nk otestovani vestaveneho\\nmodulu CC1101.\\n\\n\"",
+    "context": "SUBGHZ_TEST_GITHUB ) ; furi_string_cat_printf ( temp_str , , ) ; furi_string_cat_printf ( temp_str , <TEXT> ) ; widget_add_text_box_element ( app - > widget",
+    "origin": "existing"
+  },
+  {
+    "id": "498bc05021bfcd4947835dd496c8637120429a73e8bc1be9d296fc89fbc77cf9",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Info\"",
+    "translation": "\"Informace\"",
+    "context": ", , ArchiveBrowserEventFileMenuRun ) ; archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuInfo ) ; if ( archive_file_type_is_showable (",
+    "origin": "existing"
+  },
+  {
+    "id": "f6122f5dd92efe684a10f3469fa7d72818d6abad557c0f364ac4642ce20f12ae",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Info\"",
+    "translation": "\"Informace\"",
+    "context": ", item_pin , ArchiveBrowserEventFileMenuPin ) ; archive_menu_add_item ( menu_array_push_raw ( model - > context_menu ) , <TEXT> , ArchiveBrowserEventFileMenuInfo ) ; if ( archive_file_type_is_showable (",
+    "origin": "existing"
+  },
+  {
+    "id": "afc175237c8d3c4cd488c3be9b4c5e559bb3e7f9ebea3783d60f944fec8c0df4",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_enter_password.c",
+    "source": "\"Enter the password in hex\"",
+    "translation": "\"Zadej heslo v sestnactkove soustave\"",
+    "context": ", T5577_DICT_PATH ) ; } keys_dict_free ( dict ) ; } byte_input_set_header_text ( byte_input , <TEXT> ) ; byte_input_set_result_callback ( byte_input , lfrfid_text_input_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "158e366badae1e43e133c63c09e64fd057090aabf3126930b9482969ffc103b9",
+    "path": "applications/main/lfrfid/scenes/lfrfid_scene_write_and_set_pass.c",
+    "source": "\"A tag is there, but\\nnot one this can read\\nblock by block. Wipe\\nit first, or clear\\nits password.\"",
+    "translation": "\"Cip je pritomen,\\nale nelze ho cist\\npo blocich. Nejdriv\\nho vymaz nebo smaz\\njeho heslo.\"",
+    "context": ", , , & sequence_blink_start_yellow } , { LFRFIDWorkerWriteCannotRead , LfRfidEventWriteCannotRead , , <TEXT> , & sequence_blink_start_red } , { LFRFIDWorkerWriteAlreadyProtected ,",
+    "origin": "existing"
+  },
+  {
+    "id": "d9ef5e9851f7b7f13e44af2183504f9471e7556254f73a20af2c6c4b5fff3117",
+    "path": "applications/main/lfrfid/views/lfrfid_view_read.c",
+    "source": "\"Reading\"",
+    "translation": "\"Cteni\"",
+    "context": "i ] ) ; } } else { canvas_draw_str ( canvas , 72 , 16 , <TEXT> ) ; if ( model - > read_mode",
+    "origin": "existing"
+  },
+  {
+    "id": "b541e59a46f3bb925363cd77728270d43b51e2854e9281de27488859a198b1ba",
+    "path": "applications/main/nfc/helpers/nfc_key_dict.c",
+    "source": "\"MIFARE Classic Keys\"",
+    "translation": "\"Klice MIFARE Classic\"",
+    "context": "const NfcKeyDict nfc_key_dicts [ NfcKeyDictTypeNum ] = { [ NfcKeyDictTypeMfClassic ] = { . title = <TEXT> , . system_path = NFC_APP_MF_CLASSIC_DICT_SYSTEM_PATH , . user_path",
+    "origin": "existing"
+  },
+  {
+    "id": "93aa3bbe9d3497708f9425a1998e15a2baa9c65a332d6f8b9f2be898d92317d0",
+    "path": "applications/main/nfc/helpers/nfc_key_dict.c",
+    "source": "\"MIFARE Plus Keys\"",
+    "translation": "\"Klice MIFARE Plus\"",
+    "context": "= sizeof ( MfClassicKey ) , } , [ NfcKeyDictTypeMfPlus ] = { . title = <TEXT> , . system_path = NFC_APP_MF_PLUS_DICT_SYSTEM_PATH , . user_path",
+    "origin": "existing"
+  },
+  {
+    "id": "66cd8f3caea31b9200ea14da04744fc491faf9ca0219dadf444f4807b9f43982",
+    "path": "applications/main/nfc/helpers/nfc_key_dict.c",
+    "source": "\"MIFARE Ultralight C Keys\"",
+    "translation": "\"Klice MIFARE UL C\"",
+    "context": "= sizeof ( MfPlusKey ) , } , [ NfcKeyDictTypeMfUltralightC ] = { . title = <TEXT> , . system_path = NFC_APP_MF_ULTRALIGHT_C_DICT_SYSTEM_PATH , . user_path",
+    "origin": "existing"
+  },
+  {
+    "id": "e40621e85e23e4edf098b9fdb15512f4fa86f2df1a49525be2f4b0d6881c03a7",
+    "path": "applications/main/nfc/helpers/nfc_key_dict.c",
+    "source": "\"MIFARE UL AES Keys\"",
+    "translation": "\"Klice MIFARE UL AES\"",
+    "context": "= sizeof ( MfUltralightC3DesAuthKey ) , } , [ NfcKeyDictTypeMfUltralightAes ] = { . title = <TEXT> , . system_path = NFC_APP_MF_ULTRALIGHT_AES_DICT_SYSTEM_PATH , . user_path",
+    "origin": "existing"
+  },
+  {
+    "id": "aefe9126435d7278474bd0666e72fe5102472cea26622210739f417fd0309c8f",
+    "path": "applications/main/nfc/plugins/supported_cards/aic.c",
+    "source": "\"Decrypted serial number:\\n%02d%02d%02d%02d%02d%02d\\n\"",
+    "translation": "\"Desifrovane seriove cislo:\\n%02d%02d%02d%02d%02d%02d\\n\"",
+    "context": "n ] ] [ decrypted [ n ] ] ; } } furi_string_cat_printf ( parsed_data , <TEXT> , decrypted [ 0 ] , decrypted [",
+    "origin": "existing"
+  },
+  {
+    "id": "597472c6387f519a8095b1a79c1b40a892bd6e60c0a5c403c7375ad0b05b66d7",
+    "path": "applications/main/nfc/plugins/supported_cards/banapass.c",
+    "source": "\"\\nValue: %08lX\"",
+    "translation": "\"\\nHodnota: %08lX\"",
+    "context": "& value , & addr ) ; if ( value_found ) { furi_string_cat_printf ( parsed_data , <TEXT> , value ) ; } else { furi_string_cat_str",
+    "origin": "existing"
+  },
+  {
+    "id": "a69e6f35d30067de555f92edce5d68efb81f447eedde2b11696096f65f98a7be",
+    "path": "applications/main/nfc/plugins/supported_cards/banapass.c",
+    "source": "\"\\nChecksum:\\n\"",
+    "translation": "\"\\nKontrolni soucet:\\n\"",
+    "context": "( parsed_data , , magic_bytes [ i ] ) ; } furi_string_cat_str ( parsed_data , <TEXT> ) ; for ( int i = 0",
+    "origin": "existing"
+  },
+  {
+    "id": "bff29c557a4128a127884c3232cbeb0d768e2b65cb5e420b204aeddada44b498",
+    "path": "applications/main/nfc/plugins/supported_cards/clipper.c",
+    "source": "\"Never\"",
+    "translation": "\"Nikdy\"",
+    "context": "parsed_data , , , info . last_updated_tm_1900 ) ; else furi_string_cat_str ( parsed_data , <TEXT> ) ; furi_string_cat_printf ( parsed_data ,",
+    "origin": "existing"
+  },
+  {
+    "id": "070a576473dfdc867873dcb4ec37ed6790d47e8c12ddeec3fac59cef318bc243",
+    "path": "applications/main/nfc/plugins/supported_cards/hworld.c",
+    "source": "\"VIP card\"",
+    "translation": "\"VIP karta\"",
+    "context": "; furi_string_cat_printf ( parsed_data , ) ; furi_string_cat_printf ( parsed_data , , is_hworld_vip ? <TEXT> : ) ; furi_string_cat_printf ( parsed_data ,",
+    "origin": "existing"
+  },
+  {
+    "id": "81ffc92a61cdee725b21e7dd9617ac82633b2a184d9ed85922709c7dbe29428a",
+    "path": "applications/main/nfc/plugins/supported_cards/hworld.c",
+    "source": "\"Standard room key\"",
+    "translation": "\"Standardni klic pokoje\"",
+    "context": "( parsed_data , ) ; furi_string_cat_printf ( parsed_data , , is_hworld_vip ? : <TEXT> ) ; furi_string_cat_printf ( parsed_data , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "cb1aa6f031d6c99cf9bc665c6f9ee8deac3d09de3f302c86f9f8b21207e5a002",
+    "path": "applications/main/nfc/plugins/supported_cards/hworld.c",
+    "source": "\"Room Num: %u%02u\\n\"",
+    "translation": "\"Cislo pokoje: %u%02u\\n\"",
+    "context": "( parsed_data , , is_hworld_vip ? : ) ; furi_string_cat_printf ( parsed_data , <TEXT> , room_floor , room_num ) ; furi_string_cat_printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "18fa160d6f448140539071ce1196888d406f30967a64e2b64374c96729767673",
+    "path": "applications/main/nfc/plugins/supported_cards/hworld.c",
+    "source": "\"Check-in Date: \\n%04u-%02d-%02d\\n%02d:%02d:00\\n\"",
+    "translation": "\"Datum prijezdu: \\n%04u-%02d-%02d\\n%02d:%02d:00\\n\"",
+    "context": "; furi_string_cat_printf ( parsed_data , , room_floor , room_num ) ; furi_string_cat_printf ( parsed_data , <TEXT> , check_in_year , check_in_month , check_in_day , check_in_hour",
+    "origin": "existing"
+  },
+  {
+    "id": "26470a0c3660c451068bdaaa89248a1968dfa1a933cbf86e12780f4ff00f26d7",
+    "path": "applications/main/nfc/plugins/supported_cards/hworld.c",
+    "source": "\"Expiration Date: \\n%04u-%02d-%02d\\n%02d:%02d:00\"",
+    "translation": "\"Platnost do: \\n%04u-%02d-%02d\\n%02d:%02d:00\"",
+    "context": ", check_in_year , check_in_month , check_in_day , check_in_hour , check_in_minute ) ; furi_string_cat_printf ( parsed_data , <TEXT> , expire_year , expire_month , expire_day , expire_hour",
+    "origin": "existing"
+  },
+  {
+    "id": "6a090c73e0e4f041a05a2f3cb62916f90a0a0a27a2e264beaf53fb3855687d87",
+    "path": "applications/main/nfc/plugins/supported_cards/microel.c",
+    "source": "\"\\nCurrent Credit: %d.%02d E \\n\"",
+    "translation": "\"\\nAktualni kredit: %d.%02d E \\n\"",
+    "context": "; } if ( mf_classic_parser_block_has_data ( data , 4 ) ) { furi_string_cat_printf ( parsed_data , <TEXT> , balance / 100 , balance % 100",
+    "origin": "existing"
+  },
+  {
+    "id": "71fa42e03a01c2a353d8bd4f2bcb6e9c4693cbcf99ce74a7b285514e9e7e60b7",
+    "path": "applications/main/nfc/plugins/supported_cards/microel.c",
+    "source": "\"Previous Credit: %d.%02d E \\n\"",
+    "translation": "\"Predchozi kredit: %d.%02d E \\n\"",
+    "context": "; } if ( mf_classic_parser_block_has_data ( data , 5 ) ) { furi_string_cat_printf ( parsed_data , <TEXT> , previous_balance / 100 , previous_balance % 100",
+    "origin": "existing"
+  },
+  {
+    "id": "ee8fdd8ad1f8cb53daba74e8714e603a9bdb7dfcace3ec0cfb7c6b43c50b5fe9",
+    "path": "applications/main/nfc/plugins/supported_cards/mizip.c",
+    "source": "\"\\nCurrent Credit: %d.%02d E \\n\"",
+    "translation": "\"\\nAktualni kredit: %d.%02d E \\n\"",
+    "context": "uid [ i ] ) ; } if ( credit_read ) { furi_string_cat_printf ( parsed_data , <TEXT> , balance / 100 , balance % 100",
+    "origin": "existing"
+  },
+  {
+    "id": "cc466476a7f10ed840805e43b49f9400e719f83f7902c0b8b939c51ece11a3e0",
+    "path": "applications/main/nfc/plugins/supported_cards/mizip.c",
+    "source": "\"Previous Credit: %d.%02d E \\n\"",
+    "translation": "\"Predchozi kredit: %d.%02d E \\n\"",
+    "context": "( parsed_data , ) ; } if ( previous_credit_read ) { furi_string_cat_printf ( parsed_data , <TEXT> , previous_balance / 100 , previous_balance % 100",
+    "origin": "existing"
+  },
+  {
+    "id": "b27f838b30445cfc086f7faece15e78648687a5f569d6d900452125b62bcfa69",
+    "path": "applications/main/nfc/plugins/supported_cards/mykey.c",
+    "source": "\"Serial#: %08lX\\n\"",
+    "translation": "\"Seriove cislo: %08lX\\n\"",
+    "context": "return true ; } bool is_blank = mykey_is_blank ( data ) ; furi_string_cat_printf ( parsed_data , <TEXT> , ( uint32_t ) __bswap32 ( data -",
+    "origin": "existing"
+  },
+  {
+    "id": "460e7c8be0f64f605bf3eb2a0a6e1fbf0d137b1396c3ea822edff4c91eb540e7",
+    "path": "applications/main/nfc/plugins/supported_cards/mykey.c",
+    "source": "\"Prod. date: %02X/%02X/%04X\\n\"",
+    "translation": "\"Datum vyroby: %02X/%02X/%04X\\n\"",
+    "context": "__bswap32 ( data - > blocks [ 7 ] ) ) ; furi_string_cat_printf ( parsed_data , <TEXT> , mfg_day , mfg_month , mfg_year ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "a46613cfb61cdd64c133ae118ea13e0b06e0b165cde72c950a10109cfff07beb",
+    "path": "applications/main/nfc/plugins/supported_cards/mykey.c",
+    "source": "\"maybe\"",
+    "translation": "\"mozna\"",
+    "context": ": ) ; furi_string_cat_printf ( parsed_data , , mykey_has_lockid ( data ) ? <TEXT> : ) ; if ( ! is_blank",
+    "origin": "existing"
+  },
+  {
+    "id": "e2c47567eda7a1ab27c0b9c17832392bead1966cc8e34fd20a6318206e688e64",
+    "path": "applications/main/nfc/plugins/supported_cards/mykey.c",
+    "source": "\"no\"",
+    "translation": "\"ne\"",
+    "context": ") ; furi_string_cat_printf ( parsed_data , , mykey_has_lockid ( data ) ? : <TEXT> ) ; if ( ! is_blank ) {",
+    "origin": "existing"
+  },
+  {
+    "id": "3e79e0146d32b681d8bfb97205811c4e4a5e6eeb30eeea4012a621efe2c2e0b6",
+    "path": "applications/main/nfc/plugins/supported_cards/mykey.c",
+    "source": "\"\\nOp. count: %zu\\n\"",
+    "translation": "\"\\nPocet operaci: %zu\\n\"",
+    "context": "? : ) ; if ( ! is_blank ) { furi_string_cat_printf ( parsed_data , <TEXT> , ( size_t ) __bswap32 ( data -",
+    "origin": "existing"
+  },
+  {
+    "id": "690ea682e1a662b0c18e6b87a7dbe490364bd6244b330b1d06331c92caefa811",
+    "path": "applications/main/nfc/plugins/supported_cards/opal.c",
+    "source": "\" at \"",
+    "translation": "\" v \"",
+    "context": ") , ) ; furi_string_cat ( parsed_data , timestamp_str ) ; furi_string_cat ( parsed_data , <TEXT> ) ; locale_format_time ( timestamp_str , & timestamp",
+    "origin": "existing"
+  },
+  {
+    "id": "44101f0b44d24a422fda93d37724c9b31dc6786d3059736dcd4be83cf02c8745",
+    "path": "applications/main/nfc/plugins/supported_cards/opal.c",
+    "source": "\"\\nWeekly journeys: %hhu, Txn #%hu\\n\"",
+    "translation": "\"\\nJizdy v tydnu: %hhu, transakce #%hu\\n\"",
+    "context": "furi_string_cat ( parsed_data , timestamp_str ) ; furi_string_free ( timestamp_str ) ; furi_string_cat_printf ( parsed_data , <TEXT> , opal_file - > weekly_journeys , opal_file -",
+    "origin": "existing"
+  },
+  {
+    "id": "80dab1db4817083821a65bf012c5dbc150da1f47ce5556504c54eb1bac9bdbc3",
+    "path": "applications/main/nfc/plugins/supported_cards/opal.c",
+    "source": "\"Auto-topup enabled\\n\"",
+    "translation": "\"Automaticke dobijeni zapnuto\\n\"",
+    "context": "> txn_number ) ; if ( opal_file - > auto_topup ) { furi_string_cat_str ( parsed_data , <TEXT> ) ; } if ( opal_file - >",
+    "origin": "existing"
+  },
+  {
+    "id": "9ecbda79fea7c3f3545366bb7fc88a52a2480c560e50ae4778a4cc18157eb92a",
+    "path": "applications/main/nfc/plugins/supported_cards/opal.c",
+    "source": "\"Card blocked\\n\"",
+    "translation": "\"Karta blokovana\\n\"",
+    "context": ") ; } if ( opal_file - > blocked ) { furi_string_cat_str ( parsed_data , <TEXT> ) ; } parsed = true ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "f2f144a4e8159fec539b0f61253a4636505ec4b61b6df51d9c6ecfd927a1f95f",
+    "path": "applications/main/nfc/plugins/supported_cards/plantain.c",
+    "source": "\"\\nNumber: %s\\nBalance: %ld RUB\\nMetro Trips: %d\\nGround Trips: %d\\nLast Trip: %02d.%02d.%04d %02d:%02d\"",
+    "translation": "\"\\nCislo: %s\\nZustatek: %ld RUB\\nJizdy metrem: %d\\nPozemni jizdy: %d\\nPosledni jizda: %02d.%02d.%04d %02d:%02d\"",
+    "context": "PlantainData * purse ) { furi_string_printf ( parsed_data , ) ; furi_string_cat_printf ( parsed_data , <TEXT> , furi_string_get_cstr ( purse - > card_number_str )",
+    "origin": "existing"
+  },
+  {
+    "id": "50446bd4ba8fe9b8ad0ed62bc3d33a7e907dd36401f05ef0a5728311feb84ff3",
+    "path": "applications/main/nfc/plugins/supported_cards/plantain.c",
+    "source": "\"Type:> 2 rides (Sat.-Mon.\"",
+    "translation": "\"Typ:> 2 jizdy (so-po)\"",
+    "context": "( parsed_data , ) ; break ; case 0 x36 : furi_string_cat_printf ( parsed_data , <TEXT> ) ; break ; default : furi_string_cat_printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "2afeb60a22f7afb9c125f3deb8a4d576233132cd2d56858ab820bd088f38f3fa",
+    "path": "applications/main/nfc/plugins/supported_cards/saflok.c",
+    "source": "\"weekdays\"",
+    "translation": "\"pracovni dny\"",
+    "context": "; } } if ( restricted_weekday = = 0 b01111100 ) { furi_string_printf ( restricted_weekday_string , <TEXT> ) ; } else if ( restricted_weekday =",
+    "origin": "existing"
+  },
+  {
+    "id": "a7af63e963338a7815f49996dfcdd294eba5ad5fac98492fd73f689106c0e39c",
+    "path": "applications/main/nfc/plugins/supported_cards/saflok.c",
+    "source": "\"weekends\"",
+    "translation": "\"vikendy\"",
+    "context": "; } else if ( restricted_weekday = = 0 b00000011 ) { furi_string_printf ( restricted_weekday_string , <TEXT> ) ; } else if ( restricted_weekday =",
+    "origin": "existing"
+  },
+  {
+    "id": "390b910686df6d61f2c7347b10cf537562ec30ffa57e3b16152331fc24ebc612",
+    "path": "applications/main/nfc/plugins/supported_cards/sk_tk.c",
+    "source": "\"Type: Unknown, 0x%02X\\n\"",
+    "translation": "\"Typ: neznamy, 0x%02X\\n\"",
+    "context": ": furi_string_cat_printf ( parsed_data , ) ; break ; default : furi_string_cat_printf ( parsed_data , <TEXT> , ticket - > first_ticket_marker ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "c8fae33b26454af5a23930a43e493bdb2f1fca83526d26d59715cf7e32e6584d",
+    "path": "applications/main/nfc/plugins/supported_cards/social_moscow.c",
+    "source": "\"Valid for: %02x/%02x %02x%02x\\n\"",
+    "translation": "\"Platnost: %02x/%02x %02x%02x\\n\"",
+    "context": "; } else { furi_string_cat ( parsed_data , ) ; } furi_string_cat_printf ( parsed_data , <TEXT> , month , year , data - >",
+    "origin": "existing"
+  },
+  {
+    "id": "9e72c8e3489bfde050f1396b4ca2db7afa9eeee6c69f00c36bef351fb481bdf8",
+    "path": "applications/main/nfc/plugins/supported_cards/trt.c",
+    "source": "\"Single-Use Ticket\\n\"",
+    "translation": "\"Jednorazovy listek\\n\"",
+    "context": "= balance % 100 ; furi_string_cat_printf ( parsed_data , ) ; furi_string_cat_printf ( parsed_data , <TEXT> ) ; furi_string_cat_printf ( parsed_data , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "0a5e33811535f41faa8afedd058463613954e1ddbe10f226313e0fc6f5046289",
+    "path": "applications/main/nfc/plugins/supported_cards/trt.c",
+    "source": "\"Balance: %u.%02u RMB\\n\"",
+    "translation": "\"Zustatek: %u.%02u RMB\\n\"",
+    "context": "parsed_data , ) ; furi_string_cat_printf ( parsed_data , ) ; furi_string_cat_printf ( parsed_data , <TEXT> , balance_yuan , balance_cent ) ; furi_string_cat_printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "4ebd6ce31d27e19893d66b5aca95a173b4516c8c4d5c377c8f4abdf5a213deba",
+    "path": "applications/main/nfc/plugins/supported_cards/trt.c",
+    "source": "\"Sale Date: \\n%04u-%02d-%02d %02d:%02d\"",
+    "translation": "\"Datum prodeje: \\n%04u-%02d-%02d %02d:%02d\"",
+    "context": "; furi_string_cat_printf ( parsed_data , , balance_yuan , balance_cent ) ; furi_string_cat_printf ( parsed_data , <TEXT> , sale_year , sale_month , sale_day , sale_hour",
+    "origin": "existing"
+  },
+  {
+    "id": "5a831d6b06b0be155a06ebec257cd0529a535de246db006ebd70da0354a27b63",
+    "path": "applications/main/nfc/plugins/supported_cards/umarsh.c",
+    "source": "\"\\nExpires: %s\"",
+    "translation": "\"\\nVyprsi: %s\"",
+    "context": ", refill_counter , balance_rub , balance_kop ) ; if ( is_expiry_datetime_valid ) furi_string_cat_printf ( parsed_data , <TEXT> , furi_string_get_cstr ( expiry_datetime_str ) ) ; if",
+    "origin": "existing"
+  },
+  {
+    "id": "8e4b811ecdc6c89607beb6661b4c51cb787d0adbd5ad7b98ab4c050c82bc3478",
+    "path": "applications/main/nfc/plugins/supported_cards/umarsh.c",
+    "source": "\"\\nValid to: %s\"",
+    "translation": "\"\\nPlatnost do: %s\"",
+    "context": ", furi_string_get_cstr ( expiry_datetime_str ) ) ; if ( is_valid_to_datetime_valid ) furi_string_cat_printf ( parsed_data , <TEXT> , furi_string_get_cstr ( valid_to_datetime_str ) ) ; if",
+    "origin": "existing"
+  },
+  {
+    "id": "eebde9be4284dee301f275eadd184b9560945abcfa80d7c46e9dca137298f21d",
+    "path": "applications/main/nfc/plugins/supported_cards/umarsh.c",
+    "source": "\"\\nLast refill: %s\"",
+    "translation": "\"\\nPosledni dobiti: %s\"",
+    "context": ", furi_string_get_cstr ( valid_to_datetime_str ) ) ; if ( is_last_refill_datetime_valid ) furi_string_cat_printf ( parsed_data , <TEXT> , furi_string_get_cstr ( last_refill_datetime_str ) ) ; furi_string_free",
+    "origin": "existing"
+  },
+  {
+    "id": "990b6a1b03ea11e2916ee287b4ee6e6c36ff4ce08c8abde789d6f65bcfda7dde",
+    "path": "applications/main/nfc/plugins/supported_cards/zolotaya_korona.c",
+    "source": "\"\\nLast refill amount: %lu.%02u RUR\\nRefill counter: %u\\nLast refill: %s at %s\\nRefill machine id: %u\"",
+    "translation": "\"\\nPosledni dobiti: %lu.%02u RUR\\nPocet dobiti: %u\\nDobito: %s v %s\\nID dobijeciho stroje: %u\"",
+    "context": ", region_number , balance_rub , balance_kop , prev_balance_rub , prev_balance_kop ) ; furi_string_cat_printf ( parsed_data , <TEXT> , last_refill_amount_rub , last_refill_amount_kop , refill_counter , furi_string_get_cstr",
+    "origin": "existing"
+  },
+  {
+    "id": "9e71a0e6980e6b7e058b0f60fd6d7624d009550eddfa8fafd03a39bbe1c3b9a8",
+    "path": "applications/main/nfc/plugins/supported_cards/zolotaya_korona.c",
+    "source": "\"\\nLast trip: %s at %s\\nTrack number: %u\\nValidator: %c%06lu\"",
+    "translation": "\"\\nPosledni jizda: %s v %s\\nCislo trasy: %u\\nValidator: %c%06lu\"",
+    "context": "( last_refill_date_str ) , furi_string_get_cstr ( last_refill_time_str ) , refill_machine_id ) ; furi_string_cat_printf ( parsed_data , <TEXT> , furi_string_get_cstr ( last_trip_date_str ) , furi_string_get_cstr (",
+    "origin": "existing"
+  },
+  {
+    "id": "851088c05b0e2705b57a34fe2ec51a2b206f040d94bf929ee0d0d9c999f33219",
+    "path": "applications/main/nfc/plugins/supported_cards/zolotaya_korona.c",
+    "source": "\"\\nStatus: %u\\nSequence num: %u\\nDiscount code: %u\"",
+    "translation": "\"\\nStav: %u\\nCislo sekvence: %u\\nKod slevy: %u\"",
+    "context": ", validator_id ) ; if ( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug ) ) { furi_string_cat_printf ( parsed_data , <TEXT> , status , sequence_number , discount_code ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "8d765b04a1a0f1230926393f176239d5316aa75ed1260814e348f71cd5606bcd",
+    "path": "applications/main/nfc/views/dict_attack.c",
+    "source": "\"Reuse key check for sector: %d\"",
+    "translation": "\"Overeni klice: sektor %d\"",
+    "context": "( m - > is_key_attack ) { snprintf ( draw_str , sizeof ( draw_str ) , <TEXT> , m - > key_attack_current_sector ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "ed866e744b5b8edf049bdb77e1f95d46a80a63b17a3354619e2c26c104cf6b78",
+    "path": "applications/main/subghz/plugins/add_manually/subghz_scene_set_key.c",
+    "source": "\"Enter KEY in hex\"",
+    "translation": "\"Zadejte klic HEX\"",
+    "context": "0 ) ; ByteInput * byte_input = subghz - > byte_input ; byte_input_set_header_text ( byte_input , <TEXT> ) ; byte_input_set_result_callback ( byte_input , subghz_scene_set_key_byte_input_callback ,",
+    "origin": "existing"
+  },
+  {
+    "id": "380fdbd80ee0a9f042e36e3bdf391363776ad45bd549d9bd9049205db59692a9",
+    "path": "applications/main/subghz/subghz_history.c",
+    "source": "\"   Memory is FULL\"",
+    "translation": "\"PAMET PLNA\"",
+    "context": ", type ) ) { if ( output ! = NULL ) furi_string_printf ( output , <TEXT> ) ; return true ; } if (",
+    "origin": "existing"
+  },
+  {
+    "id": "a2a75e496e0d7f1cd1a33433ddc33aa194db9c4294bcd1b241ec1513cf7c03b0",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"0 spl.\"",
+    "translation": "\"0 vz.\"",
+    "context": "0 ; model - > not_showing_samples = true ; furi_string_set ( model - > sample_write , <TEXT> ) ; furi_string_reset ( model - > file_name",
+    "origin": "existing"
+  },
+  {
+    "id": "a0a53a56a003feaf16b5246cbfe0303f9f8478d9efee6125056dd02e168fed09",
+    "path": "applications/main/subghz/views/subghz_read_raw.c",
+    "source": "\"0 spl.\"",
+    "translation": "\"0 vz.\"",
+    "context": "; furi_string_reset ( model - > file_name ) ; furi_string_set ( model - > sample_write , <TEXT> ) ; model - > raw_threshold_rssi = raw_threshold_rssi",
+    "origin": "existing"
+  },
+  {
+    "id": "9801034890d8d3a5a817ee3df4a9390c7434e38fca3afc1c22f9080189abf5ea",
+    "path": "applications/services/bt/bt_service/bt.c",
+    "source": "\"Radio stack doesn't support this app\"",
+    "translation": "\"Radiovy stack nepodporuje aplikaci\"",
+    "context": "bt - > current_profile ! = NULL ; } } else { bt_show_warning ( bt , <TEXT> ) ; if ( message - > result",
+    "origin": "existing"
+  },
+  {
+    "id": "23c17df025eb870657390a9a6590aac5e4394c26e7511a00b9ece14817ee611a",
+    "path": "applications/services/desktop/animations/animation_manager.c",
+    "source": "\"L1_Tv_128x47\"",
+    "translation": "\"DB_DarkSignal_128x51\"",
+    "context": "# include # include # include # define TAG # define HARDCODED_ANIMATION_NAME <TEXT> # define NO_SD_ANIMATION_NAME # define BAD_BATTERY_ANIMATION_NAME",
+    "origin": "existing"
+  },
+  {
+    "id": "7cda8f12efa32c3c351acfa9be6b68c798f66c6cd0bc0fecfb12ac14dd855f96",
+    "path": "applications/system/hid_app/views/hid_mouse_clicker.c",
+    "source": "\"%d clicks/s\"",
+    "translation": "\"%d kliku/s\"",
+    "context": "( model - > rate ) { snprintf ( label , sizeof ( label ) , <TEXT> , model - > rate ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "f24426567a6e94a642454e354a02e82af434be48517b6202920c5384ef1ab6ee",
+    "path": "applications/system/nice_o_code/nice_o_code.c",
+    "source": "\"Exit\"",
+    "translation": "\"Odejit\"",
+    "context": "NiceOSceneMenu : { static const char * items [ ] = { , , <TEXT> } ; for ( uint8_t i = 0",
+    "origin": "existing"
+  },
+  {
+    "id": "cd9dbc6c95d4d4b6b7dca579ecbeb45683439a1831e5a3f348c41d44b0cb118e",
+    "path": "applications/system/remote_analyzer/application.fam",
+    "source": "\"Remote Analyzer\"",
+    "translation": "\"Analyzator ovladacu\"",
+    "context": "App ( appid = , name = <TEXT> , apptype = FlipperAppType . EXTERNAL , targets",
+    "origin": "existing"
+  },
+  {
+    "id": "83756044ffb8cbaa77302701051a40b3bca585c340c61cee91d42f63b572be3c",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Exit\"",
+    "translation": "\"Konec\"",
+    "context": "static const char * const seed_menu [ ] = { , , , <TEXT> , } ; static void seed_draw_menu ( Canvas",
+    "origin": "existing"
+  },
+  {
+    "id": "324130bc518d0636870a62eed0604dd00f1da0b9e9f295960c616d7f2d31d510",
+    "path": "applications/system/seed_capturer/seed_capturer.c",
+    "source": "\"Reset\"",
+    "translation": "\"Resetovat\"",
+    "context": "canvas , ) ; elements_button_left ( canvas , app - > from_raw ? : <TEXT> ) ; break ; case SeedSceneWipeConfirm : elements_multiline_text_aligned",
+    "origin": "existing"
+  },
+  {
+    "id": "1d8413b3bdc6eb347bb714022f9582286adadf2a0ae1b4366263db75b328e66c",
+    "path": "applications/system/t5577/application.fam",
+    "source": "\"Read a T5577's blocks and save them, edit any block or compose its configuration, write a saved dump back, test which blocks take a write, wipe the tag or clear its password, and recover a password off the air by listening to a reader or cloner writing a tag\"",
+    "translation": "\"Cteni a zapis bloku T5577, uprava nastaveni a vypisu, test zapisu, vymazani cipu, sprava hesel a jejich zachyt pri praci s vlastni cteckou.\"",
+    "context": ", fap_category = , fap_author = , fap_version = , fap_description = <TEXT> , )",
+    "origin": "existing"
+  },
+  {
+    "id": "ffcbec245807655c798eb9617c6d32706d7ce8b50eceef1abbb06682bcbf76b4",
+    "path": "applications/system/t5577/scenes/scene_clear.c",
+    "source": "\"Last look\"",
+    "translation": "\"Kontrola\"",
+    "context": "attempt > = t5577_app_clear_attempts ( app ) ) { t5577_work_view_set_status ( app - > work_view , <TEXT> , app - > candidates ) ; app",
+    "origin": "existing"
+  },
+  {
+    "id": "208e6dc4ee7bd587050c6b87fef56d9384925c1b512c06c874d7f5719ed7b979",
+    "path": "applications/system/t5577/scenes/scene_edit_config.c",
+    "source": "\"Bit rate\"",
+    "translation": "\"Bitova rychlost\"",
+    "context": "; app - > config_item [ ConfigItemBitrate ] = variable_item_list_add ( app - > config_list , <TEXT> , COUNT_OF ( t5577_app_bitrates ) , t5577_app_scene_edit_config_change ,",
+    "origin": "existing"
+  },
+  {
+    "id": "7fa4d9bbea08fdc684f13f2dcab94cbf062416cfccfc925782c5f0f1412a99ca",
+    "path": "applications/system/t5577/scenes/scene_start.c",
+    "source": "\"Saved\"",
+    "translation": "\"Ulozene\"",
+    "context": ", StartIndexTest , t5577_app_scene_start_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , StartIndexSaved , t5577_app_scene_start_callback , app ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "5ca0f13dc78e31ed4994c4067d04485095ba75063ea8727d0951128c5fd9c046",
+    "path": "lib/ibutton/protocols/misc/protocol_metakom.c",
+    "source": "\"Invalid Metakom key:\\nodd parity in byte %zu\"",
+    "translation": "\"Neplatny klic Metakom:\\nlicha parita v bajtu %zu\"",
+    "context": "( data ) ; if ( odd_parity_byte > = 0 ) { furi_string_cat_printf ( result , <TEXT> , ( size_t ) odd_parity_byte ) ; }",
+    "origin": "existing"
+  },
+  {
+    "id": "044a03ad22b8c7c41e46cb6471dc2058005b7595673b1c243abb6beeca95ce0f",
+    "path": "lib/lfrfid/lfrfid_worker_modes.c",
+    "source": "\"Writing the key\"",
+    "translation": "\"Zapisuji klic\"",
+    "context": "block0 = data - > block [ 0 ] | LFRFID_T5577_PWD ; lfrfid_worker_t5577_doing ( worker , <TEXT> ) ; for ( uint8_t block = 1",
+    "origin": "existing"
+  },
+  {
+    "id": "3a82052b2670dff02a53d559f56db948b96e0c0120887883da43bafbc1023b76",
+    "path": "lib/lfrfid/lfrfid_worker_modes.c",
+    "source": "\"Storing pass\"",
+    "translation": "\"Ukladam heslo\"",
+    "context": "block [ block ] ) ) { return LFRFIDWorkerWriteKeyNotStored ; } } lfrfid_worker_t5577_doing ( worker , <TEXT> ) ; t5577_write_block ( 0 , LFRFID_T5577_PASSWORD_BLOCK ,",
+    "origin": "existing"
+  },
+  {
+    "id": "97319e94b1eb19ae2d73da3c6fc18ec91c14bd9409fc3a4705f72889555208ab",
+    "path": "lib/lfrfid/lfrfid_worker_modes.c",
+    "source": "\"Turning it on\"",
+    "translation": "\"Zapinam ochranu\"",
+    "context": "open , LFRFID_T5577_PASSWORD_BLOCK , password ) ) { return LFRFIDWorkerWritePasswordNotStored ; } lfrfid_worker_t5577_doing ( worker , <TEXT> ) ; t5577_write_block ( 0 , 0 ,",
+    "origin": "existing"
+  },
+  {
+    "id": "f30f38756c7e15d93e370f0fad2edd26a759b7036ff01bdde5b222cd8a232f8c",
+    "path": "lib/lfrfid/protocols/protocol_fdx_b.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Nezname\"",
+    "context": ", country_code , national_code , country_code , ( country_found ) ? furi_string_get_cstr ( country_full_name ) : <TEXT> ) ; float temperature ; if ( protocol_fdx_b_get_temp",
+    "origin": "existing"
+  },
+  {
+    "id": "cdca16fcf75f38e55e388960cbcae6a6b55d65c159afe8aec770577e7aa3fd47",
+    "path": "lib/lfrfid/protocols/protocol_fdx_b.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Nezname\"",
+    "context": ", country_code , national_code , country_code , ( country_found ) ? furi_string_get_cstr ( country_two_letter ) : <TEXT> ) ; float temperature ; if ( protocol_fdx_b_get_temp",
+    "origin": "existing"
+  },
+  {
+    "id": "a767b1d4353654a88a89b0f004f755430d67ffb5d9e85d109e1950561348c80c",
+    "path": "lib/lfrfid/protocols/protocol_hid_ex_generic.c",
+    "source": "\"Data: Unknown\"",
+    "translation": "\"Data: Neznama\"",
+    "context": ", FuriString * result ) { UNUSED ( protocol ) ; furi_string_set ( result , <TEXT> ) ; } const ProtocolBase protocol_hid_ex_generic = {",
+    "origin": "existing"
+  },
+  {
+    "id": "61740af6b80b128366a5f41617afd038f6ca4092da899c87733fc198d1eb5cdc",
+    "path": "lib/lfrfid/protocols/protocol_nexwatch.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Nezname\"",
+    "context": "type = m_idx < COUNT_OF ( magic_items ) ? magic_items [ m_idx ] . desc : <TEXT> ; if ( brief ) { furi_string_printf (",
+    "origin": "existing"
+  },
+  {
+    "id": "ddbf72442428a732c51bce4c85e851542f1dac545659290b733955807992d4bd",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"Internal\"",
+    "translation": "\"Interni\"",
+    "context": "h > # define RADIO_DEVICE_COUNT 2 const char * const radio_device_text [ RADIO_DEVICE_COUNT ] = { <TEXT> , , } ; const uint32_t radio_device_value",
+    "origin": "existing"
+  },
+  {
+    "id": "6028884cf3931688e4d17ac67c34b2c431def152e26ca2a5e289831d2568819c",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"External\"",
+    "translation": "\"Externi\"",
+    "context": "# define RADIO_DEVICE_COUNT 2 const char * const radio_device_text [ RADIO_DEVICE_COUNT ] = { , <TEXT> , } ; const uint32_t radio_device_value [ RADIO_DEVICE_COUNT",
+    "origin": "existing"
+  },
+  {
+    "id": "5bf9e60ff607adad7640bafa733369505c5ae664501528d77ac6858065000f93",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"OFF\"",
+    "translation": "\"Vypnuto\"",
+    "context": "} ; # define ON_OFF_COUNT 2 const char * const on_off_text [ ON_OFF_COUNT ] = { <TEXT> , , } ; # define DEBUG_P_COUNT",
+    "origin": "existing"
+  },
+  {
+    "id": "b295a13e7b37d8d29e4e8d1cdb6a42dad35cdbf5969da411e8f20a8c850fcf68",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"ON\"",
+    "translation": "\"Zapnuto\"",
+    "context": "# define ON_OFF_COUNT 2 const char * const on_off_text [ ON_OFF_COUNT ] = { , <TEXT> , } ; # define DEBUG_P_COUNT 2 const",
+    "origin": "existing"
+  },
+  {
+    "id": "51cfec8d7592e43d8ff1966b0e17c118fb6159f47d75252be25e67865bba5810",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP\"",
+    "context": "} ; # define DEBUG_P_COUNT 2 const char * const debug_pin_text [ DEBUG_P_COUNT ] = { <TEXT> , , } ; # define DEBUG_COUNTER_COUNT",
+    "origin": "existing"
+  },
+  {
+    "id": "b2e3d69077d484a739436569606cf4ad12b1be1d110a6a72a6355f89f35330ca",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"No\"",
+    "translation": "\"Ne\"",
+    "context": ", , , , , , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "3a257ffbf0946015cb6215e9ad82a52c838210f20bab5ee5943e6c3c7d3b8d2c",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"Preset\"",
+    "translation": "\"Predvolba\"",
+    "context": "} ; # define TX_POWER_COUNT 9 const char * const tx_power_text [ TX_POWER_COUNT ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "8f51bd971b5ea6ab942c5bfdaa5ab3f69bbbf0dce682519b6b38dc0d764823b1",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"Module\"",
+    "translation": "\"Modul\"",
+    "context": "SUBGHZ_DEVICE_CC1101_EXT_NAME ) ) value_count_device = 1 ; item = variable_item_list_add ( subghz - > variable_item_list , <TEXT> , value_count_device , subghz_scene_radio_settings_set_device , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "d43c8c4a8f44d870cb12090086ce605220ba718b9c302f6f97b2838a1a71f5b5",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"TX Power\"",
+    "translation": "\"Vykon vysilani\"",
+    "context": ", radio_device_text [ value_index ] ) ; item = variable_item_list_add ( subghz - > variable_item_list , <TEXT> , TX_POWER_COUNT , subghz_scene_radio_settings_set_tx_power , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "9b463b4e9f40d3bcbca5c517f19fd0ad341dcb7f44f0a625f22601c858f718cf",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"Protocol Names\"",
+    "translation": "\"Nazvy protokolu\"",
+    "context": "variable_item_set_current_value_text ( item , tx_power_text [ value_index ] ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , ON_OFF_COUNT , subghz_scene_receiver_config_set_timestamp_file_names , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "239121781b2705eeac0cab84808cbf38ae85d06ffff3ac9483e4c556ca9effc1",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"Counter Incr.\"",
+    "translation": "\"Krok pocitadla\"",
+    "context": "variable_item_set_current_value_text ( item , on_off_text [ value_index ] ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug ) ? DEBUG_COUNTER_COUNT :",
+    "origin": "existing"
+  },
+  {
+    "id": "d8f2316cc276e341f758547160edfd21c113abbbf5b7707670eed14ec722f278",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"Ext Amp & LEDs\"",
+    "translation": "\"Externi zesilovac a LED\"",
+    "context": ") ; if ( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug ) ) { item = variable_item_list_add ( variable_item_list , <TEXT> , ON_OFF_COUNT , subghz_scene_reciever_config_set_ext_amp_leds_control , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "a370ed61fee6e93b2ffcd1fa49f507abfb3aff3d94440ffadfbda65fb04bbc03",
+    "path": "applications/main/subghz/plugins/radio_settings/subghz_scene_radio_settings.c",
+    "source": "\"Debug Pin\"",
+    "translation": "\"Debug pin\"",
+    "context": "variable_item_set_current_value_text ( item , on_off_text [ value_index ] ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , DEBUG_P_COUNT , subghz_scene_receiver_config_set_debug_pin , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "430abc5b168553bf920a9b0b48d0ebfe832200ccd1a65d83b8192ee704e749ae",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"System\"",
+    "translation": "\"Systemovy\"",
+    "context": "; # define COUNTER_MODE_COUNT 8 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "de2ca8ebbe8120bccfba9fde74488a0c3d8e911818b38df2421c2539d1872e7b",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 1\"",
+    "translation": "\"Rezim 1\"",
+    "context": "define COUNTER_MODE_COUNT 8 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "9e57784991a8d4c138790e3d72be9009c4c00e4f541cb76d83c1e15b67566926",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 2\"",
+    "translation": "\"Rezim 2\"",
+    "context": "8 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "c0850a6ba9dc5e7dac0d776dd87c1e09b82a0a6193c79f4b0a0a4143db70be77",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 3\"",
+    "translation": "\"Rezim 3\"",
+    "context": "const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , <TEXT> , , , ,",
+    "origin": "existing"
+  },
+  {
+    "id": "3182431c14770202e6210cc33473421b1d1d0cbe464b8c03ced9b4244a6087b3",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 4\"",
+    "translation": "\"Rezim 4\"",
+    "context": "* const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , , <TEXT> , , , , }",
+    "origin": "existing"
+  },
+  {
+    "id": "47571be5cebef8453c52fe5de025984f8032943042bc941d51a685436e267776",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 5\"",
+    "translation": "\"Rezim 5\"",
+    "context": "counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , , , <TEXT> , , , } ; static",
+    "origin": "existing"
+  },
+  {
+    "id": "912e7a74cfc98e32af422a98c20c05bf0c54e3d936874c12c61fbb6c23d17282",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 6\"",
+    "translation": "\"Rezim 6\"",
+    "context": "COUNTER_MODE_COUNT ] = { , , , , , , <TEXT> , , } ; static const int32_t",
+    "origin": "existing"
+  },
+  {
+    "id": "57100041f6cde0bcf90b077c81af571ea6c52145039d6c796055747f41b59f28",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 7\"",
+    "translation": "\"Rezim 7\"",
+    "context": "= { , , , , , , , <TEXT> , } ; static const int32_t counter_mode_value [",
+    "origin": "existing"
+  },
+  {
+    "id": "91fe365e4ed70f953cc519af2b32666e374909bc3a234e39a55c169047ac867a",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"-bits counter in HEX\"",
+    "translation": "\"-bitovy citac v HEX\"",
+    "context": "; furi_string_cat_printf ( byte_input_text , , subghz_block_generic_global . cnt_length_bit ) ; furi_string_cat_str ( byte_input_text , <TEXT> ) ; ByteInput * byte_input = subghz -",
+    "origin": "existing"
+  },
+  {
+    "id": "5d9e18c2d6e872ec51266b6012d734aa5429c79ca906c2eb772b47852a8ec694",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"-bits button in HEX\"",
+    "translation": "\"-bitove tlacitko v HEX\"",
+    "context": "; furi_string_cat_printf ( byte_input_text , , subghz_block_generic_global . btn_length_bit ) ; furi_string_cat_str ( byte_input_text , <TEXT> ) ; ByteInput * byte_input = subghz -",
+    "origin": "existing"
+  },
+  {
+    "id": "39170bbf8b7355ee6a857ca6b57602954ffcf0702a62d02ae9bd42273c7f65bb",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Enter \"",
+    "translation": "\"Zadejte \"",
+    "context": ") ; flipper_format_free ( fff_data_file ) ; furi_record_close ( RECORD_STORAGE ) ; byte_input_text = furi_string_alloc_set_str ( <TEXT> ) ; bool counter_not_available = true ; bool",
+    "origin": "existing"
+  },
+  {
+    "id": "21d6841eb6d4238bbae05ee339b4c3e817525b8b23457d6ab157fbccde746979",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Counter Mode\"",
+    "translation": "\"Rezim citace\"",
+    "context": "; variable_item_list_set_enter_callback ( variable_item_list , subghz_scene_signal_settings_variable_item_list_enter_callback , subghz ) ; item = variable_item_list_add ( variable_item_list , <TEXT> , mode_count , subghz_scene_signal_settings_counter_mode_changed , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "918a0fcfb089df941daf4a0c02ca47c078c35c63147e6bbab1ca92efd7e372d2",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Not available\\nfor this\\nprotocol !\"",
+    "translation": "\"Pro tento\\nprotokol neni\\ndostupne!\"",
+    "context": "value_index ] ) ; variable_item_set_locked ( item , ( counter_mode = = 0 xff ) , <TEXT> ) ; SubGhzProtocolDecoderBase * decoder = subghz_txrx_get_decoder (",
+    "origin": "existing"
+  },
+  {
+    "id": "d002d6abc462b53e51d4e4f30da2c39ff9c23716bd1b1308b8ef758f40e249c7",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Edit Counter\"",
+    "translation": "\"Upravit citac\"",
+    "context": ") & counter16 ; cnt_byte_count = 2 ; } } item = variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "1aecf718a9881dd89ba7c4cbd0e5ec549a8cc3a6278297b4cb48ae4a7fec69fd",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Not available\\nfor this\\nprotocol !\"",
+    "translation": "\"Pro tento\\nprotokol neni\\ndostupne!\"",
+    "context": "item , furi_string_get_cstr ( tmp_text ) ) ; variable_item_set_locked ( item , ( counter_not_available ) , <TEXT> ) ; if ( ! subghz_block_generic_global . btn_is_available",
+    "origin": "existing"
+  },
+  {
+    "id": "17ca3e35c38045bffe787eeefcfd0fc187ca065a6eb19dd8abb6065b11ae02cd",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Edit Button\"",
+    "translation": "\"Upravit tlacitko\"",
+    "context": "btn_byte_ptr = ( uint8_t * ) & button ; } item = variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , subghz ) ;",
+    "origin": "existing"
+  },
+  {
+    "id": "5ae3ca4e5f71ef6a8f5b587bb62087a15d59027fe8af31a20b8ffe8b7d3f1686",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Not available\\nfor this\\nprotocol !\"",
+    "translation": "\"Pro tento\\nprotokol neni\\ndostupne!\"",
+    "context": "item , furi_string_get_cstr ( tmp_text ) ) ; variable_item_set_locked ( item , ( button_not_available ) , <TEXT> ) ; furi_assert ( cnt_byte_ptr ) ; furi_assert",
+    "origin": "existing"
+  },
+  {
+    "id": "0807daa8cbb66499c3ba58dcd77f526e3676c36be4d41b3f8887f1480fce6995",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"System\"",
+    "translation": "\"Systemovy\"",
+    "context": "; # define COUNTER_MODE_COUNT 11 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "204b75cbe0f50f69d61feca85649d72c4e5f060b83ec37d7d1c5ba0d62bdbd6e",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 1\"",
+    "translation": "\"Rezim 1\"",
+    "context": "define COUNTER_MODE_COUNT 11 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "2fad4eede449f892e8d6805da07431d0e6deb0c630a5e6e87a0bd41da834f0ce",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 2\"",
+    "translation": "\"Rezim 2\"",
+    "context": "11 static const char * const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8b0abe6e33e704722daf2d9a0856982cf8b3a8b5ffd6012c6eb703c169e8bf06",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 4\"",
+    "translation": "\"Rezim 4\"",
+    "context": "* const counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "165106fdd5042f05750728bf92156363658f12406d07d033290ac83c536e0d29",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 5\"",
+    "translation": "\"Rezim 5\"",
+    "context": "counter_mode_text [ COUNTER_MODE_COUNT ] = { , , , , , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "c895aca76f81eceb6a93d98b54b40421451b7e70763728f85e137bf6e66254cc",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 6\"",
+    "translation": "\"Rezim 6\"",
+    "context": "COUNTER_MODE_COUNT ] = { , , , , , , <TEXT> , , , ,",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "8cbe664f9f2af6dae858fe6ad8aadde51053e17a4fa57daa2fd1a57c0bbe5b3b",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 7\"",
+    "translation": "\"Rezim 7\"",
+    "context": "= { , , , , , , , <TEXT> , , , , }",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d7e26fd6feaabfb0e470aaed93800c4f05aeb9e20d35839db03cb95311efcd96",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 8\"",
+    "translation": "\"Rezim 8\"",
+    "context": ", , , , , , , , <TEXT> , , , } ; static",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "d52bbc20422bf8daa2ba074de9a4c62a9cb1aaa9c6b24bb9a893252e66bb6a8c",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 9\"",
+    "translation": "\"Rezim 9\"",
+    "context": ", , , , , , , , <TEXT> , , } ; static const int32_t",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "bafa70e2e7fe21188e910c232c725449a2a0a5c110c6e8f17e606d8a6ea3d109",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Mode 10\"",
+    "translation": "\"Rezim 10\"",
+    "context": ", , , , , , , , <TEXT> , } ; static const int32_t counter_mode_value [",
+    "origin": "dev-reviewed-2026-11-16"
+  },
+  {
+    "id": "1c8de5ce5af1da2c01af9374ac8cd79ca8155f13f63f1929771b19feccc3e180",
+    "path": "applications/main/bad_usb/helpers/ducky_script_commands.c",
+    "source": "\"Native .kl supports ASCII, not UTF-8\"",
+    "translation": "\"Mapa .kl podporuje ASCII, ne UTF-8\"",
+    "context": "] ; if ( ! ducky_layout_ascii_string ( line ) ) { return ducky_error ( bad_usb , <TEXT> ) ; } furi_string_set_str ( bad_usb - >",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "2421cd207fba52377b7a1a03aa84f73507fb25842cab0bc706e1a3a063d63cb7",
+    "path": "applications/main/subghz/helpers/subghz_scene_plugin.c",
+    "source": "\"Settings plugin\\nis missing or\\noutdated. Update\\nresources.\"",
+    "translation": "\"Plugin nastaveni\\nchybi nebo je\\nzastaraly. Aktualizuj\\nSD prostredky.\"",
+    "context": "scene_plugin = subghz_feature_plugin_load ( subghz , & subghz - > scene_plugin_manager , SUBGHZ_SCENE_PLUGIN_APP_ID , path , <TEXT> ) ; if ( subghz - > scene_plugin",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "80a934a184dc6be4ef67722f803cc9be6ca71c55dbec4cb5c5d163148ef90730",
+    "path": "applications/main/subghz/scenes/subghz_scene_more_raw.c",
+    "source": "\"Edit\"",
+    "translation": "\"Upravit\"",
+    "context": ") ; if ( subghz_scene_more_raw_editor_available ( ) ) { submenu_add_item ( subghz - > submenu , <TEXT> , SubmenuIndexRawEditor , subghz_scene_more_raw_submenu_callback , subghz ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d49b769739782a4de7bfd616b8fe29cafe017e985be3d2b7e641fc747cc7c297",
+    "path": "applications/services/bt/bt_service/bt.c",
+    "source": "\"Verify code\\n%06lu\"",
+    "translation": "\"Over kod\\n%06lu\"",
+    "context": "- > dialog_message , & I_BLE_Pairing_128x64 , 0 , 0 ) ; pin_str = furi_string_alloc_printf ( <TEXT> , pin ) ; dialog_message_set_text ( bt -",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "530d46320b9a2ac9d2e444a094d012006f26aa29a413e6815a904ee08fcd0d09",
+    "path": "applications/services/network/network.h",
+    "source": "\"Connection refused\"",
+    "translation": "\"Spojeni odmitnuto\"",
+    "context": "case NetworkErrorDnsFailed : return ; case NetworkErrorTimeout : return ; case NetworkErrorConnectionRefused : return <TEXT> ; case NetworkErrorNetworkUnreachable : return ; case",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "23b14f26b24b32c0f23e7ac9924e9bc520b795cf7c604b77e2ea16bf7857407b",
+    "path": "applications/services/network/network.h",
+    "source": "\"Host unreachable\"",
+    "translation": "\"Host nedostupny\"",
+    "context": "case NetworkErrorConnectionRefused : return ; case NetworkErrorNetworkUnreachable : return ; case NetworkErrorHostUnreachable : return <TEXT> ; case NetworkErrorInvalidConnection : return ; case",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "32cd97cd4a2e6878a759af1f0b6d297aa7fd587a1f16268655f17b1331d5b407",
+    "path": "applications/services/network/network.h",
+    "source": "\"Too many connections\"",
+    "translation": "\"Prilis mnoho spojeni\"",
+    "context": "case NetworkErrorSendFailed : return ; case NetworkErrorReceiveFailed : return ; case NetworkErrorMaxConnections : return <TEXT> ; case NetworkErrorInvalidProtocol : return ; case",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3449d424949a48df4eb5470f8f425b9fa977057ca5af804082bdd4cdf8c89687",
+    "path": "applications/system/js_app/js_modules.c",
+    "source": "\"Incompatible script\"",
+    "translation": "\"Nekompatibilni skript\"",
+    "context": "; if ( ! js_internal_compat_ask_user ( message ) ) { JS_ERROR_AND_RETURN ( mjs , MJS_NOT_IMPLEMENTED_ERROR , <TEXT> ) ; } } } static const char",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "03d072e43f0ed58833b41dcba16227974d8e3245b4f3693a6ad704521ff8eeec",
+    "path": "applications/system/js_app/js_modules.c",
+    "source": "\"Incompatible script\"",
+    "translation": "\"Nekompatibilni skript\"",
+    "context": "; if ( ! js_internal_compat_ask_user ( ) ) { JS_ERROR_AND_RETURN ( mjs , MJS_NOT_IMPLEMENTED_ERROR , <TEXT> ) ; } } }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "6f724b13df4b629de1e7868589a503fdeb24b964796419370bcef40fcab07679",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Missing Preset\"",
+    "translation": "\"Chybi preset\"",
+    "context": "flipper_format_read_string ( fff_file , , temp_str ) ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; break ; } FuriHalSubGhzPreset preset =",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "1b5d4b23e23365fd5e57c606b74d20e661972bc77a8a11f3928a05a750a7c604",
+    "path": "applications/system/js_app/modules/js_subghz/js_subghz.c",
+    "source": "\"Radio is already setup\"",
+    "translation": "\"Radio je jiz nastaveno\"",
+    "context": ") ; if ( js_subghz - > radio_device ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; mjs_return ( mjs , MJS_UNDEFINED )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "344e1a082cecfb02826e1e3433369c817c50b96731147fc5ab1fbd815896a25d",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"SCSI is already started\"",
+    "translation": "\"SCSI jiz bezi\"",
+    "context": ") ; if ( usbdisk - > usb ) { mjs_prepend_errorf ( mjs , MJS_INTERNAL_ERROR , <TEXT> ) ; mjs_return ( mjs , MJS_UNDEFINED )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "cf9a73a0062a61dd698d6f1f19c065d133093526e0d07333c2b9f1972b7b274b",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Wrong argument count\"",
+    "translation": "\"Chybny pocet argumentu\"",
+    "context": "; do { if ( mjs_nargs ( mjs ) ! = 2 ) { error = <TEXT> ; break ; } mjs_val_t path_arg = mjs_arg",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9776cffc2b3fcb939f7c13725fdf135eb3b1ee0093de2656a2afcae7eb3e0fc8",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Path must be a string\"",
+    "translation": "\"Cesta musi byt retezec\"",
+    "context": "mjs , 0 ) ; if ( ! mjs_is_string ( path_arg ) ) { error = <TEXT> ; break ; } size_t path_len = 0",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "75ff992ed0a9e3f0e2532d91320ff160fce98d38e4783201f4ab7b3ac2957c2c",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Bad path argument\"",
+    "translation": "\"Chybny argument cesty\"",
+    "context": "= = 0 ) | | ( path = = NULL ) ) { error = <TEXT> ; break ; } furi_string_set_str ( image_path ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "2b7a39554571db7b2f3868a26e8807280b38b49982a3ab0eda6c69eb1cc0bb72",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Size must be a number\"",
+    "translation": "\"Velikost musi byt cislo\"",
+    "context": "mjs , 1 ) ; if ( ! mjs_is_number ( size_arg ) ) { error = <TEXT> ; break ; } double requested = mjs_get_double",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4fa30d8cf68593f65a1f9fad4833fb625e5a607d0e4a204fbe461c0ffd7a8b4c",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Size out of range\"",
+    "translation": "\"Velikost mimo rozsah\"",
+    "context": "SCSI_BLOCK_SIZE ) | | ( requested > ( double ) UINT32_MAX ) ) { error = <TEXT> ; break ; } uint32_t size = (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b0a2f461f198f9429330e875421a3f47359e5221b2fd8dcaaf7fd8d4cd988589",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Not enough space for the image\"",
+    "translation": "\"Malo mista pro obraz\"",
+    "context": ") | | ( storage_file_tell ( image ) ! = size ) ) { error = <TEXT> ; break ; } uint8_t * zeros =",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "401c94e752c52ebb0bb38ddd4354e1d44beb5c3ac070d7ae37d5eca057f4aa55",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Wrong argument count\"",
+    "translation": "\"Chybny pocet argumentu\"",
+    "context": "; do { if ( mjs_nargs ( mjs ) ! = 1 ) { error = <TEXT> ; break ; } mjs_val_t path_arg = mjs_arg",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "aaca418d4fcf9f8bd051b6d6924f924c3f506fd5b2feb89c7c4863f68c952152",
+    "path": "applications/system/js_app/modules/js_usbdisk/js_usbdisk.c",
+    "source": "\"Bad path argument\"",
+    "translation": "\"Chybny argument cesty\"",
+    "context": "= = 0 ) | | ( path = = NULL ) ) { error = <TEXT> ; break ; } usbdisk - > path",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f2edbaec67f157762db6734d1d723e002cf97746c283f994b7ee19d33f7099f4",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"Not registered\"",
+    "translation": "\"Neprihlaseno\"",
+    "context": ", FuriString * out ) { static const char * const text [ ] = { <TEXT> , , , ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7f95435375525d168ce1d8dc514681696b2b36c94ea465380c53de73eef72ace",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"Home network\"",
+    "translation": "\"Domaci sit\"",
+    "context": "* out ) { static const char * const text [ ] = { , <TEXT> , , , ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3997366dc9a48e468d2efdacab20cd17d41c38b328750d81ed91c0694729c369",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"Searching\"",
+    "translation": "\"Hledani\"",
+    "context": ") { static const char * const text [ ] = { , , <TEXT> , , , , }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "300cde8617e0e9249a6ed97aec186ba1d8d31a28ce8c802d1d57ca77e85f280f",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"Denied\"",
+    "translation": "\"Odmitnuto\"",
+    "context": "static const char * const text [ ] = { , , , <TEXT> , , , } ; FuriString",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c1e49dfd5747b8d3f712fdfd7abba907b3c7c5324e7316d86d3ef31fb33b3e79",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Nezname\"",
+    "context": "char * const text [ ] = { , , , , <TEXT> , , } ; FuriString * value",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b4034eabb885463e9c9f18f7fcee38faa618842ea3b331403ed4495e954624d0",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Nezname\"",
+    "context": "out , ( stat < COUNT_OF ( text ) ) ? text [ stat ] : <TEXT> ) ; } } furi_string_free ( value )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ab0c6139bfcf6d3af03e3c4293340c1375752c294580626914920db55fcfa4f2",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"Ready\"",
+    "translation": "\"Pripraveno\"",
+    "context": "( furi_string_cmp_str ( value , ) = = 0 ) { furi_string_set_str ( out , <TEXT> ) ; } else { furi_string_set ( out",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "98473f23e3b0be7fbc592e9d07e80523439b0762b26f4a0b3b627edaadc04154",
+    "path": "applications/system/sim800/helpers/sim800_at.c",
+    "source": "\"No SIM\"",
+    "translation": "\"Chybi SIM\"",
+    "context": "{ furi_string_set ( out , value ) ; } } else { furi_string_set_str ( out , <TEXT> ) ; } furi_string_free ( value ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "24abc4ece8e71f5ae654e78c3c30887b6cd7f4f10f50b0abd3925ecbede3cada",
+    "path": "applications/system/sim800/helpers/sim800_settings.c",
+    "source": "\"Off\"",
+    "translation": "\"Vyp\"",
+    "context": ", , } ; const char * const sim800_settings_pwrkey_names [ SIM800_PWRKEY_COUNT ] = { <TEXT> , , , ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "204f7e131bbe7c902c8687d21229a88ba3ead6e89f010415b8ad8a63fd9ffdb6",
+    "path": "applications/system/sim800/plugins/sim800_sms_plugin.c",
+    "source": "\"SMS inbox (%u)\"",
+    "translation": "\"Prijate SMS (%u)\"",
+    "context": "- > count > 0 ) { snprintf ( header , sizeof ( header ) , <TEXT> , ( unsigned ) inbox - > count",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "abbf3e19e7a1e4e622ef24d99ba3cbcc0ac4dcfc141e549fc4d9ced98be1ceed",
+    "path": "applications/system/sim800/plugins/sim800_sms_plugin.c",
+    "source": "\"SMS inbox\"",
+    "translation": "\"Prijate SMS\"",
+    "context": "> count ) ; } else { snprintf ( header , sizeof ( header ) , <TEXT> ) ; } canvas_set_font ( canvas , FontPrimary",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "5ee4cab60c2b4f84e0a2a069b5235e58c5796f0eb99a77f7d47dff8dd8661a63",
+    "path": "applications/system/sim800/plugins/sim800_sms_plugin.c",
+    "source": "\"Inbox is empty\"",
+    "translation": "\"Zadne prijate SMS\"",
+    "context": "= ( status_text & & status_text [ 0 ] ! = '\\0' ) ? status_text : <TEXT> ; sim800_utf8_layout ( msg , SMS_READER_COLS , canvas",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "160a155d1fd9585bc3a2b37ed36e61b96024d8594fc5bce062b10464be3807ec",
+    "path": "applications/system/sim800/plugins/sim800_sms_plugin.c",
+    "source": "\"Refresh\"",
+    "translation": "\"Obnovit\"",
+    "context": "canvas , ColorBlack ) ; canvas_set_font ( canvas , FontSecondary ) ; elements_button_right ( canvas , <TEXT> ) ; } static uint16_t sim800_sms_draw_reader ( Canvas",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "6280098474bba368f2be9992b15694a82d0b2a5ab6a4e503d3742e0019439a0c",
+    "path": "applications/system/sim800/plugins/sim800_sms_plugin.c",
+    "source": "\"Reply\"",
+    "translation": "\"Odpoved\"",
+    "context": "+ 1 ) ; } canvas_set_font ( canvas , FontSecondary ) ; elements_button_left ( canvas , <TEXT> ) ; elements_button_right ( canvas , )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "e592d42c788b4171d08ff6a8153d8c0f4aa09f62586cf2f867782b6d2143fa76",
+    "path": "applications/system/sim800/plugins/sim800_sms_plugin.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": "canvas , FontSecondary ) ; elements_button_left ( canvas , ) ; elements_button_right ( canvas , <TEXT> ) ; } return total ; } static",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3cfe9a9de492ccc262d66064f85b90427acc36bef9d4b04e427587f50d343ae5",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"Advanced\"",
+    "translation": "\"Pokrocile\"",
+    "context": "; submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; submenu_add_item ( app - > submenu",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a711998880dee001720026c4d16b7ff3cb2e18aca5fec56678535aad48a44129",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"Device info\"",
+    "translation": "\"Info zarizeni\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexDeviceInfo , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "244eaae8b443be24021ccc1073092faead687eed47ebe3f2f2daab7893112883",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"Network info\"",
+    "translation": "\"Info site\"",
+    "context": ", SubmenuIndexDeviceInfo , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexNetworkInfo , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "abffa108aecbf2251f2819b7a8d58408454cf85b52b6add95796e469823a15c0",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"SMS inbox\"",
+    "translation": "\"Prijate SMS\"",
+    "context": ", SubmenuIndexNetworkInfo , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexInbox , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "2955581a730a754bb78a65d2d87b2749c8a8a7e34be4608566edb7445db74b62",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"History\"",
+    "translation": "\"Historie\"",
+    "context": ", SubmenuIndexInbox , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexHistory , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a11b5b98e16e05ba341a798836783a8c8f68d2996754872462bfbf24fcd29ace",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"USSD code\"",
+    "translation": "\"Kod USSD\"",
+    "context": ", SubmenuIndexHistory , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexUssd , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "554072aae894c0b846260aa1a64c5b2c6499498030d1b9b73185aaa7cfdc1daa",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"DTMF tones\"",
+    "translation": "\"Tony DTMF\"",
+    "context": ", SubmenuIndexUssd , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexDtmf , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9cbe29984f4201ca960c0113973749f7e380019e371602eac08c7a77424a8e2e",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"Audio\"",
+    "translation": "\"Zvuk\"",
+    "context": ", SubmenuIndexDtmf , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexAudio , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "0eef854f73cd60079991ec33b21014c709e23b66f40acf52f7d8281df9e4b79f",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"AT terminal\"",
+    "translation": "\"Terminal AT\"",
+    "context": ", SubmenuIndexAudio , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexTerminal , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c962a18b177ed9efe60b7cb451a6e02685cabfe5f01374d0729af5d34e0900cb",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"Detect baud\"",
+    "translation": "\"Zjistit rychlost\"",
+    "context": ", SubmenuIndexTerminal , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexDetect , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "81a68825906f59469f460d73a401a2d92d66d064d666f6387810d8926269bb73",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"Set module baud\"",
+    "translation": "\"Rychlost modulu\"",
+    "context": ", SubmenuIndexDetect , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexSetBaud , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d21d5c24456fe794f658f9ae1ecbeb309ec6b2e0ebeb103b9ee5b67aeb47eb77",
+    "path": "applications/system/sim800/scenes/sim800_scene_advanced.c",
+    "source": "\"Power & reset\"",
+    "translation": "\"Napajeni a reset\"",
+    "context": ", SubmenuIndexSetBaud , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexPower , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8cde7e501ab9071bfad0ddacc51f66178d446b1baabd8d986cb80729eb2419fd",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Main\"",
+    "translation": "\"Hlavni\"",
+    "context": ", AudioIndexChannel , } AudioIndex ; static const char * const audio_channel_names [ ] = { <TEXT> , } ; static uint8_t sim800_audio_read (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8c7362be9d2c9ad1ffb3c10434aa6cba9545a071e306cca1c5c00b0ad7cf2cb7",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Aux\"",
+    "translation": "\"Pomocny\"",
+    "context": ", } AudioIndex ; static const char * const audio_channel_names [ ] = { , <TEXT> } ; static uint8_t sim800_audio_read ( Sim800App *",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "612fbf8c60d7093167e347e957fb7434e02e7d1378c387118e6ba27b91e72f7d",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Speaker\"",
+    "translation": "\"Hlasitost\"",
+    "context": "> 10 ) vol_idx = 10 ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , 11 , sim800_audio_volume_changed , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "17bb63550cd07df23ff3fee711f24d0457fd31ee7f009650071519061c83f2a6",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Ringer\"",
+    "translation": "\"Vyzvaneni\"",
+    "context": "> 10 ) ringer_idx = 10 ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , 11 , sim800_audio_ringer_changed , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ca7ab2c5f86d566da05308ac23f8656aa33857b32944691d7c61671cfa7fb050",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Mic gain\"",
+    "translation": "\"Zisk mikr.\"",
+    "context": "variable_item_set_current_value_text ( item , text ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , 16 , sim800_audio_mic_changed , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f7c4926a7aff5b9f4d94c7c6f36fa15a0838578b9fbe9c9236a585e6f030e359",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Channel\"",
+    "translation": "\"Kanal\"",
+    "context": "variable_item_set_current_value_text ( item , text ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , COUNT_OF ( audio_channel_names ) , sim800_audio_channel_changed ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f7696269f7cd40cc5c0ee13ccd61125598623c7a833a5eff5db09a4b35279582",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Audio\"",
+    "translation": "\"Zvuk\"",
+    "context": "scene_manager_set_scene_state ( app - > scene_manager , Sim800SceneAudio , 0 ) ; sim800_show_busy ( app , <TEXT> , ) ; sim800_task_start ( app ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "955adbdb993c4514c8ba96d473eece398501b2f6b0a1518659787b1f0a491f42",
+    "path": "applications/system/sim800/scenes/sim800_scene_audio.c",
+    "source": "\"Reading...\"",
+    "translation": "\"Nacitam...\"",
+    "context": "app - > scene_manager , Sim800SceneAudio , 0 ) ; sim800_show_busy ( app , , <TEXT> ) ; sim800_task_start ( app , sim800_audio_task )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3fe47b21bb3a905d61182046492b87f79b88392164205ab6879f00d4663f11f7",
+    "path": "applications/system/sim800/scenes/sim800_scene_basic.c",
+    "source": "\"Basic\"",
+    "translation": "\"Zakladni\"",
+    "context": "; submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; submenu_add_item ( app - > submenu",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "adbf5bcf3bcaf7e1eb526d2473bede0ce363e1be97a0ce7185ec96628e55029c",
+    "path": "applications/system/sim800/scenes/sim800_scene_basic.c",
+    "source": "\"Call\"",
+    "translation": "\"Volat\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexCall , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "bcf1603cead52f14f9a22d2b587abe18972106080005b82e8ec6855701a63178",
+    "path": "applications/system/sim800/scenes/sim800_scene_basic.c",
+    "source": "\"Status\"",
+    "translation": "\"Stav\"",
+    "context": ", SubmenuIndexSms , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexStatus , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3e51284f85bdffa0aac1994422c4551d8fc131bdb3f05ecd0662e4757707b648",
+    "path": "applications/system/sim800/scenes/sim800_scene_detect.c",
+    "source": "\"Detecting\"",
+    "translation": "\"Hledam\"",
+    "context": "( void * context ) { Sim800App * app = context ; sim800_show_busy ( app , <TEXT> , ) ; sim800_task_start ( app ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "e18434e5618fdc5fde83ec9c3aca470dc13e07c092999570782af1bba109a92e",
+    "path": "applications/system/sim800/scenes/sim800_scene_detect.c",
+    "source": "\"Trying baud rates...\"",
+    "translation": "\"Zkousim rychlosti...\"",
+    "context": "* context ) { Sim800App * app = context ; sim800_show_busy ( app , , <TEXT> ) ; sim800_task_start ( app , sim800_detect_task )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7559c610cbf17bf3407a794a846b66b5adcb9c65f5d27a951fbe9902cb982583",
+    "path": "applications/system/sim800/scenes/sim800_scene_detect.c",
+    "source": "\"Found\"",
+    "translation": "\"Nalezeno\"",
+    "context": "> popup ) ; popup_set_header ( app - > popup , app - > last_ok ? <TEXT> : , 64 , 18 , AlignCenter",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d5e93ae8a3f9115cb5821a42b20d4dfedbadbb19e904764d6aab6216a3af4937",
+    "path": "applications/system/sim800/scenes/sim800_scene_detect.c",
+    "source": "\"No module\"",
+    "translation": "\"Zadny modul\"",
+    "context": ") ; popup_set_header ( app - > popup , app - > last_ok ? : <TEXT> , 64 , 18 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f2a55bb7c5b5c112884c189b7b7bc3e41e1696ba1f2f22d8b573ddbc412648a1",
+    "path": "applications/system/sim800/scenes/sim800_scene_detect.c",
+    "source": "\"Check wiring and power\"",
+    "translation": "\"Over zapojeni a napajeni\"",
+    "context": "( app - > popup , app - > last_ok ? app - > popup_text : <TEXT> , 64 , 36 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "1b8d7b385882a3727f17e9571d91b86131684546bd0d5d3e6c78cd3684afa804",
+    "path": "applications/system/sim800/scenes/sim800_scene_device_info.c",
+    "source": "\"No module on the UART.\\nCheck Settings.\"",
+    "translation": "\"Na UART neni modul.\\nOver nastaveni.\"",
+    "context": "uart ) ; if ( ! app - > last_ok ) { furi_string_set_str ( out , <TEXT> ) ; return ; } FuriString * value",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ca21e7056112febd50966c939b51c1c6dc6a876c8b2c41dc222ed701c6b5cb97",
+    "path": "applications/system/sim800/scenes/sim800_scene_device_info.c",
+    "source": "\"Maker: \"",
+    "translation": "\"Vyrobce: \"",
+    "context": "; return ; } FuriString * value = furi_string_alloc ( ) ; sim800_info_row ( out , <TEXT> , app - > uart , )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c824729f092cde5cf61274568caeee86d4aa40ac08654746646a7ae51cf409a3",
+    "path": "applications/system/sim800/scenes/sim800_scene_device_info.c",
+    "source": "\"Power: %s\\n\"",
+    "translation": "\"Napajeni: %s\\n\"",
+    "context": ") ; sim800_at_power ( app - > uart , value ) ; furi_string_cat_printf ( out , <TEXT> , furi_string_get_cstr ( value ) ) ; furi_string_free",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d8e7ff9a43d6def7b0c72e3ae1df8ec5dec1aab691b7b9c3a94ace6ebac60426",
+    "path": "applications/system/sim800/scenes/sim800_scene_device_info.c",
+    "source": "\"Device info\"",
+    "translation": "\"Info zarizeni\"",
+    "context": "( void * context ) { Sim800App * app = context ; sim800_show_busy ( app , <TEXT> , ) ; sim800_task_start ( app ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "24bf39c7eb89352c97c17d32160f77facacdcc4e042565fbdfff0bb936a5a8de",
+    "path": "applications/system/sim800/scenes/sim800_scene_device_info.c",
+    "source": "\"Reading...\"",
+    "translation": "\"Nacitam...\"",
+    "context": "* context ) { Sim800App * app = context ; sim800_show_busy ( app , , <TEXT> ) ; sim800_task_start ( app , sim800_device_info_task )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3cae8dd37fb6cf08ac3fa69208e16b171ecf843881513c0b34261aea199e37a6",
+    "path": "applications/system/sim800/scenes/sim800_scene_dtmf.c",
+    "source": "\"DTMF digits\"",
+    "translation": "\"Znaky DTMF\"",
+    "context": "; sim800_text_input_reset ( app - > text_input ) ; sim800_text_input_set_header_text ( app - > text_input , <TEXT> ) ; sim800_text_input_set_minimum_length ( app - > text_input",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9bdabdc7c90686bd748ad0b3e6562de2d8916586beb9a4367ca865fa0dd3a7f4",
+    "path": "applications/system/sim800/scenes/sim800_scene_dtmf.c",
+    "source": "\"Sent\"",
+    "translation": "\"Odeslano\"",
+    "context": "( app - > popup , ( app - > task_result = = Sim800AtResultOk ) ? <TEXT> : , 64 , 20 , AlignCenter",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b6732c48ebdbf36410b347276407410fff228dcfdf083f18c536774f3cb1843a",
+    "path": "applications/system/sim800/scenes/sim800_scene_dtmf.c",
+    "source": "\"Failed\"",
+    "translation": "\"Selhalo\"",
+    "context": "- > popup , ( app - > task_result = = Sim800AtResultOk ) ? : <TEXT> , 64 , 20 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b9d872d3f235ac84ca9af8de10193c9b385b4e969da0b712d2eb9caa9711bddc",
+    "path": "applications/system/sim800/scenes/sim800_scene_dtmf.c",
+    "source": "\"Tones need an active call\"",
+    "translation": "\"Tony vyzaduji hovor\"",
+    "context": "( app - > popup , ( app - > task_result = = Sim800AtResultOk ) ? <TEXT> : sim800_at_result_text ( app - > task_result )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c5a2959476ad189056b485cf38abdc6aa5a58975821f5b937e62ec891c764c3d",
+    "path": "applications/system/sim800/scenes/sim800_scene_entry_edit.c",
+    "source": "\"Delete entry?\"",
+    "translation": "\"Smazat zaznam?\"",
+    "context": "* app ) { DialogMessage * message = dialog_message_alloc ( ) ; dialog_message_set_header ( message , <TEXT> , 64 , 4 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7a9dba518db2c997b0b07e5529aa757d215c3aa4db76928870c83a40f40a4ed7",
+    "path": "applications/system/sim800/scenes/sim800_scene_entry_edit.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": "entry_name ) , 64 , 28 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( message , <TEXT> , NULL , ) ; DialogMessageButton answer",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8b3cda71558b2db1c1e231e470f6ca89c0a8c4ae8011308f62935913de2dd472",
+    "path": "applications/system/sim800/scenes/sim800_scene_entry_edit.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", 28 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( message , , NULL , <TEXT> ) ; DialogMessageButton answer = dialog_message_show ( app",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "38cb9ebfa463a1dc7337efe5dab066525f18e7bda9db77d8c77da293ce77611a",
+    "path": "applications/system/sim800/scenes/sim800_scene_entry_edit.c",
+    "source": "\"Change number\"",
+    "translation": "\"Zmenit cislo\"",
+    "context": "furi_string_get_cstr ( app - > entry_name ) ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexChangeNumber , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "941a84f72b27f28660b93547f2c4eaac9a47e32ef0c6624fbefb3e25a7cffbfc",
+    "path": "applications/system/sim800/scenes/sim800_scene_entry_edit.c",
+    "source": "\"Rename\"",
+    "translation": "\"Prejmenovat\"",
+    "context": ", SubmenuIndexChangeNumber , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexRename , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ae262fc3b574eb7a1029246f5c2aee9b8dc69d487c604b00a5d33071fd7b5adb",
+    "path": "applications/system/sim800/scenes/sim800_scene_entry_edit.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", SubmenuIndexRename , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexDelete , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b80bff86b574bd6a7213c894e79b0a5a1d7b58acd070506eb22897eeaaa72f1f",
+    "path": "applications/system/sim800/scenes/sim800_scene_history.c",
+    "source": "\"History\"",
+    "translation": "\"Historie\"",
+    "context": "{ submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; submenu_add_item ( app - > submenu",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "554af6632024a5b572fa66e568e89d01f0a634830e09ab34061d5045ef02b38a",
+    "path": "applications/system/sim800/scenes/sim800_scene_history.c",
+    "source": "\"Incoming calls\"",
+    "translation": "\"Prichozi hovory\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexCalls , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a9592c249ea3d1fedb172721375f898ebaaeac26157a7cabfb82121d155913fa",
+    "path": "applications/system/sim800/scenes/sim800_scene_history.c",
+    "source": "\"Incoming SMS\"",
+    "translation": "\"Prichozi SMS\"",
+    "context": ", SubmenuIndexCalls , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexSms , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d509bc4cee8ef3adf05c902ebf74e720acc57ae35346de8753072d2180ae1ad9",
+    "path": "applications/system/sim800/scenes/sim800_scene_history.c",
+    "source": "\"Clear history\"",
+    "translation": "\"Smazat historii\"",
+    "context": ", SubmenuIndexSms , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexClear , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d89924b926399b261efc4156c1e8aa1fb40de6c0a20c6d86c9197dd02e595eef",
+    "path": "applications/system/sim800/scenes/sim800_scene_history.c",
+    "source": "\"Nothing logged yet.\"",
+    "translation": "\"Historie je prazdna.\"",
+    "context": "text_box_store , ( int32_t ) kind ) ) { furi_string_set_str ( app - > text_box_store , <TEXT> ) ; } scene_manager_set_scene_state ( app - >",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "58d1a453c411a920352365ed3b5174bdf3370998d68b65b9390c0bde2b87d768",
+    "path": "applications/system/sim800/scenes/sim800_scene_history.c",
+    "source": "\"Incoming SMS\"",
+    "translation": "\"Prichozi SMS\"",
+    "context": "- > sms_view , NULL , NULL ) ; sim800_sms_view_set_text ( app - > sms_view , <TEXT> , furi_string_get_cstr ( app - > text_box_store )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "321e7973f998c7bebedca46f87e1683464c08afa5fdd2e88dd1b7ea36d8d1dda",
+    "path": "applications/system/sim800/scenes/sim800_scene_inbox.c",
+    "source": "\"Reading %lu/%lu...\"",
+    "translation": "\"Ctu %lu/%lu...\"",
+    "context": "} snprintf ( app - > popup_text , sizeof ( app - > popup_text ) , <TEXT> , ( unsigned long ) found_slots , (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "495faa1c5e90a9146f0de54343151047fde44d9dcd203cde1ecf4bc6aebbb690",
+    "path": "applications/system/sim800/scenes/sim800_scene_inbox.c",
+    "source": "\"Inbox is empty\"",
+    "translation": "\"Zadne prijate SMS\"",
+    "context": "task_result = = Sim800AtResultOk | | app - > inbox_loaded ) { furi_string_set_str ( out , <TEXT> ) ; return ; } furi_string_set ( out",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c1417ead98d134693089f5da416083dbfa94cd2880b1b343c7173ef088b9b05b",
+    "path": "applications/system/sim800/scenes/sim800_scene_inbox.c",
+    "source": "\"SMS inbox\"",
+    "translation": "\"Prijate SMS\"",
+    "context": "} submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; submenu_add_item ( app - > submenu",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "fb88fba1ba83b733af5ad167eea8a7503f4c92688b980b1b03f71dc38bf1b366",
+    "path": "applications/system/sim800/scenes/sim800_scene_inbox.c",
+    "source": "\"Refresh\"",
+    "translation": "\"Obnovit\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , SIM800_INBOX_REFRESH_ITEM , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "55ea3c8daf3b6edeff0dadfa82a357460bacf9150d130448a39ce7386be5378e",
+    "path": "applications/system/sim800/scenes/sim800_scene_inbox.c",
+    "source": "\"Reading...\"",
+    "translation": "\"Nacitam...\"",
+    "context": "; snprintf ( app - > popup_text , sizeof ( app - > popup_text ) , <TEXT> ) ; sim800_show_busy ( app , ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b36fcc605502e1907473bb17d679fe2ef49a3c59b7e9364d72b7abe6ef3a43a4",
+    "path": "applications/system/sim800/scenes/sim800_scene_inbox.c",
+    "source": "\"SMS inbox\"",
+    "translation": "\"Prijate SMS\"",
+    "context": ", sizeof ( app - > popup_text ) , ) ; sim800_show_busy ( app , <TEXT> , app - > popup_text ) ; sim800_task_start",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "58dd80989181651838adb7880faafe276ea7c4e589b0f2c73442cee338013d83",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"No module on the UART.\\nCheck Settings.\"",
+    "translation": "\"Na UART neni modul.\\nOver nastaveni.\"",
+    "context": "uart ) ; if ( ! app - > last_ok ) { furi_string_set_str ( out , <TEXT> ) ; return ; } FuriString * value",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7e6ca0c2dc403919250a7c847c45087535aecf7bc11c988fc5a93556da1a6bfe",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Carrier: %s\\n\"",
+    "translation": "\"Operator: %s\\n\"",
+    "context": ") ; sim800_at_operator ( app - > uart , value ) ; furi_string_cat_printf ( out , <TEXT> , furi_string_get_cstr ( value ) ) ; uint8_t",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "5050c89b8f0047bfce661dc73514d21f9801b551d680d95a4b53450c43ce4d55",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Signal: no reading\\n\"",
+    "translation": "\"Signal: bez udaju\\n\"",
+    "context": "- > uart ) ; if ( rssi > 31 ) { furi_string_cat_str ( out , <TEXT> ) ; } else { furi_string_cat_printf ( out",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3446eb403f9e8ffa02024ff1864477f908724249584f4e3a8d3ff76100234aff",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Network: %s\\n\"",
+    "translation": "\"Sit: %s\\n\"",
+    "context": "; } sim800_at_registration ( app - > uart , value ) ; furi_string_cat_printf ( out , <TEXT> , furi_string_get_cstr ( value ) ) ; if",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7326e7385ad1f89d24b6364512931dbd0ff7e323f1b236380f4f1ce95578733d",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Time: %s\\n\"",
+    "translation": "\"Cas: %s\\n\"",
+    "context": ", , value ) ) { sim800_unquote ( value ) ; furi_string_cat_printf ( out , <TEXT> , furi_string_get_cstr ( value ) ) ; }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "2ad23f6c22835ec463ecdd7803e00547bfc9e449406f227ccb799ecd272b789c",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Own number: %s\\n\"",
+    "translation": "\"Vlastni cislo: %s\\n\"",
+    "context": "( furi_string_get_cstr ( value ) , 1 , number ) ) { furi_string_cat_printf ( out , <TEXT> , furi_string_get_cstr ( number ) ) ; }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "61de798500b0adadaf04401e950a983632b6c9a4fa836a34cb2d9391e0d6e103",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"SMS centre: %s\\n\"",
+    "translation": "\"SMS centrum: %s\\n\"",
+    "context": "( furi_string_get_cstr ( value ) , 0 , centre ) ) { furi_string_cat_printf ( out , <TEXT> , furi_string_get_cstr ( centre ) ) ; }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "e2a6b8af821676136613b8bde97c371e60999732a922e1af89984179a9cb2e12",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Power: %s\\n\"",
+    "translation": "\"Napajeni: %s\\n\"",
+    "context": "; } sim800_at_power ( app - > uart , value ) ; furi_string_cat_printf ( out , <TEXT> , furi_string_get_cstr ( value ) ) ; furi_string_free",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "97427be2b6217775484752f1f3c3d8efbf4ea6810b1192835a4b6ae75e5e92f9",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Network info\"",
+    "translation": "\"Info site\"",
+    "context": "( void * context ) { Sim800App * app = context ; sim800_show_busy ( app , <TEXT> , ) ; sim800_task_start ( app ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "63dea0c28162cf7ccf535875701cf888c7145b515bb51c2bb2cafe1a1840c9b2",
+    "path": "applications/system/sim800/scenes/sim800_scene_network_info.c",
+    "source": "\"Reading...\"",
+    "translation": "\"Nacitam...\"",
+    "context": "* context ) { Sim800App * app = context ; sim800_show_busy ( app , , <TEXT> ) ; sim800_task_start ( app , sim800_network_info_task )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "92750bd334342e80dc17bae5099811e5213892af7618a54c874a7abe52d1d777",
+    "path": "applications/system/sim800/scenes/sim800_scene_number_input.c",
+    "source": "\"Number for SMS\"",
+    "translation": "\"Cislo pro SMS\"",
+    "context": "SIM800_NUMBER_MAX ) ; sim800_text_input_reset ( app - > text_input ) ; const char * header = <TEXT> ; if ( app - > mode =",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "09745df6f0f6eb2c6752d8538b2f7bc5ec4be5e0d360bf68f9fdccc22aa77a5f",
+    "path": "applications/system/sim800/scenes/sim800_scene_number_input.c",
+    "source": "\"Number to call\"",
+    "translation": "\"Volane cislo\"",
+    "context": "= ; if ( app - > mode = = Sim800ModeCall ) { header = <TEXT> ; } else if ( app - >",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ef7f71e29aff712f24bfdd59547a024b83654ae9eb6062374650bce443b6ab3b",
+    "path": "applications/system/sim800/scenes/sim800_scene_number_input.c",
+    "source": "\"Change number\"",
+    "translation": "\"Zmenit cislo\"",
+    "context": "; } else if ( app - > mode = = Sim800ModeEditNumber ) { header = <TEXT> ; } else if ( app - >",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "295c5683fc39541a88cd808b116fef23d37f9045fac62a28763dafdefd1ccac0",
+    "path": "applications/system/sim800/scenes/sim800_scene_number_input.c",
+    "source": "\"New number\"",
+    "translation": "\"Nove cislo\"",
+    "context": "; } else if ( app - > mode = = Sim800ModeNewEntry ) { header = <TEXT> ; } sim800_text_input_set_header_text ( app - > text_input",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9f1c093decf32e9b1847272f79f3c197f662421eb5864400f3e39fdae952c796",
+    "path": "applications/system/sim800/scenes/sim800_scene_number_source.c",
+    "source": "\"Type a number\"",
+    "translation": "\"Zadat cislo\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexType , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "004dd36712bf5ee077ce03d5813b0c97286fa9e94ec32c5bb40412636859c442",
+    "path": "applications/system/sim800/scenes/sim800_scene_number_source.c",
+    "source": "\"Saved numbers\"",
+    "translation": "\"Ulozena cisla\"",
+    "context": ", SubmenuIndexType , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexSaved , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "443bc99038e2ba2ee65f81e637234841e0b7ad74a4612d17f2a035f8b2f4d1fe",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Power & reset\"",
+    "translation": "\"Napajeni a reset\"",
+    "context": "{ submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; submenu_add_item ( app - > submenu",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8a5890350c4de2b192cb910b6c095a7c64ab3bcb4e0959246faf7f27477d276f",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Power on (PWRKEY)\"",
+    "translation": "\"Zapnout (PWRKEY)\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexPwrkey , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "08ac5ef4436e5cf35356c006d5523855b022e79bf6561d748b216f46bb629372",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Reset module\"",
+    "translation": "\"Restart modulu\"",
+    "context": ", SubmenuIndexPwrkey , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexReset , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c6fb12c68ea1c773bdf5345dcea350bbcd3086f5cdcdf7c0e5393dc8eecc3c55",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Flight mode on\"",
+    "translation": "\"Letovy rezim zap.\"",
+    "context": ", SubmenuIndexReset , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexFlightOn , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "50ff3159102e41d5b10e58b4a231fd83dca92d4215c9b5cfc1dbe11aca0cb12e",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Flight mode off\"",
+    "translation": "\"Letovy rezim vyp.\"",
+    "context": ", SubmenuIndexFlightOn , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexFlightOff , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f16a7097a2240fa1694242ed9141d99e5c0e71eb08be46368154a64e8c458e44",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Power off\"",
+    "translation": "\"Vypnout\"",
+    "context": ", SubmenuIndexFlightOff , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexPowerOff , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a45af6ddb894b93c8f3aadceb169acf8f7ce0b52d6999ef9204bad0a9b56484e",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Factory defaults\"",
+    "translation": "\"Tovarni nastaveni\"",
+    "context": ", SubmenuIndexPowerOff , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexFactory , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "0e409c6df04d0ea6da60fdfb0f3afc3a758bbc4d4e2fae8d9595f2f62ff01905",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Store settings\"",
+    "translation": "\"Ulozit nastaveni\"",
+    "context": ", SubmenuIndexFactory , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexStore , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "54fb461a9763d19af78e23bacfb4c35c620cd25101912136922bc3a4648083c9",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"No PWRKEY pin\"",
+    "translation": "\"Chybi pin PWRKEY\"",
+    "context": "( app - > popup ) ; popup_set_header ( app - > popup , no_pin ? <TEXT> : , 64 , 16 , AlignCenter",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3985b0357c8b902965ddf37bce64c68b7e3f847f6ded27e27a87942b04bf749d",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Pin in use\"",
+    "translation": "\"Pin se pouziva\"",
+    "context": "- > popup ) ; popup_set_header ( app - > popup , no_pin ? : <TEXT> , 64 , 16 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7c85cd6bf3212e7eff11315d26fed2544976350b9a85f28715de7b9f5f9fc695",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Assign one in Settings\"",
+    "translation": "\"Zvol pin v Nastaveni\"",
+    "context": "16 , AlignCenter , AlignTop ) ; popup_set_text ( app - > popup , no_pin ? <TEXT> : , 64 , 34 , AlignCenter",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3f475e691fda9f239c05857d390b2cac8b559282ee526333428c74ef780cf250",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"That pin is the UART's\"",
+    "translation": "\"Pin uz pouziva UART\"",
+    "context": "AlignCenter , AlignTop ) ; popup_set_text ( app - > popup , no_pin ? : <TEXT> , 64 , 34 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "6da08cdda07d57ea673732c42640f3d358c85aa767c96715caf9c5e6009f8f26",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Holding low...\"",
+    "translation": "\"Drzim uroven L...\"",
+    "context": "> view_dispatcher , Sim800ViewPopup ) ; return true ; } sim800_show_busy ( app , , <TEXT> ) ; scene_manager_set_scene_state ( app - > scene_manager",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "65b8b0319184b424b2442d9c9fba63994d137bff5c522fc8e4eb6f1f72d6e183",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Running\"",
+    "translation": "\"Provadim\"",
+    "context": "text_store , power_commands [ event . event ] , SIM800_AT_CMD_MAX ) ; sim800_show_busy ( app , <TEXT> , app - > text_store ) ; scene_manager_set_scene_state",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "42aee02b57d5f92a8fff5aab0e4372ac933e010785849c815e03b130de6ecd55",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Done\"",
+    "translation": "\"Hotovo\"",
+    "context": "( app - > popup , ( app - > task_result = = Sim800AtResultOk ) ? <TEXT> : , 64 , 20 , AlignCenter",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "da0982b6eee218b2b6a3f6abe5589ad64b10a4acc2257f6488ab147ee22f2616",
+    "path": "applications/system/sim800/scenes/sim800_scene_power.c",
+    "source": "\"Failed\"",
+    "translation": "\"Selhalo\"",
+    "context": "- > popup , ( app - > task_result = = Sim800AtResultOk ) ? : <TEXT> , 64 , 20 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d8ab7665248c62e10aa711da10d50ab456c4997ee48436b99c1630cfa62d3197",
+    "path": "applications/system/sim800/scenes/sim800_scene_preset_menu.c",
+    "source": "\"Send to number\"",
+    "translation": "\"Odeslat na cislo\"",
+    "context": "furi_string_get_cstr ( app - > entry_name ) ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexSend , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "cd67f9c6a75928f048abb27e6363adaba4b2ae35117cda0ee87ee56e1259bb49",
+    "path": "applications/system/sim800/scenes/sim800_scene_preset_menu.c",
+    "source": "\"View text\"",
+    "translation": "\"Zobrazit text\"",
+    "context": ", SubmenuIndexSend , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexView , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "55d89456bbb257ce12a1e3ca6b398e19907a871ee230ec2cbdf52f37bb1e0d13",
+    "path": "applications/system/sim800/scenes/sim800_scene_preset_menu.c",
+    "source": "\"Edit text\"",
+    "translation": "\"Upravit text\"",
+    "context": ", SubmenuIndexView , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexEdit , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "5608de374479a6294b903d9a91bd9ec85f9c1e55daabb71e3776f954472ea811",
+    "path": "applications/system/sim800/scenes/sim800_scene_preset_menu.c",
+    "source": "\"Rename\"",
+    "translation": "\"Prejmenovat\"",
+    "context": ", SubmenuIndexEdit , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexRename , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8dffa1cabcc0029b4510362ea064e5ef9c9ff4143f5c0eda8e8d5cb4f0016b45",
+    "path": "applications/system/sim800/scenes/sim800_scene_preset_menu.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", SubmenuIndexRename , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexDelete , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a2bb58113c4cebfe49850986e9cd45efee6fcd933cd99c56e733ee8fed11fc1f",
+    "path": "applications/system/sim800/scenes/sim800_scene_preset_text.c",
+    "source": "\"Preset text\"",
+    "translation": "\"Text vzoru\"",
+    "context": "; sim800_text_input_reset ( app - > text_input ) ; sim800_text_input_set_header_text ( app - > text_input , <TEXT> ) ; sim800_text_input_set_minimum_length ( app - > text_input",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a1eb93f69e550887e60e97eb2aade01bda4407256aa8eeb05f9465dda5e00856",
+    "path": "applications/system/sim800/scenes/sim800_scene_presets.c",
+    "source": "\"SMS presets\"",
+    "translation": "\"Vzory SMS\"",
+    "context": "; submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; submenu_add_item ( app - > submenu",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9cfbb712b7fd831dab45fa2f3abe8f7752fb29c4757e68889d9b16d2510da439",
+    "path": "applications/system/sim800/scenes/sim800_scene_presets.c",
+    "source": "\"New preset\"",
+    "translation": "\"Novy vzor\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , PRESET_INDEX_NEW , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b8fac0312c60bbefe815b79d40f3faedc7ab7663619f965f230da336e2d9bc1f",
+    "path": "applications/system/sim800/scenes/sim800_scene_save_name.c",
+    "source": "\"Preset\"",
+    "translation": "\"Vzor\"",
+    "context": "sim800_save_name_is_preset ( app - > save_target ) ) { strlcpy ( app - > text_store , <TEXT> , SIM800_NAME_MAX ) ; } else if (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "14344c6a3c47e21b5143db23f54d607e0602a73724da332690ea53b06a84171c",
+    "path": "applications/system/sim800/scenes/sim800_scene_save_name.c",
+    "source": "\"Preset name\"",
+    "translation": "\"Nazev vzoru\"",
+    "context": "; sim800_text_input_set_header_text ( app - > text_input , sim800_save_name_is_preset ( app - > save_target ) ? <TEXT> : ) ; sim800_text_input_set_minimum_length ( app -",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9588639dbe6e4d2fb42a29e5fb4d54a1fbfd42f367980acef762606c1792439d",
+    "path": "applications/system/sim800/scenes/sim800_scene_save_name.c",
+    "source": "\"Entry name\"",
+    "translation": "\"Nazev zaznamu\"",
+    "context": "( app - > text_input , sim800_save_name_is_preset ( app - > save_target ) ? : <TEXT> ) ; sim800_text_input_set_minimum_length ( app - > text_input",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "5914f4c681c37516cd337de0aef01144bffae284cb32b8b6cdbca67d714cb148",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"No answer from module\"",
+    "translation": "\"Modul neodpovida\"",
+    "context": "{ snprintf ( app - > popup_text , sizeof ( app - > popup_text ) , <TEXT> ) ; app - > task_result = Sim800AtResultTimeout",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a29d708158f579b89bd00acfefc85078d86ba232f084defbc0d94bfde10e1a00",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"No answer at %lu\"",
+    "translation": "\"Bez odezvy pri %lu\"",
+    "context": "; snprintf ( app - > popup_text , sizeof ( app - > popup_text ) , <TEXT> , app - > pending_baud ) ; app",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "43b8ba563e5927bb87b8a7247bf40d2eebbf0a0ba7f4c987046c125ac73a2058",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"Now at %lu\"",
+    "translation": "\"Nyni %lu\"",
+    "context": "{ snprintf ( app - > popup_text , sizeof ( app - > popup_text ) , <TEXT> , app - > pending_baud ) ; }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "344e9ac9b060027fcd6afa150c22005d8cb579ad91454f98a85c313ca1a0e6f8",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"%lu, not stored\"",
+    "translation": "\"%lu, neulozeno\"",
+    "context": "{ snprintf ( app - > popup_text , sizeof ( app - > popup_text ) , <TEXT> , app - > pending_baud ) ; }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f9580755316bd5d79161aed7e8ca07100f7e0799910b4ef9db563b6e2abd96c4",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"Set module baud\"",
+    "translation": "\"Rychlost modulu\"",
+    "context": "; submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; for ( size_t i = 0",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "aefdf2b91ffa6ce323ff65ff7debac76d90f7c35e6cee2ab62771938442eb165",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"Set baud\"",
+    "translation": "\"Zvolit rychlost\"",
+    "context": "app - > pending_baud = sim800_settings_baudrates [ event . event ] ; sim800_show_busy ( app , <TEXT> , sim800_settings_baudrate_names [ event . event ] )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "cb62e2efd6e356db4d714f00501e63b97572211af41d8accdfde1e8db2e43481",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"Done\"",
+    "translation": "\"Hotovo\"",
+    "context": "> popup ) ; popup_set_header ( app - > popup , app - > last_ok ? <TEXT> : , 64 , 18 , AlignCenter",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3bf7dc21c023cb723522fc2a0dac9fc92ffe721f6223f436d19dc3fbb13db0e5",
+    "path": "applications/system/sim800/scenes/sim800_scene_set_baud.c",
+    "source": "\"Failed\"",
+    "translation": "\"Selhalo\"",
+    "context": ") ; popup_set_header ( app - > popup , app - > last_ok ? : <TEXT> , 64 , 18 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "24de261fe61cf22c09a9a1e44347a9dc6c65228b7c586f92a0149fff9e51f04d",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAP\"",
+    "context": ") = = 1 ; variable_item_set_current_value_text ( item , app - > settings . notify ? <TEXT> : ) ; } static void sim800_settings_echo_changed",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4113386e451bd049709eddcf1a415fc598aa9d287c6adf549ac97abd1c3d7f5e",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP\"",
+    "context": "= 1 ; variable_item_set_current_value_text ( item , app - > settings . notify ? : <TEXT> ) ; } static void sim800_settings_echo_changed ( VariableItem",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "e998b179078b4f3144a34875c68efb6e762ee035d1fdfd6ef1f30c7096d79ecc",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"PWRKEY pin\"",
+    "translation": "\"Pin PWRKEY\"",
+    "context": ", sim800_settings_baudrate_names [ baud_index ] ) ; item = variable_item_list_add ( app - > var_item_list , <TEXT> , SIM800_PWRKEY_COUNT , sim800_settings_pwrkey_changed , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b4db6e50e723d0e1b77b030b984899faf6775b426ad9adfc59dd6d9482995232",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAP\"",
+    "context": "1 : 0 ) ; variable_item_set_current_value_text ( item , app - > settings . notify ? <TEXT> : ) ; item = variable_item_list_add (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "2a7978986a598d52b0342dc3fe9068e4d0229720b53eaacc8353de3738966117",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP\"",
+    "context": "0 ) ; variable_item_set_current_value_text ( item , app - > settings . notify ? : <TEXT> ) ; item = variable_item_list_add ( app -",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f15306666a3d4c44157a9dc24fe74f13916d77ff87ddff87a4c3e02e625b9f1a",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAP\"",
+    "context": "1 : 0 ) ; variable_item_set_current_value_text ( item , app - > settings . echo ? <TEXT> : ) ; view_dispatcher_switch_to_view ( app -",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "0dd5762322c8db1a885982dfdcd58367c4511376f7f336950df4d46908c1a7b4",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP\"",
+    "context": "0 ) ; variable_item_set_current_value_text ( item , app - > settings . echo ? : <TEXT> ) ; view_dispatcher_switch_to_view ( app - > view_dispatcher",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "766eb52d6c2770b1d1db8c714a7d6c5b578eb30dd21ab413d84aebdabdfa3048",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Remove all %u parts\\nfrom SIM?\"",
+    "translation": "\"Smazat %u casti\\nze SIM?\"",
+    "context": "sms_full . part_count > 1 ) { snprintf ( detail , sizeof ( detail ) , <TEXT> , ( unsigned ) app - > sms_full",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "e9b80aa2de645430d5ca310f179f2b68f28127a39e55660b0d3706f89fd31952",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Remove from SIM?\"",
+    "translation": "\"Smazat ze SIM?\"",
+    "context": "date ) ) ; } else { snprintf ( detail , sizeof ( detail ) , <TEXT> ) ; } DialogMessage * message = dialog_message_alloc",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "364b87834110460b9cbd43bb970e2a8e142f72ee1ad70bccca7de1c7e7d3a16b",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Delete SMS?\"",
+    "translation": "\"Smazat SMS?\"",
+    "context": ") ; } DialogMessage * message = dialog_message_alloc ( ) ; dialog_message_set_header ( message , <TEXT> , 64 , 4 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "816cf47e695198718d6982729b564ae4f61144549ce378c0606c6c32916f227c",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Cancel\"",
+    "translation": "\"Zrusit\"",
+    "context": ", detail , 64 , 28 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( message , <TEXT> , NULL , ) ; DialogMessageButton answer",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "45342ce10f25b17a339b69eecc90c6cb50a354c9e7d53570736173b000d1ec99",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": ", 28 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( message , , NULL , <TEXT> ) ; DialogMessageButton answer = dialog_message_show ( app",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "0a082e98fd269099225c70a3635f4bffb328f1db303699a33fc7886fe9887dd5",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Delete\"",
+    "translation": "\"Smazat\"",
+    "context": "app - > text_box_store ) ) ; widget_add_button_element ( app - > widget , GuiButtonTypeRight , <TEXT> , sim800_widget_button_callback , app ) ; widget_add_button_element (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "00bad76af098260899fa0db0e1d779e49d0388d280a20b1cd68b7d1f352b88eb",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Reply\"",
+    "translation": "\"Odpoved\"",
+    "context": ", sim800_widget_button_callback , app ) ; widget_add_button_element ( app - > widget , GuiButtonTypeLeft , <TEXT> , sim800_widget_button_callback , app ) ; view_dispatcher_switch_to_view (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "906fd2f6846304857ae63a90edee02f91ba5bb47717de3d587a9c329e07d8f4e",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_read.c",
+    "source": "\"Loading...\"",
+    "translation": "\"Nacitam...\"",
+    "context": "* app = context ; sim800_sms_plugin_load ( app ) ; sim800_show_busy ( app , , <TEXT> ) ; sim800_task_start ( app , sim800_sms_read_task )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ebe73c3ca50ee6536d106e651b76b3ebef67327fcde1c0808c358dc34929d187",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_result.c",
+    "source": "\"SMS sent\"",
+    "translation": "\"SMS odeslana\"",
+    "context": "- > widget , 64 , 10 , AlignCenter , AlignBottom , FontPrimary , sent ? <TEXT> : ) ; widget_add_string_element ( app -",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "36f229bb91d9cfc76ae8cf3ad738e5ea43b18ae7d9db7d5439c7f7ca2dd44bbe",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_result.c",
+    "source": "\"Not sent\"",
+    "translation": "\"Neodeslano\"",
+    "context": "widget , 64 , 10 , AlignCenter , AlignBottom , FontPrimary , sent ? : <TEXT> ) ; widget_add_string_element ( app - > widget",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "40e03b74e2e2e055469aa8a6921f7f30e7bd536c2cd63276722d3a058ff8de1f",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_result.c",
+    "source": "\"Save No.\"",
+    "translation": "\"Uloz cis.\"",
+    "context": "! app - > number_saved ) { widget_add_button_element ( app - > widget , GuiButtonTypeLeft , <TEXT> , sim800_widget_button_callback , app ) ; } widget_add_button_element",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "dd864dd1a32407ccd76ac7d3eecc2af40d5afe35350cd118bb1a1c0c3ba4fc07",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_result.c",
+    "source": "\"Preset\"",
+    "translation": "\"Vzor\"",
+    "context": ", sim800_widget_button_callback , app ) ; } widget_add_button_element ( app - > widget , GuiButtonTypeRight , <TEXT> , sim800_widget_button_callback , app ) ; view_dispatcher_switch_to_view (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "414d7dc4ab7403d6e8e369e3f464bfb9da7ba66d48dd56eb7ab0ce58db7056cd",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_result.c",
+    "source": "\"Sending\"",
+    "translation": "\"Odesilam\"",
+    "context": "= SCENE_STATE_DONE ) { sim800_scene_sms_result_show ( app ) ; return ; } sim800_show_busy ( app , <TEXT> , furi_string_get_cstr ( app - > number )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "0aa9f6acb13e1760d4d2ad57b4132c6aa076854e2d6844a3380d309d04a62d11",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_source.c",
+    "source": "\"Message\"",
+    "translation": "\"Zprava\"",
+    "context": "; submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; submenu_add_item ( app - > submenu",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7ffd0c99c65c003c9fe7495b67a440d82c779164178f326357e3eae501b6ae93",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_source.c",
+    "source": "\"Type new text\"",
+    "translation": "\"Napsat text\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexType , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7e6c576a0fbb14998314046a20ad020a49b79b5a9231accbcceca777e4d36406",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_source.c",
+    "source": "\"Use a preset\"",
+    "translation": "\"Pouzit vzor\"",
+    "context": "( app - > preset_count > 0 ) { submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexPreset , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9b9260f4f7a752ebbbd65353a499c71d42f5d14f92d2b104a0b2e7409b6c4c2d",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_source.c",
+    "source": "\"SMS presets\"",
+    "translation": "\"Vzory SMS\"",
+    "context": "{ submenu_reset ( app - > submenu ) ; submenu_set_header ( app - > submenu , <TEXT> ) ; for ( size_t i = 0",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f5cd8da8d4cc3d928e3f8ab9e7138c89197864b97007fd7b6db34e4bff4e7990",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_text.c",
+    "source": "\"Message text\"",
+    "translation": "\"Text zpravy\"",
+    "context": "; sim800_text_input_reset ( app - > text_input ) ; sim800_text_input_set_header_text ( app - > text_input , <TEXT> ) ; sim800_text_input_set_minimum_length ( app - > text_input",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c3cfb1a661c8a0f284f96cf144e0d6bf1524051979e45ff12fcf96ea88f8e92c",
+    "path": "applications/system/sim800/scenes/sim800_scene_start.c",
+    "source": "\"Basic\"",
+    "translation": "\"Zakladni\"",
+    "context": "( app - > submenu , ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexBasic , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9a187c6a0e401105502a0437bfc0dd344854066a38b24a79600c5df78445b52c",
+    "path": "applications/system/sim800/scenes/sim800_scene_start.c",
+    "source": "\"Saved\"",
+    "translation": "\"Ulozene\"",
+    "context": ", SubmenuIndexBasic , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexSaved , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "e1902c743a16929b29b8bd0d03b885e0c8017b9d20fb32f499628bfb48fc4c3d",
+    "path": "applications/system/sim800/scenes/sim800_scene_start.c",
+    "source": "\"Advanced\"",
+    "translation": "\"Pokrocile\"",
+    "context": ", SubmenuIndexSaved , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexAdvanced , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ae46908596dc688d50d5c113283a58766c2f7a2f295082f4070180c978ccd917",
+    "path": "applications/system/sim800/scenes/sim800_scene_start.c",
+    "source": "\"Add number\"",
+    "translation": "\"Pridat cislo\"",
+    "context": ", SubmenuIndexAdvanced , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexAddNumber , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ea8454f762a4e687070ee0c59a6193b281660dd1ab9534c8b7435143a6a02feb",
+    "path": "applications/system/sim800/scenes/sim800_scene_start.c",
+    "source": "\"SMS presets\"",
+    "translation": "\"Vzory SMS\"",
+    "context": ", SubmenuIndexAddNumber , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexPresets , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c3b77c251018c2a7b4700053e68225202ec782bb47abf08577a32e8ccc5df89f",
+    "path": "applications/system/sim800/scenes/sim800_scene_start.c",
+    "source": "\"Settings\"",
+    "translation": "\"Nastaveni\"",
+    "context": ", SubmenuIndexPresets , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexSettings , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "6dbe0cc7c5fb0dadf146826cfa41f8ed558fdab90aa0f9b2672e0ec1dcd05356",
+    "path": "applications/system/sim800/scenes/sim800_scene_start.c",
+    "source": "\"How to use\"",
+    "translation": "\"Navod\"",
+    "context": ", SubmenuIndexSettings , sim800_submenu_callback , app ) ; submenu_add_item ( app - > submenu , <TEXT> , SubmenuIndexHowto , sim800_submenu_callback , app ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8f326f7318b65d94dfcb42271b659988df17392e45d7e61e76382f87f547e5ba",
+    "path": "applications/system/sim800/scenes/sim800_scene_terminal.c",
+    "source": "\"Nothing received yet.\"",
+    "translation": "\"Zatim nic neprijato.\"",
+    "context": "- > text_box_store ) = = 0 ) { furi_string_set_str ( app - > text_box_store , <TEXT> ) ; } } static void sim800_terminal_show_log (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "20318a653b1572941d41fe91260519666c31d0dc201d77a7dbef6b356297ea4c",
+    "path": "applications/system/sim800/scenes/sim800_scene_terminal.c",
+    "source": "\"Send\"",
+    "translation": "\"Odeslat\"",
+    "context": ", sim800_widget_button_callback , app ) ; widget_add_button_element ( app - > widget , GuiButtonTypeCenter , <TEXT> , sim800_widget_button_callback , app ) ; scene_manager_set_scene_state (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "937859f7e74ce905e52b1f4cfaa0e98184b256472529582fa92641769ebc70a0",
+    "path": "applications/system/sim800/scenes/sim800_scene_terminal.c",
+    "source": "\"Nothing received yet.\"",
+    "translation": "\"Zatim nic neprijato.\"",
+    "context": "- > text_box_store ) = = 0 ) { furi_string_set_str ( app - > text_box_store , <TEXT> ) ; } text_box_reset ( app - >",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7dc43804bdeda4160df7c257068fbad2a9f26cfd75e4f89337fe92a14e36ff58",
+    "path": "applications/system/sim800/scenes/sim800_scene_terminal.c",
+    "source": "\"[UART not open]\"",
+    "translation": "\"[UART neni otevren]\"",
+    "context": "if ( ! sim800_uart_is_open ( app - > uart ) ) { sim800_log_append ( app , <TEXT> ) ; return ; } Sim800AtResult result ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8f391115b809319ea89be944d86016b98e1aeb9930db530bb167fc7f57e3f8c5",
+    "path": "applications/system/sim800/scenes/sim800_scene_terminal.c",
+    "source": "\"[timeout]\"",
+    "translation": "\"[cas vyprsel]\"",
+    "context": "NULL ) ; } if ( result = = Sim800AtResultTimeout ) { sim800_log_append ( app , <TEXT> ) ; } } void sim800_scene_terminal_on_enter ( void",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "fe1975dbafb952d26e5f1ef224916a754099bc9eb458ca360843165950eff62c",
+    "path": "applications/system/sim800/scenes/sim800_scene_terminal.c",
+    "source": "\"AT command\"",
+    "translation": "\"Prikaz AT\"",
+    "context": "; sim800_text_input_reset ( app - > text_input ) ; sim800_text_input_set_header_text ( app - > text_input , <TEXT> ) ; sim800_text_input_set_minimum_length ( app - > text_input",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "025e374d3bbb10c8dd38230b880a208f31c292a384bd1dc1e38264ee1b109c5d",
+    "path": "applications/system/sim800/scenes/sim800_scene_ussd.c",
+    "source": "\"USSD code\"",
+    "translation": "\"Kod USSD\"",
+    "context": "; sim800_text_input_reset ( app - > text_input ) ; sim800_text_input_set_header_text ( app - > text_input , <TEXT> ) ; sim800_text_input_set_minimum_length ( app - > text_input",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4850c1f00851db535574663e44dcc2e3b533022afa775c4ba70438670d6f070d",
+    "path": "applications/system/sim800/sim800_app.c",
+    "source": "\"New message (slot %s)\"",
+    "translation": "\"Nova zprava (poz. %s)\"",
+    "context": "0 ] ! = '\\0' ) { snprintf ( body , sizeof ( body ) , <TEXT> , app - > incoming_sms ) ; }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "211198795b3aeba1d0f227f9d87243861b51376093d6050d79708b66c3caccbe",
+    "path": "applications/system/sim800/sim800_app.c",
+    "source": "\"New message received\"",
+    "translation": "\"Prisla nova zprava\"",
+    "context": "> incoming_sms ) ; } else { snprintf ( body , sizeof ( body ) , <TEXT> ) ; } DialogMessage * msg = dialog_message_alloc",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "34f2697bd3e96dbb533cb2481534ed0247eb84dfd960b40a8b70769c6f7a729f",
+    "path": "applications/system/sim800/sim800_app.c",
+    "source": "\"New SMS\"",
+    "translation": "\"Nova SMS\"",
+    "context": ") ; } DialogMessage * msg = dialog_message_alloc ( ) ; dialog_message_set_header ( msg , <TEXT> , 64 , 4 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "19af8765e15d9f05328ec507ade7618ce1d10b7af76c7f6a4cc9ceded3ac05ca",
+    "path": "applications/system/sim800/sim800_app.c",
+    "source": "\"Close\"",
+    "translation": "\"Zavrit\"",
+    "context": ", body , 64 , 28 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( msg , <TEXT> , NULL , ) ; DialogMessageButton answer",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "2f6fd6537dbabcbf9b099bca7efefb13d070aafd491ffdb49636436de273d819",
+    "path": "applications/system/sim800/sim800_app.c",
+    "source": "\"Inbox\"",
+    "translation": "\"Prijate\"",
+    "context": ", 28 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( msg , , NULL , <TEXT> ) ; DialogMessageButton answer = dialog_message_show ( app",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "32ac1c2e1ba77d2c9c99cfb8b147f58aa566d7f610577eea7979cbeeae793a94",
+    "path": "applications/system/sim800/sim800_app.c",
+    "source": "\"Module returned an error\"",
+    "translation": "\"Modul vratil chybu\"",
+    "context": "{ switch ( result ) { case Sim800AtResultOk : return ; case Sim800AtResultError : return <TEXT> ; case Sim800AtResultTimeout : return ; case",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f5219523bfe57e21addd90ebb8b80886a8a0281ba39832e4867432ef6ff33b0b",
+    "path": "applications/system/sim800/sim800_app.c",
+    "source": "\"No answer from the module\"",
+    "translation": "\"Modul neodpovida\"",
+    "context": "case Sim800AtResultOk : return ; case Sim800AtResultError : return ; case Sim800AtResultTimeout : return <TEXT> ; case Sim800AtResultNotOpen : default : return",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "de472c8c8d0514e2b27187f331f9fca87ac100705887d5417937f1e034fc963f",
+    "path": "applications/system/sim800/sim800_app.c",
+    "source": "\"UART is not open\"",
+    "translation": "\"UART neni otevren\"",
+    "context": ": return ; case Sim800AtResultTimeout : return ; case Sim800AtResultNotOpen : default : return <TEXT> ; } } void sim800_widget_button_callback ( GuiButtonType result",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "956a338d57e35d22431e35333d1308c6be94af0d68a725259be10658557c4b44",
+    "path": "applications/system/sim800/views/sim800_call_view.c",
+    "source": "\"Dialing...\"",
+    "translation": "\"Vytacim...\"",
+    "context": "* sim800_call_state_text ( Sim800CallState state ) { switch ( state ) { case Sim800CallStateDialing : return <TEXT> ; case Sim800CallStateRinging : return ; case",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "58938a38a84ed62e252eea99c16701a2fa9902b77a7142ecff856afc302f1d07",
+    "path": "applications/system/sim800/views/sim800_call_view.c",
+    "source": "\"Ringing...\"",
+    "translation": "\"Vyzvani...\"",
+    "context": "{ switch ( state ) { case Sim800CallStateDialing : return ; case Sim800CallStateRinging : return <TEXT> ; case Sim800CallStateActive : return ; case",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b1c25fdcd289c3afb9b6f2100cddd08c7a2849cdab7fc60647d01fbf9dbeded2",
+    "path": "applications/system/sim800/views/sim800_call_view.c",
+    "source": "\"In call\"",
+    "translation": "\"Probiha hovor\"",
+    "context": "case Sim800CallStateDialing : return ; case Sim800CallStateRinging : return ; case Sim800CallStateActive : return <TEXT> ; case Sim800CallStateIncoming : return ; case",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "58ae237cbb945d171dd9bc55bb546fa6e3804dfa2a90dd39a4c0d285ddaf550f",
+    "path": "applications/system/sim800/views/sim800_call_view.c",
+    "source": "\"Incoming call\"",
+    "translation": "\"Prichozi hovor\"",
+    "context": "case Sim800CallStateRinging : return ; case Sim800CallStateActive : return ; case Sim800CallStateIncoming : return <TEXT> ; case Sim800CallStateEnded : return ; case",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "79a1c1d33369835ae6ee9986bddb79f77410e9861019e83bc7bb366995f28aef",
+    "path": "applications/system/sim800/views/sim800_call_view.c",
+    "source": "\"Call ended\"",
+    "translation": "\"Hovor ukoncen\"",
+    "context": "case Sim800CallStateActive : return ; case Sim800CallStateIncoming : return ; case Sim800CallStateEnded : return <TEXT> ; case Sim800CallStateFailed : default : return",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3540a93f82c1c37f75e0eae116f91267c5a043da574580301be7c053755d38bc",
+    "path": "applications/system/sim800/views/sim800_call_view.c",
+    "source": "\"Call failed\"",
+    "translation": "\"Hovor selhal\"",
+    "context": ": return ; case Sim800CallStateEnded : return ; case Sim800CallStateFailed : default : return <TEXT> ; } } static void sim800_call_draw_signal ( Canvas",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8cc21596cc06bc6bd3ea7d743b9195734edc771b45cb859ac2e8fda146ad9dc9",
+    "path": "applications/system/sim800/views/sim800_call_view.c",
+    "source": "\"No network\"",
+    "translation": "\"Neni sit\"",
+    "context": "- > operator_name ) ; } else { canvas_draw_str ( canvas , 2 , 9 , <TEXT> ) ; } sim800_call_draw_signal ( canvas , m",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "bada0398850bf44f0c53d9d4cc86ddbe379c00eec03590e362f3a0062db122b0",
+    "path": "applications/system/sim800/views/sim800_call_view.c",
+    "source": "\"Reject\"",
+    "translation": "\"Odmitnout\"",
+    "context": "} if ( m - > state = = Sim800CallStateIncoming ) { elements_button_left ( canvas , <TEXT> ) ; elements_button_center ( canvas , )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "df66417a54bc86a679459595fd3097aa591883fe5a557fe1d8bcceecda308f7f",
+    "path": "applications/system/sim800/views/sim800_call_view.c",
+    "source": "\"Answer\"",
+    "translation": "\"Prijmout\"",
+    "context": "= = Sim800CallStateIncoming ) { elements_button_left ( canvas , ) ; elements_button_center ( canvas , <TEXT> ) ; } else { if ( !",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "481f2e990fe0e04bde7d1e7b23246723a5087e226e45f801b73230f42a453fb1",
+    "path": "applications/system/sim800/views/sim800_call_view.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": "; } else { if ( ! m - > saved ) elements_button_left ( canvas , <TEXT> ) ; if ( m - > state",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "6f535b547e363c1c7a4139788ee680391f5cc5aa21c24aa1de497fc4ae2735cb",
+    "path": "applications/system/sim800/views/sim800_call_view.c",
+    "source": "\"Re-dial\"",
+    "translation": "\"Znovu\"",
+    "context": "Sim800CallStateEnded | | m - > state = = Sim800CallStateFailed ) { elements_button_center ( canvas , <TEXT> ) ; } else { elements_button_center ( canvas",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "90bfa5e1c427dabf435de7913935b90bcdf3384dc74b22eba692a2c4ae2016bd",
+    "path": "applications/system/sim800/views/sim800_call_view.c",
+    "source": "\"End\"",
+    "translation": "\"Konec\"",
+    "context": ") { elements_button_center ( canvas , ) ; } else { elements_button_center ( canvas , <TEXT> ) ; } if ( m - >",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9551b3fa351b5cbccfb9025471e45b08fbba560d9ea23034a0808dd2608fdba2",
+    "path": "applications/system/sim800/views/sim800_call_view.c",
+    "source": "\"Tones\"",
+    "translation": "\"Tony\"",
+    "context": "; } if ( m - > state = = Sim800CallStateActive ) elements_button_right ( canvas , <TEXT> ) ; } } static bool sim800_call_view_input (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "5b77df431fea641cf40557c45cce280e8961fe9976a833dfb9af7d31f1b14bb8",
+    "path": "applications/system/sim800/views/sim800_connect_view.c",
+    "source": "\"Connecting\"",
+    "translation": "\"Pripojuji\"",
+    "context": ", FontPrimary ) ; canvas_draw_str_aligned ( canvas , 64 , 16 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_set_font ( canvas , FontSecondary )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a267e59e0054f264a8ff798412ee6c55aa242d42ac76021d1dee4dccdea5b7eb",
+    "path": "applications/system/sim800/views/sim800_dtmf_view.c",
+    "source": "\"Tones\"",
+    "translation": "\"Tony\"",
+    "context": "; canvas_set_font ( canvas , FontSecondary ) ; canvas_draw_str ( canvas , 2 , 9 , <TEXT> ) ; if ( m - > sent",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "fbdea98b2b469de7b4f9a286c5e448f6deb2372e444cdf754d59b0be9f2b1137",
+    "path": "applications/system/sim800/views/sim800_entry_view.c",
+    "source": "\"Re-dial\"",
+    "translation": "\"Znovu\"",
+    "context": "elements_button_left ( canvas , ) ; elements_button_center ( canvas , m - > redial ? <TEXT> : ) ; elements_button_right ( canvas ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "237576db4445322cbb581762d3d3d5876698dcfba57c9e24eeb432e2edc07ebe",
+    "path": "applications/system/sim800/views/sim800_entry_view.c",
+    "source": "\"Call\"",
+    "translation": "\"Volat\"",
+    "context": "canvas , ) ; elements_button_center ( canvas , m - > redial ? : <TEXT> ) ; elements_button_right ( canvas , )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8e4f180d48b0da515975b830c1d648ff068f5ee95d1d0ab52f7bebc901a5fa85",
+    "path": "applications/system/sim800/views/sim800_entry_view.c",
+    "source": "\"Edit\"",
+    "translation": "\"Upravit\"",
+    "context": "canvas , m - > redial ? : ) ; elements_button_right ( canvas , <TEXT> ) ; } static bool sim800_entry_view_input ( InputEvent",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "06ea7764c8ba1727ab6a31c66c26a534114beccae5f7381f4bf09f0a87545370",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"Wiring\"",
+    "translation": "\"Zapojeni\"",
+    "context": "rx_pin ; } Sim800HowtoViewModel ; static const char * const sim800_howto_titles [ SIM800_HOWTO_PAGES ] = { <TEXT> , , , ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d0708487577656a03074b70fa7c061b0d7e3ea664cc3b8d9386142b6f29a1789",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"5V dropper\"",
+    "translation": "\"Snizeni 5V\"",
+    "context": "} Sim800HowtoViewModel ; static const char * const sim800_howto_titles [ SIM800_HOWTO_PAGES ] = { , <TEXT> , , , ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "e7dea43b1d4944bf352d9ffc4044ac0433a4fdfb1f28e249f098bc54819eafcf",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"TX divider\"",
+    "translation": "\"Delic TX\"",
+    "context": "; static const char * const sim800_howto_titles [ SIM800_HOWTO_PAGES ] = { , , <TEXT> , , , , }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "10bcd79252dd18d92e6ddaae695c3d950e687241160bb1421eda33d3b061b0e2",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"What it does\"",
+    "translation": "\"Funkce\"",
+    "context": "const char * const sim800_howto_titles [ SIM800_HOWTO_PAGES ] = { , , , <TEXT> , , , } ; static",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "cd6742ab2490d9c5733bdd042e9d4e8ae5de7147b4afe88d47e5e7a45b2912ee",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"Power & baud\"",
+    "translation": "\"Napajeni a baud\"",
+    "context": "* const sim800_howto_titles [ SIM800_HOWTO_PAGES ] = { , , , , <TEXT> , , } ; static const char",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "49d5b38e6915ca01a206a8a3fe9b8ef3daa48c1f7d260961c1e9d0bc8c695b75",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"Drives a SIM800 GSM module over the GPIO UART.\\n\"",
+    "translation": "\"Ovlada GSM modul SIM800 pres GPIO UART.\\n\"",
+    "context": "const char * const sim800_howto_text [ SIM800_HOWTO_PAGES ] = { , , , <TEXT> ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a8cd36dce28467798263b280fbc181cd094459c948d013cce3431c46b94d0ab7",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"Basic dials and texts by hand. Saved keeps numbers in /ext/phonebook and \"",
+    "translation": "\"Zakladni nabidka umoznuje volani a SMS. Ulozene uklada cisla do /ext/phonebook a \"",
+    "context": "char * const sim800_howto_text [ SIM800_HOWTO_PAGES ] = { , , , <TEXT> ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "1208be9eada7ec7ce69fd0ad98bd8fe0fbc5f7a80e6371c7424551d2ad8354dc",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"opens them from the Archive too. Advanced reaches the module itself: network, \"",
+    "translation": "\"otevira je i z Archivu. Pokrocile ovlada funkce modulu: sit, \"",
+    "context": "* const sim800_howto_text [ SIM800_HOWTO_PAGES ] = { , , , <TEXT> ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f766c8da1199b52efdb5d65aa5f2ce18a5770a0760e4f3ecfefe727253b0aec8",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"inbox, USSD, DTMF, audio, power and a raw AT terminal.\"",
+    "translation": "\"prijate SMS, USSD, DTMF, zvuk, napajeni a terminal AT.\"",
+    "context": "const sim800_howto_text [ SIM800_HOWTO_PAGES ] = { , , , <TEXT> ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "bcc2d8a3f08220d56fef46b4941fa7bd690156120fbc2b6485e5b50c14cb8a0c",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"SIM800C and SIM800L are the same modem here. A board with a regulator takes \"",
+    "translation": "\"SIM800C a SIM800L se ovladaji stejne. Desku s regulatorem lze napajet \"",
+    "context": "[ SIM800_HOWTO_PAGES ] = { , , , , <TEXT> ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "08649519092a1a4b96c00e0f52fbccf5fa1142dc561975b2ee79be86282cbe67",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"pin 1 (5 V, 1.2 A) directly. A bare module wants 3.4-4.4 V, so pin 1 kills it \"",
+    "translation": "\"primo z pinu 1 (5 V, 1.2 A). Holy modul vyzaduje 3.4-4.4 V: pin 1 ho znici \"",
+    "context": "SIM800_HOWTO_PAGES ] = { , , , , <TEXT> ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "fbafcac29c7b4f0bd9cec9142859a1e1a5dbaf360fc817a0c3d7cdef1a478e22",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"and 3V3 is too low to start it: drop pin 1 with the two diodes on page 2. The \"",
+    "translation": "\"a 3V3 na spusteni nestaci. Sniz napeti pinu 1 dvema diodami podle strany 2. \"",
+    "context": "] = { , , , , <TEXT> ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "cde9409180d1059bd6de8ecf63f7e5d09c4864cc922c6a885a60b8341e30bce9",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"2 A figure is a 577us burst at 12.5% duty, not a load - the average is ~250 mA \"",
+    "translation": "\"Hodnota 2 A je spicka 577us po 12.5% doby, nikoli trvaly odber. Prumer je ~250 mA \"",
+    "context": "= { , , , , <TEXT> ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4127c521cecbeba18fd7c2002c1e0042a0664260fa49d8e8f2d39b89a9d4ae46",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"and the cap covers the burst. Plug the module in with the Flipper powered off.\\n\"",
+    "translation": "\"a spicku pokryva kondenzator. Modul pripojuj pri vypnutem Flipperu.\\n\"",
+    "context": "{ , , , , <TEXT> ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4950180c4fc96b56b21f6fcfe458611e91a8e8b917d7cce1905a14c598ed194f",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"Set the same baud rate in Settings that the module runs at. 115200 is the \"",
+    "translation": "\"V Nastaveni zvol stejnou rychlost, jakou pouziva modul. Vychozi je 115200, \"",
+    "context": ", , , , <TEXT> ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3d00f2131429ebc1bcde674e47a1e49165fd6a61d98c93ec8490d4103bc0fb66",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"factory default, but boards ship re-set as low as 2400 and keep whatever \"",
+    "translation": "\"ale desky mohou mit uz od vyrobce i 2400 a pamatuji si rychlost, \"",
+    "context": ", , , , <TEXT> , ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b19c6cd3609b2640b19e11b3e1d17a87811c292eef0ff70f3a9fd8f9e4314b7f",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"AT+IPR last gave them. If nothing answers, run Advanced > Detect baud.\"",
+    "translation": "\"kterou naposledy nastavil AT+IPR. Bez odezvy spust Pokrocile > Zjistit rychlost.\"",
+    "context": ", , , <TEXT> , , }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "478a41787b9a2e466b4c555c3ef3876423bec9efc82ecc107c01f93f9a1de548",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"dBm and CSQ RSSI (0-31):\\n\"",
+    "translation": "\"dBm a CSQ RSSI (0-31):\\n\"",
+    "context": ", , , <TEXT> , } ; static",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "1fb3576b14e873846bdbe71a69ce84fd2ee24ee9e875e32e33a6894e646762a2",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"0-9: <-95 dBm (weak)\\n\"",
+    "translation": "\"0-9: <-95 dBm (slaby)\\n\"",
+    "context": ", , , <TEXT> , } ; static void",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "77b2ad9c862161935c1b4a2aed43f8c1eb4529baa0ffc16cf475f700aeba074e",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"15-19: -83..-75 (good)\\n\"",
+    "translation": "\"15-19: -83..-75 (dobry)\\n\"",
+    "context": ", , <TEXT> , } ; static void sim800_howto_wire (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a817fc28ebe2ac766ffec7703d1547530084014acbdbe5d4fb3fbcf1521b61d9",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"20-31: -73..-51 (great)\"",
+    "translation": "\"20-31: -73..-51 (vyborny)\"",
+    "context": ", , <TEXT> , } ; static void sim800_howto_wire ( Canvas",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "29c7927a2f4547cde9985bbc8ccb7ad490e124200ec8844453da6de9b1e3d411",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"VCC: 3.4-4.4V, see p2\"",
+    "translation": "\"VCC: 3.4-4.4V, str.2\"",
+    "context": ", true ) ; canvas_draw_str_aligned ( canvas , 64 , 61 , AlignCenter , AlignBottom , <TEXT> ) ; } static void sim800_howto_diode ( Canvas",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4235d407ee884ebe0492e2ff7c009177fe8e5adb5c400d66aa925df546f56dc1",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"2x 1N5401 - 3A silicon\"",
+    "translation": "\"2x 1N5401 - 3A Si\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 64 , 55 , AlignCenter , AlignBottom , <TEXT> ) ; canvas_draw_str_aligned ( canvas , 64 ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "852cf44d6f1302334bb7aab5429833aa1f3e763b846a9adc01c032cb193fd7d0",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"4700uF low-ESR 16V\"",
+    "translation": "\"4700uF nizke ESR 16V\"",
+    "context": ", ) ; canvas_draw_str_aligned ( canvas , 64 , 63 , AlignCenter , AlignBottom , <TEXT> ) ; } static void sim800_howto_draw_divider ( Canvas",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4fc7d06e8ffbcd837ef9911849ea64cbff54eb7a38d47e23e9aa6c252d0282b8",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"TX side only\"",
+    "translation": "\"Pouze strana TX\"",
+    "context": ", 2 , 38 , ) ; canvas_draw_str ( canvas , 2 , 46 , <TEXT> ) ; canvas_draw_str ( canvas , 2 ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c82503339e026f4ec0c6974ac6f8787a3e37b25870a69fe61ee198f68e4d289e",
+    "path": "applications/system/sim800/views/sim800_howto_view.c",
+    "source": "\"Direct works\"",
+    "translation": "\"Lze i primo\"",
+    "context": ", 2 , 46 , ) ; canvas_draw_str ( canvas , 2 , 54 , <TEXT> ) ; } static void sim800_howto_view_draw ( Canvas",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "61531103067c2cd664a79b82c1443a0a53f7b73c26d404869ef00e8b5b56efd4",
+    "path": "applications/system/sim800/views/sim800_status_view.c",
+    "source": "\"Status\"",
+    "translation": "\"Stav\"",
+    "context": "; canvas_set_font ( canvas , FontPrimary ) ; canvas_draw_str ( canvas , 2 , 10 , <TEXT> ) ; sim800_status_draw_bars ( canvas , m -",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4aade40b0ab3f388fcafccb53e7351c92872feb2b62e8602d9c2e92a38de5350",
+    "path": "applications/system/sim800/views/sim800_status_view.c",
+    "source": "\"No module on the UART.\\nCheck Settings.\"",
+    "translation": "\"Na UART neni modul.\\nOver nastaveni.\"",
+    "context": ", FontSecondary ) ; elements_multiline_text_aligned ( canvas , 64 , 34 , AlignCenter , AlignCenter , <TEXT> ) ; return ; } if ( m",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "397e2c274261ef6c486ad10b060276d639a10a4a0133529fde6669cc52624938",
+    "path": "applications/system/sim800/views/sim800_status_view.c",
+    "source": "\"no reading\"",
+    "translation": "\"bez udaju\"",
+    "context": "- > rssi > 31 ) { snprintf ( signal , sizeof ( signal ) , <TEXT> ) ; } else { snprintf ( signal",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "25dc264c643dd4cf1c3879622c8f6936a7540aab829e9ff6182c0c1c5a3b5b25",
+    "path": "applications/system/sim800/views/sim800_status_view.c",
+    "source": "\"Carrier\"",
+    "translation": "\"Oper.\"",
+    "context": "2 ) , m - > rssi ) ; } sim800_status_row ( canvas , 23 , <TEXT> , m - > operator_name ) ; sim800_status_row",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d7c40dd464423dc39ee9bb13fe16a3f86b1f035b45624387900e39fbbd19e190",
+    "path": "applications/system/sim800/views/sim800_status_view.c",
+    "source": "\"Network\"",
+    "translation": "\"Sit\"",
+    "context": "( canvas , 32 , , signal ) ; sim800_status_row ( canvas , 41 , <TEXT> , m - > registration ) ; sim800_status_row",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d4d7afca59a9e608f685d50ff8b75aff061a657632758e3f817b44b5c13fb4cd",
+    "path": "applications/system/sim800/views/sim800_status_view.c",
+    "source": "\"Power\"",
+    "translation": "\"Napeti\"",
+    "context": "50 , , m - > sim ) ; sim800_status_row ( canvas , 59 , <TEXT> , m - > power ) ; }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "286ae7c6ac34ede27a4dd13686c3557262b28a8efb71d5d51cc7b9b839fe5293",
+    "path": "applications/system/subghz_raw_editor/application.fam",
+    "source": "\"Sub-GHz RAW Edit\"",
+    "translation": "\"Editor Sub-GHz RAW\"",
+    "context": "App ( appid = , name = <TEXT> , apptype = FlipperAppType . EXTERNAL , targets",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "81a4c3f526c052df47cf6b753d5d9ff98009c0ac02ab81ff6650864079168261",
+    "path": "applications/system/subghz_raw_editor/src/app.h",
+    "source": "\"Sub-GHz RAW Edit\"",
+    "translation": "\"Editor Sub-GHz RAW\"",
+    "context": "128 # define MERGE_BUF_CHUNK 512 # define APP_VERSION # define APP_REPO # define APP_NAME <TEXT> # ifdef FW_ORIGIN_Official # define APP_CUSTOM_FW_FEATURES false #",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "1703f215a9d5f8f4440bd1b1c3c6d05090b966dc7559f1ec8979c7e05b80ee2c",
+    "path": "applications/system/subghz_raw_editor/src/decode.c",
+    "source": "\"Write failed\"",
+    "translation": "\"Zapis selhal\"",
+    "context": ") snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> ) ; return ok ; } void decoded_base_name",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "80343deed74c92a9fab0472d79560f4fdb804e075b520784888e9e64cea3f6fe",
+    "path": "applications/system/subghz_raw_editor/src/decode.c",
+    "source": "\"Locate\"",
+    "translation": "\"Najit\"",
+    "context": ", furi_string_get_cstr ( dc - > text ) ) ; widget_add_button_element ( w , GuiButtonTypeLeft , <TEXT> , button_ok_cb , & pc ) ; widget_add_button_element",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "09748b99f1d6a965ac8034924e630c1170d7353ae73c1e0a077def9a0da761a4",
+    "path": "applications/system/subghz_raw_editor/src/decode.c",
+    "source": "\"Save\"",
+    "translation": "\"Uloz\"",
+    "context": "GuiButtonTypeLeft , , button_ok_cb , & pc ) ; widget_add_button_element ( w , GuiButtonTypeRight , <TEXT> , button_ok_cb , & pc ) ; prompt_run",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b6a99b9879f2f39cbc55d56868909a0c0005bbb6ca1fd7be2e232c153b97f49c",
+    "path": "applications/system/subghz_raw_editor/src/decode.c",
+    "source": "\"Decoded: %u\"",
+    "translation": "\"Dekodovano: %u\"",
+    "context": "; char label [ 48 ] ; snprintf ( label , sizeof ( label ) , <TEXT> , ( unsigned ) dc - > n",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "084f9863ccb5f3a10498e0436acd46906c0fcc55f50c3abcc831e951c825717c",
+    "path": "applications/system/subghz_raw_editor/src/decode.c",
+    "source": "\"Nothing in A..B\"",
+    "translation": "\"Nic mezi A..B\"",
+    "context": "{ snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> ) ; return ; } while ( dc",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "70c85abad37f405277b573b8ebe564b9f7d3cc6ed8d47ff6996e44932cc12cc8",
+    "path": "applications/system/subghz_raw_editor/src/decode.c",
+    "source": "\"Low memory\\nfree %u, block %u\"",
+    "translation": "\"Malo pameti\\nvolno %u, blok %u\"",
+    "context": "{ snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> , ( unsigned ) memmgr_get_free_heap ( ) ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a2ea48cf089b437cd8f6b2651447c0e1228714116d480a9c109536d5548c08b2",
+    "path": "applications/system/subghz_raw_editor/src/decode.c",
+    "source": "\"Decoding...\"",
+    "translation": "\"Dekoduji...\"",
+    "context": "} snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> ) ; a - > status_until = furi_get_tick",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f5498b5b9eeee49570c7dc5b4f091903499fd84277d927f4d4a65a6878d2fbd8",
+    "path": "applications/system/subghz_raw_editor/src/decode.c",
+    "source": "\"Low memory\"",
+    "translation": "\"Malo pameti\"",
+    "context": "- > status , sizeof ( a - > status ) , dc . oom ? <TEXT> : ) ; a - > status_until",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d1287da8615f269fdf1cfaf2fb58d90183fdb7e56f1972998a475b4c91fb4445",
+    "path": "applications/system/subghz_raw_editor/src/decode.c",
+    "source": "\"No known protocol\"",
+    "translation": "\"Neznamy protokol\"",
+    "context": "status , sizeof ( a - > status ) , dc . oom ? : <TEXT> ) ; a - > status_until = furi_get_tick",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "bd8c30755f7ad333cffcc838b2fb642f657d033b9f1dc9314864f7ae3f5a5404",
+    "path": "applications/system/subghz_raw_editor/src/decode.c",
+    "source": "\"Located\"",
+    "translation": "\"Nalezeno\"",
+    "context": "; snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> ) ; a - > status_until = furi_get_tick",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7b63475ed7e2f152bca9f95e22e5d54b871e807c37aa1528aea82c0591820a17",
+    "path": "applications/system/subghz_raw_editor/src/edit_ops.c",
+    "source": "\"Nothing in A..B\"",
+    "translation": "\"Nic mezi A..B\"",
+    "context": "{ snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> ) ; return false ; } if (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ddcfbeb23ed0a666f9f80dcc8c05ff49a0aee95966819811e2b13be6760e0fb5",
+    "path": "applications/system/subghz_raw_editor/src/edit_ops.c",
+    "source": "\"Range too small\"",
+    "translation": "\"Prilis maly rozsah\"",
+    "context": "{ snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> ) ; return false ; } File *",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "49db9314afe952a2d62b514d700f7f6f2d5e070c307526b8676304112e793893",
+    "path": "applications/system/subghz_raw_editor/src/edit_ops.c",
+    "source": "\"Write failed\"",
+    "translation": "\"Zapis selhal\"",
+    "context": "; snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> ) ; return false ; } char hdr",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "31289d4d2edb7d94753d551ff944e3acbc329d41c2b9bb77326ac0b5a55ee3e1",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Cancelled\"",
+    "translation": "\"Zruseno\"",
+    "context": "; snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> ) ; while ( prompt_filename ( gui ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "db196cc444b6c2d6e734cd7d32d06aa329d118385f5c7bdfe591cf0b84ab1ac6",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Can't overwrite open file\"",
+    "translation": "\"Otevreny soubor nelze prepsat\"",
+    "context": ") snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> ) ; else if ( ! confirm (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "986b4a1d62e90b47705a3f019e6f46416a7a2143aeb440c098a65ce18615405d",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Name exists,\\noverwrite?\"",
+    "translation": "\"Nazev existuje,\\nprepsat?\"",
+    "context": "- > status ) , ) ; else if ( ! confirm ( gui , <TEXT> ) ) continue ; else write = true",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4e4ad848283e06061dab0dc67be7bd4b4e8a7581e84121e32743bb081a7dc557",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Saving...\"",
+    "translation": "\"Ukladam...\"",
+    "context": "= true ; break ; } if ( write ) { a - > busy = <TEXT> ; view_port_update ( vp ) ; const char",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "5cd65fc728bdbeb131cb0a028b56a60a743d6cd4d7d19cfb1871d54f48a90b4b",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Saved\\n%s.sub\"",
+    "translation": "\"Ulozeno\\n%s.sub\"",
+    "context": ") snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> , namebuf ) ; a - > busy",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "5390480649c431ba795d23710ce0d5b448fb0dafc3c7bb36d5c5d9fa8153d9be",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Nothing copied yet\"",
+    "translation": "\"Zatim nic nezkopirovano\"",
+    "context": "{ snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> ) ; furi_mutex_release ( a - > mutex",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "bb8bb2e1522458ce231c5444cfcae0d022d9075345df6b6e47db4fd49e9da783",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Range too small\"",
+    "translation": "\"Prilis maly rozsah\"",
+    "context": "{ snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> ) ; furi_mutex_release ( a - > mutex",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8a7334be445eb2ee5da1e7c75b0c208e5be19b43628a8f6ce72e14f74b72b3fd",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Copied %u samples\"",
+    "translation": "\"Zkopirovano %u vzorku\"",
+    "context": "( a - > status , sizeof ( a - > status ) , ok ? <TEXT> : , ( unsigned ) a -",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ebb37c27905ea0c0583b3f7286071f5adffcea5c53e377f5a20f19592d359a73",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Copy failed\"",
+    "translation": "\"Kopirovani selhalo\"",
+    "context": "- > status , sizeof ( a - > status ) , ok ? : <TEXT> , ( unsigned ) a - > clip_count",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4a057d6ec530332c813ee7dd13985595f8e83967396508adc9af542ebd059792",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Cannot cut\"",
+    "translation": "\"Nelze vyjmout\"",
+    "context": "< 2 ) { furi_mutex_release ( a - > mutex ) ; show_message ( dialogs , <TEXT> , , 30 ) ; furi_message_queue_reset (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7a63142682ae5be88ede189a2a52e6beeb01612913aa151c7e273dc7e7b2d51b",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"That would leave the\\nsignal empty.\"",
+    "translation": "\"Signal by zustal\\nprazdny.\"",
+    "context": ") { furi_mutex_release ( a - > mutex ) ; show_message ( dialogs , , <TEXT> , 30 ) ; furi_message_queue_reset ( queue )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f12d71ccfaf5d43a82354e9339feb125ce7e7cb326cd9307340d25fe7d596258",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Pasting...\"",
+    "translation": "\"Vkladam...\"",
+    "context": "( ! paste ) clip_store ( a ) ; a - > busy = paste ? <TEXT> : ; furi_mutex_release ( a - >",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4c448aa321b777856fdb401c7fce1e88690f28787cfd223439e22e5775e87188",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Cutting...\"",
+    "translation": "\"Vyjimam...\"",
+    "context": "paste ) clip_store ( a ) ; a - > busy = paste ? : <TEXT> ; furi_mutex_release ( a - > mutex )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "95405c03b9da13795ee3f99a5e40de09d5d8957f2289740b59abf851bef35827",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Pasted\"",
+    "translation": "\"Vlozeno\"",
+    "context": "( a - > status , sizeof ( a - > status ) , paste ? <TEXT> : ) ; else snprintf ( a",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "620562ba7115b54728681dc971330515da8181e047f237c60f2c4ceb2187af15",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Cut\"",
+    "translation": "\"Vyjmi\"",
+    "context": "- > status , sizeof ( a - > status ) , paste ? : <TEXT> ) ; else snprintf ( a - >",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "5a496bbae3d40bd7588725d83aec61199883deb4f9defe92c7ba2b3243cb203a",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"%s failed\\nSD card error\"",
+    "translation": "\"%s selhalo\\nChyba SD karty\"",
+    "context": "else snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> , paste ? : ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "076c505a75f887fc4e39e1f6666b8287ca8f48cb139f92959d3606df10d65973",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Paste\"",
+    "translation": "\"Vloz\"",
+    "context": "- > status , sizeof ( a - > status ) , , paste ? <TEXT> : ) ; a - > status_until",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ddc4444f47cd6801ee5d31ede20e4d8636d3d46c395a0a55917a6b1587bc44eb",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Cut\"",
+    "translation": "\"Vyjmi\"",
+    "context": "status , sizeof ( a - > status ) , , paste ? : <TEXT> ) ; a - > status_until = furi_get_tick",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9dec9cb7ed2457440eaf0af5ff3aa3ba11c36dbd7345539edc0ae35f8131792f",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Nothing to undo\"",
+    "translation": "\"Neni co vratit\"",
+    "context": "{ snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> ) ; a - > status_until = furi_get_tick",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ca97f5dfe917e2ba1a8e69df52901d02eaf5f30832acdc03fc453951d1fae010",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Undo back to before\"",
+    "translation": "\"Vratit pred upravu\"",
+    "context": "{ 0 } ; Submenu * sm = submenu_alloc ( ) ; submenu_set_header ( sm , <TEXT> ) ; char label [ 32 ] ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "99dcd80f5ebb2f4a437db5cb2abee6d1476dc72d8a448f136e6cf8d6bab01d35",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Undone\"",
+    "translation": "\"Vraceno\"",
+    "context": "( a - > status , sizeof ( a - > status ) , ok ? <TEXT> : ) ; a - > status_until",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "5a9ea4354a6c0fb37257991b56afa112a8c70b4636ee11c7be9193e5d8cd9920",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Undo failed\\nSD card error\"",
+    "translation": "\"Vraceni selhalo\\nChyba SD karty\"",
+    "context": "- > status , sizeof ( a - > status ) , ok ? : <TEXT> ) ; a - > status_until = furi_get_tick",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "de045cfa99749b7e4112ba31d21a1cf81f22ad820bbf6d75ad398a4059a5a69b",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Out of memory\"",
+    "translation": "\"Nedostatek pameti\"",
+    "context": "( app ) ) { show_message ( dialogs , app - > sd . out_of_memory ? <TEXT> : , app - > sd .",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "da916cd45ea0626041596d4466df24214db4f57a94975066c266a31d84e910d3",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"SD card error\"",
+    "translation": "\"Chyba SD karty\"",
+    "context": ") ) { show_message ( dialogs , app - > sd . out_of_memory ? : <TEXT> , app - > sd . out_of_memory ?",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "fd6e22c445d433cc508cc8d265ac85a63b49f429fe33ca33aacb9fbc7ef2c007",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Not enough free RAM.\\nReboot Flipper, then\\nopen the app first.\"",
+    "translation": "\"Malo volne RAM.\\nRestartuj Flipper a\\naplikaci spust prvni.\"",
+    "context": "> sd . out_of_memory ? : , app - > sd . out_of_memory ? <TEXT> : , 34 ) ; return false",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "916acc3a3ac4698c0b5051afc87c68c518aa6c39ba054aca78ce98485f9039f1",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Can't read the\\nworking copy.\"",
+    "translation": "\"Nelze nacist\\npracovni kopii.\"",
+    "context": ". out_of_memory ? : , app - > sd . out_of_memory ? : <TEXT> , 34 ) ; return false ; }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "fff1fcf1d56adb8817a44f1ab463468b2f8050d1a70912ba023c73ded8fbe9ee",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"RAM fits %u samples\\nat once. Reboot for\\na bigger window.\"",
+    "translation": "\"RAM pojme %u vzorku\\nnajednou. Restartem\\nzvetsis okno.\"",
+    "context": "; char msg [ 64 ] ; snprintf ( msg , sizeof ( msg ) , <TEXT> , ( unsigned ) app - > sd",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "229868b2384a41886519b11b7ce9fe94caeb82243752c29e7f9c923f6e941ead",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Low RAM\"",
+    "translation": "\"Malo RAM\"",
+    "context": ". cap ) ; DialogMessage * m = dialog_message_alloc ( ) ; dialog_message_set_header ( m , <TEXT> , 64 , 2 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "aac08d23413770832a228b8f7f26152fd7f51e11f437db42321aa86248563879",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Reboot\"",
+    "translation": "\"Restart\"",
+    "context": ", msg , 64 , 32 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( m , <TEXT> , NULL , ) ; DialogMessageButton b",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "7f3c808306d67492866ee5243e83845841813008d7561f1230d5aad2c1a5b6ae",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Continue\"",
+    "translation": "\"Pokracovat\"",
+    "context": ", 32 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( m , , NULL , <TEXT> ) ; DialogMessageButton b = dialog_message_show ( dialogs",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "82a3d96136db9bae3c2a3bea8cb9a57f9d5226fba125ec5241e16bf1bb5f073a",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Out of memory\"",
+    "translation": "\"Nedostatek pameti\"",
+    "context": "sizeof ( App ) ) ; if ( ! app ) { show_message ( dialogs , <TEXT> , , 32 ) ; return ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "c69cac7e11d4acd9cef89ec1c2a7824770a3bd137eed027853a080ec9d3533a8",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Not enough RAM to\\nopen the editor.\\nReboot Flipper.\"",
+    "translation": "\"Malo RAM pro\\nspusteni editoru.\\nRestartuj Flipper.\"",
+    "context": "App ) ) ; if ( ! app ) { show_message ( dialogs , , <TEXT> , 32 ) ; return ; } memset",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "22fc32cc2904f8934f225d2340880502a3f40d8a6e4dcd0263a29e7960d8b176",
+    "path": "applications/system/subghz_raw_editor/src/editor.c",
+    "source": "\"Unsupported protocol,\\nempty file or SD error\"",
+    "translation": "\"Neznamy protokol,\\nprazdny soubor/SD chyba\"",
+    "context": ") & & loaded ; if ( ! loaded ) show_message ( dialogs , APP_NAME , <TEXT> , 32 ) ; if ( loaded &",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "3c9200a7edf7036776d5436ca1194b18943c955cb4875a6dc81622f58d53df5a",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"Merge gap [ms]\"",
+    "translation": "\"Mezera spoje [ms]\"",
+    "context": "current , min_val , max_val ; if ( index = = ConfigItemGap ) { header = <TEXT> ; current = g_merge_gap_ms ; min_val = MERGE_GAP_MIN_MS",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4fe23c9b2ceb4f29dc5ad2853e1e65fae4b0436df390ddadd6ca21ff5567d3b7",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"Repeat each (max: \"",
+    "translation": "\"Opakovat (max: \"",
+    "context": "max_val = MERGE_GAP_MAX_MS ; } else if ( index = = ConfigItemRepeat ) { header = <TEXT> STR ( MERGE_REPEAT_MAX ) ; current =",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f974004007c635aa5e61ad56eab738772aef5e6114bb225f55d3020669643801",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"Normalize jitter\"",
+    "translation": "\"Vyrovnat casovani\"",
+    "context": "Menu * menu ) { VariableItem * it = variable_item_list_add ( menu - > config_list , <TEXT> , 2 , config_norm_changed_cb , menu ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "990fb1a5fc911cc9819aae3a46f937d1720bbeaa9c8fb651f528a533e2b54800",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"Merge gap\"",
+    "translation": "\"Mezera spoje\"",
+    "context": ": ) ; menu - > gap_item = variable_item_list_add ( menu - > config_list , <TEXT> , 3 , config_gap_changed_cb , menu ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "dfa567511c6bec44fbfe9c42467ff0d0c16c7384a4d4c8f1116965cf3eeb7643",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"Repeat\"",
+    "translation": "\"Opakovat\"",
+    "context": "> gap_item ) ; menu - > repeat_item = variable_item_list_add ( menu - > config_list , <TEXT> , MERGE_REPEAT_MAX - MERGE_REPEAT_MIN + 1 , config_repeat_changed_cb",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "75d903bfd737c47451cc96eb93a4d797efd07cd862e3c31addc54a487a3b0fb0",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"------ Read-only ------\"",
+    "translation": "\"------ Jen cteni ------\"",
+    "context": "* state = APP_CUSTOM_FW_FEATURES ? : ; variable_item_list_add ( menu - > config_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8fd8a0346db4f29cce939e01bf3e30ac47560f2d9d994799bbfab3cc885f5081",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"Custom buttons\"",
+    "translation": "\"Vlastni tlacitka\"",
+    "context": "1 , NULL , NULL ) ; it = variable_item_list_add ( menu - > config_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "d28c251c7dd67a5f7e29b166afbb0cfcc20becc29bdcf8b58a700a90dd2847b4",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"Keep counter\"",
+    "translation": "\"Zachovat citac\"",
+    "context": "variable_item_set_current_value_text ( it , state ) ; it = variable_item_list_add ( menu - > config_list , <TEXT> , 1 , NULL , NULL ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b2d2a3e88b530d76b2a02d2fac033041869cc1ffd0457c27e7fc253ff10b6779",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"\\e#\\e!     Sub-GHz RAW Edit     \\e!\\n\"",
+    "translation": "\"\\e#\\e!     Editor Sub-GHz RAW     \\e!\\n\"",
+    "context": "- > widget , 0 , 0 , SCREEN_W_PX , title_h , AlignCenter , AlignBottom , <TEXT> , false ) ; int scroll_element_offset = title_h",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "9e9413f9bf0dc541a4ce7530930d60cf05e0afadde72d077f47611a13ebcbd88",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"\\e#Version \"",
+    "translation": "\"\\e#Verze \"",
+    "context": "( menu - > widget , 0 , scroll_element_offset , SCREEN_W_PX , SCREEN_H_PX - scroll_element_offset , <TEXT> APP_VERSION APP_REPO",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "ad4ac81082a1fa28ee24619ee93a6585360ee4e79b5b058a8b47798f41975309",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"Enjoyed? Leave a star:\\n\"",
+    "translation": "\"Libi se? Dej hvezdu:\\n\"",
+    "context": "> widget , 0 , scroll_element_offset , SCREEN_W_PX , SCREEN_H_PX - scroll_element_offset , APP_VERSION <TEXT> APP_REPO",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "1364d386883dc7ed3dd3515d7fb7f4bb45bed2f582aeb91a945bdbc7807366bc",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"A tiny on-device waveform\\n\"",
+    "translation": "\"Maly editor prubehu\\n\"",
+    "context": "scroll_element_offset , SCREEN_W_PX , SCREEN_H_PX - scroll_element_offset , APP_VERSION APP_REPO <TEXT> ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "69e5de9a1c2aaa3d8c7892dfc6893543c59148966a16a9f7ba810b678aeba06a",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"editor for Flipper Zero that\\n\"",
+    "translation": "\"pro Flipper Zero, ktery\\n\"",
+    "context": ", SCREEN_W_PX , SCREEN_H_PX - scroll_element_offset , APP_VERSION APP_REPO <TEXT> ) ; }",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "071229d10f01914c05668ea4a61a54e26ef754f1e179218d85cc81cc2479b4bb",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"trims RAW .sub captures\\n\"",
+    "translation": "\"oreze zaznamy RAW .sub\\n\"",
+    "context": "SCREEN_W_PX , SCREEN_H_PX - scroll_element_offset , APP_VERSION APP_REPO <TEXT> ) ; } int32_t",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "cb46e9d32db33b24078697ce1853f45da652f57679012f488cbf21382ce0743e",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"down to just the part\\n\"",
+    "translation": "\"pouze na tu cast,\\n\"",
+    "context": ", SCREEN_H_PX - scroll_element_offset , APP_VERSION APP_REPO <TEXT> ) ; } int32_t subghz_raw_edit_app",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "082b5967803826e87b1a11417fbd4a409bfebf9bd21e9b32117f74b8ca3897d3",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"you care about.\\n\"",
+    "translation": "\"kterou potrebujes.\\n\"",
+    "context": "SCREEN_H_PX - scroll_element_offset , APP_VERSION APP_REPO <TEXT> ) ; } int32_t subghz_raw_edit_app (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a3ed2a14ca22124e1df592b5a56546c810551ef29997ea682ef6ea341f8259de",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"Full documentation available on the GitHub.\"",
+    "translation": "\"Uplna dokumentace je na GitHubu.\"",
+    "context": "scroll_element_offset , APP_VERSION APP_REPO <TEXT> ) ; } int32_t subghz_raw_edit_app ( void *",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8edbcf43df46049b6b937942a5e04c042d5caa39444b3e1520947a62eb2796f5",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"Select .sub file\"",
+    "translation": "\"Vybrat soubor .sub\"",
+    "context": "( menu - > submenu , APP_NAME ) ; submenu_add_item ( menu - > submenu , <TEXT> , MenuItemSelectFile , menu_submenu_cb , menu ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "fe38bc0a99a9995ba6488774765a0f98f535898768ce8502a6c4562abc4c6aa3",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"Merge .sub files\"",
+    "translation": "\"Spojit soubory .sub\"",
+    "context": ", MenuItemSelectFile , menu_submenu_cb , menu ) ; submenu_add_item ( menu - > submenu , <TEXT> , MenuItemMergeFiles , menu_submenu_cb , menu ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "13316491fa3dd441e031d91720938c49299ed60b2887244f8c9096b44d803f57",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"Config\"",
+    "translation": "\"Nastaveni\"",
+    "context": ", MenuItemMergeFiles , menu_submenu_cb , menu ) ; submenu_add_item ( menu - > submenu , <TEXT> , MenuItemConfig , menu_submenu_cb , menu ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "0c0ce2078390eb821ed4a7c58d35c5bf7ea60fb7bb6cf5496644a99f2dde772f",
+    "path": "applications/system/subghz_raw_editor/src/main.c",
+    "source": "\"About\"",
+    "translation": "\"O aplikaci\"",
+    "context": ", MenuItemConfig , menu_submenu_cb , menu ) ; submenu_add_item ( menu - > submenu , <TEXT> , MenuItemAbout , menu_submenu_cb , menu ) ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "dd1d013838e160da7bd22845ca7cf14b3854c7ae2f325976e9e1cda034b8e8fd",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Added %d file(s).\\n%u samples.\"",
+    "translation": "\"Pridano %d souboru.\\n%u vzorku.\"",
+    "context": "{ char msg [ 64 ] ; snprintf ( msg , sizeof ( msg ) , <TEXT> , n , ( unsigned ) total )",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "a8cd2d043573407adfa9be94fa4a34935966aa6f809624bdd65acc0d6b3999b4",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Merge .sub files\"",
+    "translation": "\"Spojit soubory .sub\"",
+    "context": ") total ) ; DialogMessage * m = dialog_message_alloc ( ) ; dialog_message_set_header ( m , <TEXT> , 64 , 2 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "af75d3ad56398420ed88217e616fe9e4239334b226049b8d0cb5141c7470d39b",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Add more\"",
+    "translation": "\"Pridat dalsi\"",
+    "context": ", 32 , AlignCenter , AlignCenter ) ; dialog_message_set_buttons ( m , , NULL , <TEXT> ) ; DialogMessageButton btn = dialog_message_show ( dialogs",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "cafd8e5f2537e312d18adc861feed4089f38a9dcb6c871b23aace477eec6344f",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Out of memory\"",
+    "translation": "\"Nedostatek pameti\"",
+    "context": "sizeof ( App ) ) ; if ( ! app ) { show_message ( dialogs , <TEXT> , , 32 ) ; return ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "63d5430af127653e6b4a4aab7e3d6f8a8124e195a7a883a508a0990efcb10053",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Not enough RAM to\\nstart merging.\\nReboot Flipper.\"",
+    "translation": "\"Malo RAM pro\\nspusteni spojovani.\\nRestartuj Flipper.\"",
+    "context": "App ) ) ; if ( ! app ) { show_message ( dialogs , , <TEXT> , 32 ) ; return ; } memset",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "76f75a8779a45aa1b597db1766537ae6b4d8cf27f3035879f097d2a834218448",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Out of memory\"",
+    "translation": "\"Nedostatek pameti\"",
+    "context": "= safe_malloc ( pcap ) ; if ( ! pbuf ) { show_message ( dialogs , <TEXT> , , 32 ) ; furi_mutex_free (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b161e7249074b38d38559ebccc387388baf0a64c6ab2ed5441f44d6c612685e1",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Not enough RAM to\\nstart merging.\\nReboot Flipper.\"",
+    "translation": "\"Malo RAM pro\\nspusteni spojovani.\\nRestartuj Flipper.\"",
+    "context": "( pcap ) ; if ( ! pbuf ) { show_message ( dialogs , , <TEXT> , 32 ) ; furi_mutex_free ( app -",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "e697d11ae502b0c94b737c62577a4fa8af993a994ee9edaec9ccba5bfe9f9c02",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Unsupported file\"",
+    "translation": "\"Nepodporovany soubor\"",
+    "context": ", load_vp ) ; if ( cnt = = 0 ) { show_message ( dialogs , <TEXT> , , 34 ) ; continue ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f542868f257fcd8805b022e9ffd67a54f830ab2baf670a32de03e548d24bd36e",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Unsupported protocol or file is empty\"",
+    "translation": "\"Neznamy protokol nebo prazdny soubor\"",
+    "context": ") ; if ( cnt = = 0 ) { show_message ( dialogs , , <TEXT> , 34 ) ; continue ; } if",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "6a19c9a45dd907b4600cc37788dbe2bc25ae7d3b7f74ff2dab4baca47a8ddc9f",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Merge: %lu.%02lu MHz\\nFile: %lu.%02lu MHz\"",
+    "translation": "\"Spoj: %lu.%02lu MHz\\nSoub: %lu.%02lu MHz\"",
+    "context": "{ char msg [ 128 ] ; snprintf ( msg , sizeof ( msg ) , <TEXT> , ( unsigned long ) ( freq /",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "57be935d52824370c266979b9e9d795af5389a03d142b092bc1f10b4bd0cd44e",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Frequency mismatch\"",
+    "translation": "\"Jina frekvence\"",
+    "context": ") ( ( f % 1000000 ) / 10000 ) ) ; show_message ( dialogs , <TEXT> , msg , 32 ) ; continue ;",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "eebf81a76d2dfffcfe0f4f25f0bf10c63380cb48e21f3de140019006f17ca81d",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Merge .sub files\"",
+    "translation": "\"Spojit soubory .sub\"",
+    "context": "! np ) { DialogMessage * m = dialog_message_alloc ( ) ; dialog_message_set_header ( m , <TEXT> , 64 , 2 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "47231c26f7a7be0f4c010c599320d4a737b86aa2603819df69a921677a7cbfb4",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Out of RAM for more\\nfiles. Merging what\\nwas added so far.\"",
+    "translation": "\"Malo RAM na dalsi\\nsoubory. Spojim jiz\\npridane soubory.\"",
+    "context": ", , 64 , 2 , AlignCenter , AlignTop ) ; dialog_message_set_text ( m , <TEXT> , 64 , 32 , AlignCenter , AlignCenter",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "10cf4103ff9b21776d154a98415d8413842a99300446f0af7f433171f673a638",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Merge failed\"",
+    "translation": "\"Spojeni selhalo\"",
+    "context": "> basename ) - 1 ) ; if ( ! built ) show_message ( dialogs , <TEXT> , , 32 ) ; else if",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "5ad38554f18003ebbb4867e22d347b0277a770c6080077a5f934c9fc907f8592",
+    "path": "applications/system/subghz_raw_editor/src/merge.c",
+    "source": "\"Out of RAM or\\nSD card error.\"",
+    "translation": "\"Malo RAM nebo\\nchyba SD karty.\"",
+    "context": ") - 1 ) ; if ( ! built ) show_message ( dialogs , , <TEXT> , 32 ) ; else if ( open_work",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "fd14d07d90e60761aa8d3e4f6455f7a69f4b29a01f857f00ee96b893295179f0",
+    "path": "applications/system/subghz_raw_editor/src/ui.c",
+    "source": "\"Back: cancel\"",
+    "translation": "\"Zpet: zrusit\"",
+    "context": "> protocol ) ; canvas_draw_str_aligned ( c , 127 , 7 , AlignRight , AlignBottom , <TEXT> ) ; canvas_draw_line ( c , 0 ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "48a9a7764e236cb89fddcadf74481ca41182fd69aed63e51967d96fdb151b7af",
+    "path": "applications/system/subghz_raw_editor/src/ui.c",
+    "source": "\"Name the file\"",
+    "translation": "\"Nazev souboru\"",
+    "context": "{ 0 } ; TextInput * ti = text_input_alloc ( ) ; text_input_set_header_text ( ti , <TEXT> ) ; text_input_set_result_callback ( ti , prompt_result_cb ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "998316e88ef63dd76913d5c6748596778292e5572a292411d5f34af24f676327",
+    "path": "applications/system/subghz_raw_editor/src/ui.c",
+    "source": "\"No\"",
+    "translation": "\"Ne\"",
+    "context": ", AlignCenter , AlignCenter , FontPrimary , question ) ; widget_add_button_element ( w , GuiButtonTypeLeft , <TEXT> , button_ok_cb , & pc ) ; widget_add_button_element",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "75570f3261570b56e22c0a5aa4fa9aaa35852fc457af78f7f3a5a1a5dd48c6d4",
+    "path": "applications/system/subghz_raw_editor/src/ui.c",
+    "source": "\"Yes\"",
+    "translation": "\"Ano\"",
+    "context": "GuiButtonTypeLeft , , button_ok_cb , & pc ) ; widget_add_button_element ( w , GuiButtonTypeRight , <TEXT> , button_ok_cb , & pc ) ; bool",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "1a592a6087f56ce6fd138c27db8bf9b7e4b9df5c3803e5743acd0372a8f46948",
+    "path": "applications/system/subghz_raw_editor/src/view.c",
+    "source": "\"View: %s\"",
+    "translation": "\"Pohled: %s\"",
+    "context": "0 , LINE2_BASE , l2 ) ; snprintf ( l1 , sizeof ( l1 ) , <TEXT> , zb ) ; snprintf ( l2 ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b22ae6ba3fd2d3d1dd990c0627b097ed6d55983b8070e9914c3735afdb818a11",
+    "path": "applications/system/subghz_raw_editor/src/view.c",
+    "source": "\"Marked: %s\"",
+    "translation": "\"Vyber: %s\"",
+    "context": ") , , zb ) ; snprintf ( l2 , sizeof ( l2 ) , <TEXT> , sl ) ; canvas_draw_str_aligned ( c ,",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "1db9b974d4e84a47dd2b219f37ab1a75d58bcd3162a5063ba80784fc55976e8a",
+    "path": "applications/system/subghz_raw_editor/src/view.c",
+    "source": "\"Cut\"",
+    "translation": "\"Vyjmi\"",
+    "context": "[ i ] ) ; static const char * const ops [ EditOps ] = { <TEXT> , , } ; const char",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "736c8dc224926b1a8e550cd42b718727e5ddfd6a1ffd4355b6c2cc32f5bb65e4",
+    "path": "applications/system/subghz_raw_editor/src/view.c",
+    "source": "\"Copy\"",
+    "translation": "\"Kopie\"",
+    "context": "] ) ; static const char * const ops [ EditOps ] = { , <TEXT> , } ; const char * labels",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f24c9cbefc58b093a1ba497c452e1bbfd317c25a13509c0719a19bbf7ca5e9ab",
+    "path": "applications/system/subghz_raw_editor/src/view.c",
+    "source": "\"Paste\"",
+    "translation": "\"Vloz\"",
+    "context": "; static const char * const ops [ EditOps ] = { , , <TEXT> } ; const char * labels [ MENU_ITEMS",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "732c885dbbf464da791516ac34207c98eb7d060451fd8c982e640827bc68dd7e",
+    "path": "applications/system/subghz_raw_editor/src/view.c",
+    "source": "\"Save\"",
+    "translation": "\"Uloz\"",
+    "context": ", , } ; const char * labels [ MENU_ITEMS ] = { <TEXT> , , ops [ a - >",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "81c48cbcc7dbf1c26ee96fd9480b81bd86da26342d68d9cbab331f8e379d472b",
+    "path": "applications/system/subghz_raw_editor/src/view.c",
+    "source": "\"Decode\"",
+    "translation": "\"Dekod\"",
+    "context": ", } ; const char * labels [ MENU_ITEMS ] = { , <TEXT> , ops [ a - > edit_op ]",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "8271941d5cac28611192958817a2aec312afded96e011490a4122a689b61e401",
+    "path": "applications/system/subghz_raw_editor/src/view.c",
+    "source": "\"Undo\"",
+    "translation": "\"Zpet\"",
+    "context": "MENU_ITEMS ] = { , , ops [ a - > edit_op ] , <TEXT> } ; for ( int i = 0",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "6636103d94197190efd60871899e9e3e72b43e6a6587814045a650eeae681ab2",
+    "path": "applications/system/subghz_raw_editor/src/view.c",
+    "source": "\"No RAM to zoom out\\nMove sideways\"",
+    "translation": "\"Malo RAM na oddaleni\\nPosun do stran\"",
+    "context": "{ snprintf ( a - > status , sizeof ( a - > status ) , <TEXT> ) ; a - > status_until = furi_get_tick",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "f82dd6353b779c2e0dfb662441cac39ca593369b91f68dcf5f27e5596c67ca8f",
+    "path": "applications/system/subghz_raw_editor/src/work.c",
+    "source": "\"Paste\"",
+    "translation": "\"Vloz\"",
+    "context": "unsigned ) ( k + 1 ) , e - > op = = EditPaste ? <TEXT> : , ( long ) e -",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "e2bd32eeec8686208d781f757437f2fdd917e2ee3264d91277676d7c964f8b40",
+    "path": "applications/system/subghz_raw_editor/src/work.c",
+    "source": "\"Cut\"",
+    "translation": "\"Vyjmi\"",
+    "context": "( k + 1 ) , e - > op = = EditPaste ? : <TEXT> , ( long ) e - > spl",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "4f2c1b39ed2e1e329be82e7b14e9556c3fdcfb1e6b59c5d587bdb15f84109301",
+    "path": "applications/main/archive/views/archive_browser_view.c",
+    "source": "\"Phone\"",
+    "translation": "\"Telefon\"",
+    "context": "[ ArchiveTabInfrared ] = , [ ArchiveTabBadUsb ] = , [ ArchiveTabPhone ] = <TEXT> , [ ArchiveTabU2f ] = , [",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "587ef1b8b6432b465517c8a775f7fc62dff5569087c4b453bf006efb46b41e3e",
+    "path": "applications/system/sim800/application.fam",
+    "source": "\"Drive a SIM800 GSM module over the GPIO UART: place and receive voice \"",
+    "translation": "\"Ovlada GSM modul SIM800 pres GPIO UART: odchozi i prichozi hovory, \"",
+    "context": ", fap_icon_assets_symbol = , fap_category = , fap_author = , fap_description = <TEXT> , fap_version = , fap_exclude_libs",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "caf3c583090a6efd379ef8e0e4a07923cd26bb5fc4c952736462c02a0940ca2e",
+    "path": "applications/system/sim800/application.fam",
+    "source": "\"calls, send SMS, keep a phonebook of numbers and SMS presets, and reach the module's \"",
+    "translation": "\"odesilani SMS, telefonni seznam a vzory zprav. Z jednoho mista ovlada \"",
+    "context": ", fap_icon_assets_symbol = , fap_category = , fap_author = , fap_description = <TEXT> , fap_version = , fap_exclude_libs =",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "cf51e2b6e019585c89b21c21b9f0952cafe81add594c8faff17e88c5404fcc6d",
+    "path": "applications/system/sim800/application.fam",
+    "source": "\"network, inbox, USSD, DTMF, audio and power commands from one place\"",
+    "translation": "\"sit, prijate SMS, USSD, DTMF, zvuk a napajeni modulu\"",
+    "context": "fap_icon_assets_symbol = , fap_category = , fap_author = , fap_description = <TEXT> , fap_version = , fap_exclude_libs = [",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "6134099a9efcb6b29064c3b9d4ee4ffdecbe45d0c4b2cccf89f31a2aa10ff825",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"ON\"",
+    "translation": "\"ZAP\"",
+    "context": ") = = 1 ; variable_item_set_current_value_text ( item , app - > settings . echo ? <TEXT> : ) ; sim800_uart_command ( app -",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "42ceb616412ff492b68bd231b7892121d29063797b036dc3f06eda9bf1e20ef4",
+    "path": "applications/system/sim800/scenes/sim800_scene_settings.c",
+    "source": "\"OFF\"",
+    "translation": "\"VYP\"",
+    "context": "= 1 ; variable_item_set_current_value_text ( item , app - > settings . echo ? : <TEXT> ) ; sim800_uart_command ( app - > uart",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "799a836bfc0e8e54754e9749c76102c0ab18ffb6dba3fe37b39daed7b6a8c19c",
+    "path": "applications/system/sim800/scenes/sim800_scene_status.c",
+    "source": "\" LOW!\"",
+    "translation": "\" NIZ!\"",
+    "context": ", ( strstr ( app - > power_alarm , ) ! = NULL ) ? <TEXT> : ) ; } sim800_status_view_set_power ( app",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b8eac0d6e71a81de50ba72cbc4c7dd10a50cd5f8bba42a05912e062787c2cd8c",
+    "path": "applications/system/sim800/scenes/sim800_scene_status.c",
+    "source": "\" HIGH!\"",
+    "translation": "\" VYS!\"",
+    "context": "strstr ( app - > power_alarm , ) ! = NULL ) ? : <TEXT> ) ; } sim800_status_view_set_power ( app - >",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "27e03d45a1340c530e610f536edddeb33663d7b6b2f0d0090b0b2205d4bcb252",
+    "path": "applications/system/sim800/scenes/sim800_scene_terminal.c",
+    "source": "\"Log\"",
+    "translation": "\"Zaznam\"",
+    "context": "> text_box_store ) , false ) ; widget_add_button_element ( app - > widget , GuiButtonTypeLeft , <TEXT> , sim800_widget_button_callback , app ) ; widget_add_button_element (",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "6f9f09b4812edae4814ff70f6594d6564cd571fc446f3292cb58fd4dcc402606",
+    "path": "applications/system/sim800/sim800_app.c",
+    "source": "\"unknown\"",
+    "translation": "\"nezname\"",
+    "context": "- > incoming_number [ 0 ] ! = '\\0' ) ? app - > incoming_number : <TEXT> ) ; } } else if ( event",
+    "origin": "reviewed-dev-20261202"
+  },
+  {
+    "id": "b83d6021e2db6fbddbd47c19dc46b27eacf0c4f1c365165bc19ae950bdc94421",
+    "path": "applications/system/subghz_raw_editor/application.fam",
+    "source": "\"Open a recorded RAW .sub capture, find the real signal in a sea of noice, pick start/end with the arrows and save just the trimmed burst.\"",
+    "translation": "\"Otevre zaznam RAW .sub, najde skutecny signal v sumu a umozni sipkami vybrat zacatek a konec a ulozit orezany signal.\"",
+    "context": ", fap_version = , fap_icon = , fap_icon_assets = , fap_description = <TEXT> , )",
+    "origin": "reviewed-dev-20261202"
   }
 ]

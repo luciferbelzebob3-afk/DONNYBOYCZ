@@ -259,7 +259,7 @@ void js_check_sdk_compatibility(struct mjs* mjs) {
         const char* message = (status == JsSdkCompatStatusFirmwareTooOld) ? "Zastaraly firmware" :
                                                                             "Zastaraly skript";
         if(!js_internal_compat_ask_user(message)) {
-            JS_ERROR_AND_RETURN(mjs, MJS_NOT_IMPLEMENTED_ERROR, "Incompatible script");
+            JS_ERROR_AND_RETURN(mjs, MJS_NOT_IMPLEMENTED_ERROR, "Nekompatibilni skript");
         }
     }
 }
@@ -278,6 +278,7 @@ static const char* extra_features[] = {
     "infrared-send",
     "subghz",
     "usbdisk",
+    "usbdisk-createimage",
     "vgm",
 };
 
@@ -326,7 +327,7 @@ void js_check_sdk_features(struct mjs* mjs) {
         FURI_LOG_E(TAG, "Script requests unsupported features");
 
         if(!js_internal_compat_ask_user("Nepodporovana funkce")) {
-            JS_ERROR_AND_RETURN(mjs, MJS_NOT_IMPLEMENTED_ERROR, "Incompatible script");
+            JS_ERROR_AND_RETURN(mjs, MJS_NOT_IMPLEMENTED_ERROR, "Nekompatibilni skript");
         }
     }
 }
