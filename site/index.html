@@ -120,7 +120,7 @@ table th,table td{padding:10px;border-bottom:1px solid var(--line);vertical-alig
 </div>
 <p class="small">Android 10 a novější · APK 106,3 MB · vydáno 2. prosince 2026. Aplikace a firmware mají vlastní číslování verzí.</p>
 <div class="app-notes">
-<div class="app-note"><h3>Co je nového v 1.0.2</h3><ul><li>Černobílý animovaný DonnyBoy na hlavní obrazovce.</li><li>Sjednocený katalog a požadavky na překlad a sestavení FAP.</li><li>Nabídka kompatibilního originálu při zamítnutí licence.</li></ul><p class="small">Produkční katalog a nasazení API zatím nebyly ověřeny. Dodatečné testy byly vynechány.</p></div>
+<div class="app-note"><h3>Českej Flipper dostává novej level!</h3><ul><li>Černobílej animovanej DonnyBoy na hlavní obrazovce.</li><li>Vlastní automatickej překlad aplikací: vybereš aplikaci v katalogu, klikneš na instalaci a pokud česká verze ještě není připravená, požadavek putuje na náš překladovej a build server. Ten zpracuje dostupnej zdrojovej kód, přeloží rozhraní do češtiny a sestaví FAP pro DONNY BOY CZ. Po schválení a zveřejnění kompatibilního balíčku ho aplikace stáhne a nainstaluje přímo do připojenýho Flipperu. Měj proto trochu strpení – za jedním kliknutím se může skrývat komplet překlad a kompilace.</li><li>Katalog už není jenom oficiální nabídka Flipperu: přidali jsme několik komunitních katalogů, repozitářů a dalších zdrojů neoficiálních aplikací. Všechno pěkně na jednom místě.</li><li>Aplikace z jinejch firmwarů? Náš build server má pravidla pro portování vybraných aplikací a úpravu jejich zdrojáku pro DONNY BOY CZ. Ne každá aplikace půjde převést, ale cílem je rozšířit nabídku i o původně nekompatibilní kousky.</li><li>Pokud licenci pro českou verzi nelze schválit, aplikace má nabídnout kompatibilní originál, pokud je dostupnej.</li></ul><p class="small">Produkční katalog, nasazení API a celý instalační proces zatím nejsou ověřený. Dodatečný testy byly vynechaný.</p></div>
 <div class="app-note"><h3>Upozornění na nový firmware</h3>
 <p>Na panelu otevři <strong>ⓘ → Zapnout oznámení</strong> a povol oznámení v Androidu. Aplikace pak na pozadí sleduje nová stabilní vydání DONNY BOY CZ.</p>
 <p>První kontrola uloží současnou verzi; upozorní až na další. Android plánuje kontroly přibližně po 15 minutách a úspora baterie je může odložit. Sledování můžeš ve stejném místě vypnout.</p>
@@ -139,7 +139,7 @@ table th,table td{padding:10px;border-bottom:1px solid var(--line);vertical-alig
     const v = r.tag_name.slice(1);
     const base = 'https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK';
     const apk = r.assets.find(a => a.name === 'DonnyBoy-'+v+'.apk' && a.size > 0 && a.browser_download_url === base+'/releases/download/'+r.tag_name+'/'+a.name);
-    if (!apk) return;
+    if (!apk || v === '1.0.2') return;
     const root = document.querySelector('#android');
     root.querySelector('.tag').textContent = 'ANDROID APLIKACE · '+v+' · NQLSH';
     const download = root.querySelector('.app-download');
