@@ -109,31 +109,53 @@ table th,table td{padding:10px;border-bottom:1px solid var(--line);vertical-alig
 <section class="android-app" id="android" aria-labelledby="android-title">
 <div class="app-intro">
 <img class="app-icon" src="https://raw.githubusercontent.com/luciferbelzebob3-afk/DONNYBOYCZAPK/e77ea17261c99d4e6a402468ac5286d3b215ee1d/assets/img/donnyboy_icon.png" width="1254" height="1254" alt="Ikona DonnyBoy: kluk v kapuci s tenkou černou konturou" loading="lazy" decoding="async">
-<div><span class="tag">ANDROID APLIKACE · 1.0.1 · NQLSH</span>
+<div><span class="tag">ANDROID APLIKACE · 1.0.2 · NQLSH</span>
 <h2 id="android-title">DonnyBoy pro Android</h2>
 <p>Flipper, soubory a aktualizace na jednom místě. Aplikace se otevře rovnou na panelu instalace a aktualizace DONNY BOY CZ. Nový vzhled má černý podklad, stříbrný text a oranžové detaily.</p></div>
 </div>
 <div class="actions">
-<a class="btn app-download" href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/releases/download/v1.0.1/DonnyBoy-1.0.1.apk">⬇ STÁHNOUT APK 1.0.1</a>
-<a class="btn secondary" href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/releases/tag/v1.0.1">POZNÁMKY K VYDÁNÍ</a>
+<a class="btn app-download" href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/releases/download/v1.0.2/DonnyBoy-1.0.2.apk">⬇ STÁHNOUT APK 1.0.2</a>
+<a class="btn secondary" href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/releases/tag/v1.0.2">POZNÁMKY K VYDÁNÍ</a>
 <a class="btn secondary" href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/tree/dev">ZDROJOVÝ KÓD APLIKACE</a>
 </div>
-<p class="small">Android 10 a novější · APK 106,6 MB · vydáno 24. listopadu 2026. Aplikace 1.0.1 a firmware 1.0.6 mají vlastní číslování verzí.</p>
+<p class="small">Android 10 a novější · APK 106,3 MB · vydáno 2. prosince 2026. Aplikace a firmware mají vlastní číslování verzí.</p>
 <div class="app-notes">
-<div class="app-note"><h3>Co je nového v 1.0.1</h3><ul>
-<li>Start přímo na panelu firmwaru, bez úvodní vstupní stránky.</li>
-<li>Pouze instalace a aktualizace DONNY BOY CZ. Ostatní firmwary ani vlastní archiv „Custom“ už v nabídce nejsou.</li>
-<li>Nová ikona kluka v kapuci, přepracované menu, ikony, karty, formuláře a horní lišty.</li>
-<li>Navigace Panel, Trezor, Aplikace a Dílna. Správa souborů, nástroje i připojení přes Bluetooth a USB zůstávají zachované.</li>
-</ul></div>
+<div class="app-note"><h3>Co je nového v 1.0.2</h3><ul><li>Černobílý animovaný DonnyBoy na hlavní obrazovce.</li><li>Sjednocený katalog a požadavky na překlad a sestavení FAP.</li><li>Nabídka kompatibilního originálu při zamítnutí licence.</li></ul><p class="small">Produkční katalog a nasazení API zatím nebyly ověřeny. Dodatečné testy byly vynechány.</p></div>
 <div class="app-note"><h3>Upozornění na nový firmware</h3>
 <p>Na panelu otevři <strong>ⓘ → Zapnout oznámení</strong> a povol oznámení v Androidu. Aplikace pak na pozadí sleduje nová stabilní vydání DONNY BOY CZ.</p>
 <p>První kontrola uloží současnou verzi; upozorní až na další. Android plánuje kontroly přibližně po 15 minutách a úspora baterie je může odložit. Sledování můžeš ve stejném místě vypnout.</p>
 </div>
 </div>
-<p class="small">APK je podepsané stejným klíčem jako verze 1.0.0, takže ho lze nainstalovat jako aktualizaci. U starého preview s jiným podpisem může Android vyžadovat odinstalování; tím se smažou místní data aplikace. Před vydáním prošla analýza kódu a všech 6 testů; ověřený je podpis a kontrolní součet. Připojení k fyzickému Flipperu zatím nebylo ověřené.</p>
-<p class="small"><a href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/releases/download/v1.0.1/SHA256SUMS">Kontrolní součet SHA-256</a> · <a href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/issues">Nahlásit chybu aplikace</a></p>
+<p class="small">APK je podepsané stejným klíčem jako verze 1.0.0, takže ho lze nainstalovat jako aktualizaci. U starého preview s jiným podpisem může Android vyžadovat odinstalování; tím se smažou místní data aplikace. Ověřený je podpis a kontrolní součet. Připojení k fyzickému Flipperu zatím nebylo ověřené.</p>
+<p class="small"><a href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/releases/download/v1.0.2/SHA256SUMS">Kontrolní součet SHA-256</a> · <a href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/issues">Nahlásit chybu aplikace</a></p>
 </section>
+<script>
+(async () => {
+  try {
+    const response = await fetch('https://api.github.com/repos/luciferbelzebob3-afk/DONNYBOYCZAPK/releases/latest', {cache:'no-cache'});
+    if (!response.ok) return;
+    const r = await response.json();
+    if (!/^v\d+\.\d+\.\d+$/.test(r.tag_name) || r.draft || r.prerelease) return;
+    const v = r.tag_name.slice(1);
+    const base = 'https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK';
+    const apk = r.assets.find(a => a.name === 'DonnyBoy-'+v+'.apk' && a.size > 0 && a.browser_download_url === base+'/releases/download/'+r.tag_name+'/'+a.name);
+    if (!apk) return;
+    const root = document.querySelector('#android');
+    root.querySelector('.tag').textContent = 'ANDROID APLIKACE · '+v+' · NQLSH';
+    const download = root.querySelector('.app-download');
+    download.href = apk.browser_download_url;
+    download.textContent = '⬇ STÁHNOUT APK '+v;
+    root.querySelector('.actions a:nth-child(2)').href = base+'/releases/tag/'+r.tag_name;
+    root.querySelector('.actions + p').textContent = 'Android 10 a novější · APK '+(apk.size/1000000).toFixed(1).replace('.',',')+' MB · vydáno '+new Date(r.published_at).toLocaleDateString('cs-CZ')+'. Aplikace a firmware mají vlastní číslování verzí.';
+    const note = root.querySelector('.app-note');
+    const title = document.createElement('h3'); title.textContent = 'Co je nového v '+v;
+    const body = document.createElement('p'); body.style.whiteSpace = 'pre-wrap'; body.textContent = (r.body || '').replace(/^# .*\n+/, '');
+    note.replaceChildren(title,body);
+    const checksum = root.querySelector('a[href$="/SHA256SUMS"]');
+    if (checksum) checksum.href = base+'/releases/download/'+r.tag_name+'/SHA256SUMS';
+  } catch (_) { /* Keep the last published static version. */ }
+})();
+</script>
 
 <section class="section" id="novinky-verze"><h2>Novinky DONNY BOY 1.0.6</h2><p>Vydání navazuje na 1.0.5 a sjednocuje výchozí grafiku celého systému.</p><ul><li>Donny Boy se svislýma očima nahrazuje delfína při emulaci, příjmu a čtení signálů i ve sdílených výsledkových a varovných obrázcích NFC, RFID, Sub-GHz, iButton a infraportu.</li><li>Devět nových portrétů pasu rozlišuje tři nálady a tři úrovně. Donnyho mají také obě animace zvýšení úrovně, úvodní průvodce, Bluetooth, U2F, DFU, reset PINu a odpojení USB.</li><li>Aktualizátor zobrazuje přesný nápis NAHRAVAM vedle Donnyho kapuce; průběh a stavové hlášky zůstávají čitelné.</li><li>Výchozí SD kolekci tvoří pouze 12 scén DONNY BOY / DARK SIGNAL včetně čtyř automobilových scén, celkem 320 snímků. Je přímo v aktualizačním balíčku a nevyžaduje ruční kopírování ani přepínání motivu.</li><li>Ze zdrojů a nového SD balíčku je odstraněno 38 původních složek animací. Před přípravou SD prostředků se čistí generovaný výstup, aby se staré animace nevracely při inkrementálním sestavení.</li><li>Staré systémové prostředky aktualizátor odstraňuje podle dosavadního instalačního manifestu. Ručně kopírované soubory mimo manifest se hromadně nemažou a nový výchozí manifest je nevybírá.</li><li>Vestavěný DONNY BOY DARK SIGNAL funguje bez SD i při chybě načtení. Donnyho mají také blokující a záložní animace; uložená nálada, zkušenosti a úroveň zůstávají zachované.</li><li>Nahrazené jsou i samostatné kopie obrázků přibalených aplikací HID, T5577, testu Sub-GHz a ukázky obrázků. Soubory cizích FAP aplikací mohou mít vlastní grafiku.</li><li>Web a README mají přehled změn, aktuální galerii dvanácti GIFů a nové náhledy emulace, příjmu a nálad. Kontrola distribučního balíčku odmítá původní animace navíc.</li><li>Základ zůstává Unleashed dev 53818b18 z 16. listopadu 2026, API 88.27. Tato verze nepřidává nový upstream ani nové rádiové protokoly; zachovává funkce z DONNY BOY CZ 1.0.5.</li></ul><figure><img src="assets/donny-mascot-preview.png" width="1536" height="400" alt="Donny Boy při emulaci a příjmu, portréty nálad a český průvodce" style="display:block;width:100%;height:auto;image-rendering:pixelated" loading="lazy"></figure><p><a href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/blob/dev/documentation/Release-1.0.6.md">Úplné poznámky k vydání a instalace</a></p></section>
 <section class="section release-gallery" id="animace" aria-labelledby="dark-signal">
