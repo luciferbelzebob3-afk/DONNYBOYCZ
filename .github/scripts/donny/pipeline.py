@@ -27,7 +27,15 @@ MODEL_BATCH_SIZE = lock_config()['batch_size']
 ROOT = Path('.donny')
 OUT = Path(os.environ.get('DONNY_OUTPUT', '/tmp/donny-output'))
 OUT.mkdir(parents=True, exist_ok=True)
-PROTECTED = ('.github/', '.translation-audit/', '.donny/', 'site/', 'README.md', 'scripts/version.py')
+PROTECTED = (
+    '.github/',
+    '.translation-audit/',
+    '.donny/',
+    'site/',
+    'README.md',
+    'scripts/version.py',
+    'assets/dolphin/external/manifest.txt',
+)
 
 
 def run(*args, check=True, **kwargs):
