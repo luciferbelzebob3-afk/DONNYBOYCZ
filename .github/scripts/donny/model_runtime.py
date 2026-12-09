@@ -76,7 +76,11 @@ def build_runtime(config, root):
     if binary.is_file() and stamp.is_file() and stamp.read_text().strip() == config['runtime_commit']:
         return binary
     source.mkdir(parents=True, exist_ok=True)
-    log = root / 'runtime-build.log'
+    # Keep compiler diagnostics inside the directory uploaded by analyze-ui.yml.
+    # The model cache lives under RUNNER_TEMP and is not included in the artifact.
+    diagnostic_dir = Path(os.environ.get('DONNY_OUTPUT', '/tmp/donny-output'))
+    diagnostic_dir.mkdir(parents=True, exist_ok=True)
+    log = diagnostic_dir / 'runtime-build.log'
     commands = [
         ['git', 'init', str(source)],
         ['git', '-C', str(source), 'fetch', '--depth=1', config['runtime_repository'], config['runtime_commit']],
