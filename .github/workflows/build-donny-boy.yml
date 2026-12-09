@@ -28,6 +28,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           submodules: recursive
+          fetch-depth: 0
 
       - name: Install build dependencies
         run: |
@@ -40,6 +41,7 @@ jobs:
             python3 \
             python3-pip \
             python3-venv \
+            python3-pil \
             git \
             make \
             cmake \
@@ -52,6 +54,12 @@ jobs:
             autoconf \
             automake \
             texinfo
+
+      - name: Regenerate DONNY BOY artwork
+        run: |
+          python3 scripts/donny_theme_assets.py
+          python3 scripts/donny_mascot_assets.py
+          python3 scripts/donny_cinematic_animations.py
 
       - name: Build compact release firmware and updater
         run: ./fbt -j "$(nproc)" COMPACT=1 DEBUG=0 updater_package
