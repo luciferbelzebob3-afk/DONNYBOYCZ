@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Native, pixel-aligned mascot variants; no firmware build required.
+"""Native, pixel-aligned DONNY BOY identity assets; no firmware build required.
 
 Keep icon names, bitmap sizes, animation frame order and timing for SDK/FAP
 compatibility. DB_* scenes are existing original artwork and are preserved.
@@ -24,26 +24,38 @@ def original(path):
 
 
 def character(level=1, mood='okay', blink=False):
+    """Android-icon identity: hood, black face, and eyes only; never draw a mouth."""
     im = hood()
     d = ImageDraw.Draw(im)
-    d.rectangle((12, 17, 16, 27), fill=0)
-    d.rectangle((23, 17, 27, 27), fill=0)
-    if blink:
-        for x in (13, 24):
-            d.line((x, 22, x+2, 22), fill=255)
-    else:
-        for x in (13, 24):
-            d.rectangle((x, 20 if mood == 'bad' else 18,
-                         x+1, 23 if mood == 'bad' else 25), fill=255)
+    # Keep both eyes at the same fixed height and make them clearly vertical.
+    eye_y = 19
     if mood == 'happy':
-        d.line([(14, 28), (19, 30), (24, 28)], fill=255)
-    elif mood == 'bad':
-        d.line([(14, 30), (19, 28), (24, 30)], fill=255)
-        d.line((28, 23, 28, 27), fill=255)
-    # Sleeve badges identify levels without changing the vertical-eye identity.
+        # Anime-style closed eyes: both inner corners rise toward the centre.
+        d.line([(11, 24), (14, 21), (17, 24)], fill=255, width=2)
+        d.line([(21, 24), (24, 21), (27, 24)], fill=255, width=2)
+    else:
+        if mood == 'bad':
+            # Angry brows sit above, not over, the vertical eyes.
+            d.line([(11, 17), (17, 19)], fill=255, width=2)
+            d.line([(21, 19), (27, 17)], fill=255, width=2)
+        if blink and mood != 'bad':
+            d.line((13, 22, 15, 22), fill=255, width=2)
+            d.line((23, 22, 25, 22), fill=255, width=2)
+        else:
+            d.rectangle((13, eye_y, 14, 25 if mood != 'bad' else 24), fill=255)
+            d.rectangle((23, eye_y, 24, 25 if mood != 'bad' else 24), fill=255)
+    # Sleeve marks identify levels; the face remains identical in every state.
     for n in range(level):
         d.line((14+n*4, 38, 15+n*4, 39), fill=255)
     return im
+
+
+def leaning_character(level=1, mood='okay', frame=0):
+    """DONNY BOY resting his back against the left screen edge, hood lowered."""
+    person = character(level, mood, frame % 8 == 3)
+    # A slight clockwise lean lowers the hood while keeping the eyes readable.
+    person = person.rotate(-7, resample=Image.Resampling.NEAREST, expand=False)
+    return person
 
 
 def scene(size, action='idle', frame=0, level=1, mood='okay', right=False):
@@ -54,10 +66,17 @@ def scene(size, action='idle', frame=0, level=1, mood='okay', right=False):
     cw = min(38, w-2, round(ch*38/42))
     if action == 'warning':
         cw = min(cw, w-15)
-    person = character(level, mood, frame % 8 == 3).resize((cw, ch), Image.Resampling.NEAREST)
-    x = w-cw-3 if right else 2 if w >= 59 else (w-cw)//2
+    if action in ('send', 'receive', 'scan'):
+        person = leaning_character(level, mood, frame)
+    else:
+        person = character(level, mood, frame % 8 == 3)
+    person = person.resize((cw, ch), Image.Resampling.NEAREST)
+    x = w-cw-3 if right else 0 if action in ('send', 'receive', 'scan') else 2 if w >= 59 else (w-cw)//2
     y = h-ch-1-(frame % 3 == 1)
     im.paste(person, (x, y))
+    if action in ('send', 'receive', 'scan') and w >= 59:
+        # The left border is the wall; Donny's back rests directly against it.
+        d.line((0, max(13, y+5), 0, h-1), fill=0)
     if action in ('send', 'receive', 'scan'):
         # Handheld transmitter and moving radio waves.
         bx = x+cw-4 if not right else x-10
@@ -197,8 +216,18 @@ def main():
         im.paste(scene((box[2]-box[0], box[3]-box[1]), mood='happy'), box[:2])
         save(path, im)
 
+    # Dedicated 32-frame radio/send animation: Donny leans against the left wall.
+    radio_scene = ROOT/'assets/dolphin/external/DB_DS_Vysilac_128x64'
+    for path in sorted(radio_scene.glob('frame_*.png')):
+        frame = int(path.stem.split('_')[-1])
+        with Image.open(path) as old:
+            im = scene(old.size, 'send', frame=frame, level=1, mood='okay')
+            # Preserve the original status/header strip.
+            im.paste(old.crop((0, 0, old.width, 13)), (0, 0))
+        save(path, im)
+
     # Legacy scenes are replaced completely, including dormant fallback scenes.
-    # Existing DB_* originals (hood, Matrix, radio, cars) remain unchanged.
+    # Active DB_* desktop scenes retain their original backgrounds and timing.
     for parent in ('internal', 'blocking', 'external'):
         for folder in sorted((ROOT/'assets/dolphin'/parent).iterdir()):
             if not folder.is_dir() or folder.name.startswith('DB_'):
@@ -229,7 +258,7 @@ def main():
 
     (ROOT/'documentation/DonnyMascotAssets.json').write_text(
         json.dumps({'format': '1-bit PNG', 'assets': sorted(changed)}, indent=2)+'\n')
-    print(f'Updated {len(changed)} mascot bitmaps; sizes and timing preserved.')
+    print(f'Updated {len(changed)} mascot bitmaps; sizes and timing preserved. Radio animation now uses the left-wall pose.')
 
 
 if __name__ == '__main__':
