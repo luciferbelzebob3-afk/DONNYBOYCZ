@@ -14,7 +14,6 @@ automobilové scény. Původní kolekce animací Unleashed se už nebalí.
 | Kluk ve stínu | `DB_Kluk_Stin_128x64` | 40 / 10 fps |
 | Prostorová kapuce | `DB_Kluk_3D_128x64` | 40 / 10 fps |
 | Auto – předek/zadek | `DB_Auto_Noc_128x64` | 8 / 6 fps – odlišená přední a zadní část |
-
 | Přístrojová deska | `DB_Auto_Budiky_128x64` | 8 / 6 fps |
 | Noční jízda | `DB_Auto_Jizda_128x64` | 8 / 6 fps |
 
