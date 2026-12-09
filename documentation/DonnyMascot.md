@@ -15,7 +15,7 @@ vystupující jiskry a zachovává stávající délku i rychlost snímků.
   úroveň počet značek na mikině. Obličej nikdy nemá ústa.
 - Obě jednoduché animace zvýšení úrovně, úvodní průvodce, Bluetooth, U2F,
   DFU, reset PINu a odpojení USB.
-- Plocha používá výchozí kolekci dvanácti scén `DB_*`. Starých 38 složek
+- Plocha používá výchozí kolekci šestnácti scén `DB_*`. Starých 38 složek
   animací je ze zdrojů odstraněných a do SD balíčku se nezahrnují.
   Blokující stavy a vestavěné záložní animace mají kapuci s mrkáním a pohybem.
 - Soukromé kopie obrázků v přibalených aplikacích HID, T5577,
