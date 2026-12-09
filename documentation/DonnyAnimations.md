@@ -6,7 +6,7 @@ automobilové scény. Původní kolekce animací Unleashed se už nebalí.
 | Název | Složka v `/ext/dolphin` | Snímky / rychlost |
 | --- | --- | --- |
 | Kapuce | `DB_DS_Kapuce_128x64` | 32 / 8 fps |
-| Noční vysílač | `DB_DS_Vysilac_128x64` | 32 / 8 fps |
+| Vysílání | `DB_DS_Vysilac_128x64` | 32 / 8 fps – DONNY BOY opřený zády o levou hranu, hlava s kapucí lehce skloněná |
 | Radar | `DB_DS_Radar_128x64` | 32 / 8 fps |
 | DONNY BOY | `DB_DS_Logo_128x64` | 32 / 8 fps |
 | Dech a pohled | `DB_Kluk_Dech_128x64` | 40 / 10 fps |
@@ -24,7 +24,7 @@ automobilové scény mají 8 snímků při 6 fps, tedy přibližně 1,33 sekundy
 Vybraná animace se přehrává 12 sekund. Výběr je náhodný a může vybrat stejnou scénu opakovaně.
 Všechny jsou povolené na úrovních 1–3 a v rozsahu nálady 0–14.
 
-Matrix používá padající sloupce pixelových znaků a postavu v kapuci s brýlemi.
+Všechny postavy používají vzhled Android ikony: kapuce, černý obličej a dvě svislé oči bez úst. Vysílání používá samostatnou 32snímkovou pózu opřenou o levou hranu. Matrix používá padající sloupce pixelových znaků a postavu v kapuci s brýlemi.
 Prostorová kapuce má perspektivní otáčení jednoduchého modelu a paralaxu;
 zařízení přehrává předem vykreslené bitmapy, nikoli 3D engine.
 Starší chůze ani nasazování kapuce nejsou součástí této kolekce.
