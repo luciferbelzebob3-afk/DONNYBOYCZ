@@ -59,6 +59,7 @@ jobs:
         run: |
           python3 scripts/donny_theme_assets.py
           python3 scripts/donny_mascot_assets.py
+          python3 scripts/donny_cinematic_animations.py
 
       - name: Build compact release firmware and updater
         run: ./fbt -j "$(nproc)" COMPACT=1 DEBUG=0 updater_package
