@@ -13,8 +13,8 @@ automobilové scény. Původní kolekce animací Unleashed se už nebalí.
 | Matrix | `DB_Kluk_Matrix_128x64` | 40 / 10 fps |
 | Kluk ve stínu | `DB_Kluk_Stin_128x64` | 40 / 10 fps |
 | Prostorová kapuce | `DB_Kluk_3D_128x64` | 40 / 10 fps |
-| Noční auto | `DB_Auto_Noc_128x64` | 8 / 6 fps |
-| Auto v garáži | `DB_Auto_Garaz_128x64` | 8 / 6 fps |
+| Auto – předek/zadek | `DB_Auto_Noc_128x64` | 8 / 6 fps – odlišená přední a zadní část |
+
 | Přístrojová deska | `DB_Auto_Budiky_128x64` | 8 / 6 fps |
 | Noční jízda | `DB_Auto_Jizda_128x64` | 8 / 6 fps |
 
@@ -71,3 +71,18 @@ Kontrola zároveň odmítne původní animace navíc v manifestu nebo SD balíč
 
 Úspěšné sestavení a kontrola souborů nejsou fyzický test zařízení. Nová verze
 zatím nebyla fyzicky otestována; dřívější testy se na ni automaticky nevztahují.
+
+## Cinematic animace
+
+Čtyři nové předrenderované 1bitové scény používají perspektivu a filmový pohyb
+kamery. Každá má 16 snímků při 8 fps v rozlišení 128 × 64 px:
+
+| Název | Složka | Efekt |
+| --- | --- | --- |
+| Perspektivní tunel | `DB_Cinema_Tunel_128x64` | Průlet do hloubky tunelu |
+| Rotující kostka | `DB_Cinema_Kostka_128x64` | Otáčení prostorového objektu |
+| Orbit | `DB_Cinema_Planeta_128x64` | Planeta a obíhající měsíc |
+| Noční město | `DB_Cinema_Mesto_128x64` | Pohyb kamery nad městem a perspektivní silnice |
+
+Jde o předrenderované 3D/pseudo-3D filmové sekvence, nikoli o běžící 3D engine.
+Animace garáže byla odstraněna z manifestu i zdrojových assetů.
