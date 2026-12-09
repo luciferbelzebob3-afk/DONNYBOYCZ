@@ -27,6 +27,9 @@ def character(level=1, mood='okay', blink=False):
     """Android-icon identity: hood, black face, and eyes only; never draw a mouth."""
     im = hood()
     d = ImageDraw.Draw(im)
+    # Remove the neutral eyes from the hood base before drawing the expression.
+    d.rectangle((12, 18, 16, 26), fill=0)
+    d.rectangle((22, 18, 26, 26), fill=0)
     # Keep both eyes at the same fixed height and make them clearly vertical.
     eye_y = 19
     if mood == 'happy':
@@ -174,8 +177,16 @@ def main():
             frame = int(path.stem.split('_')[-1])
             with Image.open(path) as old:
                 im = scene(old.size, frame=frame, level=2 if 'Levelup1' in str(path) else 3, mood='happy')
-            label(ImageDraw.Draw(im), (48, 18), 'DONNY BOY')
-            label(ImageDraw.Draw(im), (48, 32), 'LEVEL UP!')
+            draw = ImageDraw.Draw(im)
+            # A small rising sparkle makes the level-up cue readable without clutter.
+            sx = 39 + (frame % 6) * 2
+            sy = 17 - (frame % 6)
+            draw.line((sx, sy-4, sx, sy+4), fill=0, width=2)
+            draw.line((sx-4, sy, sx+4, sy), fill=0, width=2)
+            draw.line((sx-3, sy-3, sx+3, sy+3), fill=0)
+            draw.line((sx+3, sy-3, sx-3, sy+3), fill=0)
+            label(draw, (48, 18), 'DONNY BOY')
+            label(draw, (48, 32), 'LEVEL UP!')
             save(path, im)
             continue
         if action is not None:
