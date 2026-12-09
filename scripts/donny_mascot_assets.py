@@ -57,7 +57,7 @@ def leaning_character(level=1, mood='okay', frame=0):
     """DONNY BOY resting his back against the left screen edge, hood lowered."""
     person = character(level, mood, frame % 8 == 3)
     # A slight clockwise lean lowers the hood while keeping the eyes readable.
-    person = person.rotate(-7, resample=Image.Resampling.NEAREST, expand=False)
+    person = person.rotate(-7, resample=Image.Resampling.NEAREST, expand=False, fillcolor=255)
     return person
 
 
