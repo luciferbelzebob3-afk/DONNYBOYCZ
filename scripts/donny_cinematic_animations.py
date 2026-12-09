@@ -86,8 +86,7 @@ def city(i):
 def car(i):
     im=Image.new("1",(W,H),255); d=ImageDraw.Draw(im)
     # Eight-frame orbit: frontal three-quarter -> rear three-quarter.
-    t=i/8.0
-    rear=t>=1
+    rear=i>=4
     d.line((0,56,127,56),fill=0)
     d.ellipse((17,47,111,60),outline=0)
     if not rear:
