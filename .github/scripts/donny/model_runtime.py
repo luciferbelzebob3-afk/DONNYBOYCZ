@@ -86,7 +86,8 @@ def build_runtime(config, root):
         ['cmake', '-S', str(source), '-B', str(build), '-DCMAKE_BUILD_TYPE=Release',
          '-DGGML_NATIVE=OFF', '-DGGML_CUDA=OFF', '-DGGML_VULKAN=OFF',
          '-DLLAMA_BUILD_TESTS=OFF', '-DLLAMA_BUILD_EXAMPLES=OFF', '-DLLAMA_BUILD_SERVER=ON',
-         '-DLLAMA_CURL=OFF', '-DLLAMA_OPENSSL=OFF'],
+         '-DLLAMA_CURL=OFF', '-DLLAMA_OPENSSL=OFF',
+         '-DLLAMA_USE_PREBUILT_UI=OFF'],
         ['cmake', '--build', str(build), '--config', 'Release', '--target', 'llama-server', '-j', '4'],
     ]
     print('Sestavuji pripnuty llama.cpp pro CPU.', flush=True)
