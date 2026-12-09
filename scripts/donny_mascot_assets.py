@@ -2,7 +2,7 @@
 """Native, pixel-aligned DONNY BOY identity assets; no firmware build required.
 
 Keep icon names, bitmap sizes, animation frame order and timing for SDK/FAP
-compatibility. DB_* scenes are existing original artwork and are preserved.
+compatibility. The DB_DS_Vysilac scene is intentionally regenerated for the send pose.
 """
 import json
 import io
