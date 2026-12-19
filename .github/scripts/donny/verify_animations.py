@@ -54,11 +54,15 @@ def verify():
             assert name in members, 'Chybi soubor v instalaci: ' + name
             return resources.extractfile(members[name]).read()
         manifest = data('dolphin/manifest.txt').decode()
-        names = [line[6:] for line in manifest.splitlines() if line.startswith('Name: ')]
+        # Unleashed plays the level-up scenes by name (#1263); they ride along outside the rotation.
+        levelup = {'Levelup1_128x64', 'Levelup2_128x64'}
+        names = [line[6:] for line in manifest.splitlines()
+                 if line.startswith('Name: ') and line[6:] not in levelup]
         assert len(names) == len(ANIMATIONS) and set(names) == set(ANIMATIONS), \
             'SD manifest musi obsahovat jen vychozi kolekci DONNY BOY'
         bundled_names = {name.split('/')[1] for name in members
                          if name.startswith('dolphin/') and len(name.split('/')) > 2}
+        bundled_names -= levelup
         assert bundled_names == set(ANIMATIONS), \
             'V SD balicku zustaly puvodni nebo nezname animace'
         internal = Path('assets/dolphin/internal/manifest.txt').read_text()

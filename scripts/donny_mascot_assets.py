@@ -153,7 +153,10 @@ def main():
         changed.append(path.relative_to(ROOT).as_posix())
 
     icons = ROOT/'assets/icons'
-    for path in icons.rglob('*.png'):
+    # Unleashed loads the level-up animations from the SD card since #1263, so their frames moved
+    # from assets/icons/Animations to assets/dolphin/external; redraw them in both places.
+    levelup = sorted((ROOT/'assets/dolphin/external').glob('Levelup*/frame_*.png'))
+    for path in [*icons.rglob('*.png'), *levelup]:
         name = path.stem.lower()
         action = None
         if 'dolphin' in name or name.startswith('dolph_'):
@@ -241,7 +244,8 @@ def main():
     # Active DB_* desktop scenes retain their original backgrounds and timing.
     for parent in ('internal', 'blocking', 'external'):
         for folder in sorted((ROOT/'assets/dolphin'/parent).iterdir()):
-            if not folder.is_dir() or folder.name.startswith('DB_'):
+            # Level-up frames get their own DONNY BOY scene above; do not flatten them here.
+            if not folder.is_dir() or folder.name.startswith(('DB_', 'Levelup')):
                 continue
             meta = (folder/'meta.txt').read_text()
             bubble_x = re.search(r'^X: (\d+)', meta, re.M)
