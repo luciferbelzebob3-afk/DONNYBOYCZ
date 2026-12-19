@@ -21,12 +21,7 @@ void nfc_scene_detect_on_enter(void* context) {
     nfc_show_loading_popup(instance, false);
 
     // Setup view
-    popup_reset(instance->popup);
-    popup_set_header(instance->popup, "Ctu", 97, 15, AlignCenter, AlignTop);
-    popup_set_text(
-        instance->popup, "Priloz kartu\nk zadni strane Flipperu", 94, 27, AlignCenter, AlignTop);
-    popup_set_icon(instance->popup, 0, 8, &I_NFC_manual_60x50);
-    view_dispatcher_switch_to_view(instance->view_dispatcher, NfcViewPopup);
+    nfc_show_hold_card_popup(instance, "Ctu");
 
     nfc_detected_protocols_reset(instance->detected_protocols);
 

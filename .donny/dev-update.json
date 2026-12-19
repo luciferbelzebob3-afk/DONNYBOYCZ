@@ -1,22 +1,20 @@
 {
-  "upstream_sha": "789ec24e18b20f4bba9fd0873ce5f668b832bcb0",
-  "previous_upstream_sha": "53818b18f63e105baaf37ed8eac9a7def58ec8b1",
-  "fork_base_sha": "020e00add3a744e5a72ca58281856311d64f560c",
+  "upstream_sha": "3f3cedbaf9e3f1c562cd81d82c5537f0698f812e",
+  "previous_upstream_sha": "789ec24e18b20f4bba9fd0873ce5f668b832bcb0",
+  "fork_base_sha": "02c464f8c7c061da845fd9c3911b047cae75dc5b",
   "source_version": "1.0.7",
   "api": "88.27",
-  "date": "2026-12-02",
+  "date": "2026-12-19",
   "status": "translated_sources_prepared",
   "firmware_build": false,
   "github_actions_started": false,
   "release_published": false,
   "physical_device_test": false,
-  "translations": 350,
-  "sim800_help_pages": 13,
+  "translations": 142,
   "checks": {
-    "python_tests": 49,
-    "native_font_widths": "passed",
+    "python_tests": "passed",
     "translation_format_parameters": "passed",
-    "modem_wire_tokens": "passed",
+    "native_font_widths": "measured against u8g2 helvB08/haxrcorp4089",
     "git_diff_check": "passed"
   }
 }

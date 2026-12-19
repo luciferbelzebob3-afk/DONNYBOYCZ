@@ -573,7 +573,7 @@ def package():
     if p.get('theme') == 'DARK SIGNAL':
         shutil.copy2('site/assets/dark-signal-preview.png', assets / 'DARK-SIGNAL-nahled.png')
         shutil.copy2('documentation/DarkSignal.md', assets / 'DARK-SIGNAL-instalace.md')
-    if p.get('animation_count') in (8, 12):
+    if p.get('animation_count') in (8, 12, 15):
         shutil.copy2('documentation/DonnyAnimations.md', assets / 'ANIMACE-instalace.md')
         if not (assets / 'animace-overeni.json').is_file():
             raise RuntimeError('Chybi overeni animaci v instalacnim balicku')
