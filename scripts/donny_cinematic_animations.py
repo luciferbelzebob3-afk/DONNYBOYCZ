@@ -2,26 +2,22 @@
 """Generate the four DARK SIGNAL cinematic Flipper animations and the car views.
 
 The cinematic scenes share the look of DB_DS_*: black stage under the 13-row
-status bar, white line art and a short capital label on the bottom row in the
-5x7 alphabet of DB_DS_*. DONNY BOY himself is deliberately not in these scenes.
+status bar and white line art, with no caption. DONNY BOY himself is
+deliberately not in these scenes.
 Each loops seamlessly over 16 frames.
 """
 import math
-import sys
 from pathlib import Path
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "assets/dolphin/external"
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from donny_theme_assets import FONT  # noqa: E402  the 5x7 alphabet of DB_DS_*
 
 W, H = 128, 64
 FRAMES = 16
 TOP = 13                      # rows reserved for the status bar
 BLACK, WHITE = 0, 255
 BAYER = ((0, 8, 2, 10), (12, 4, 14, 6), (3, 11, 1, 9), (15, 7, 13, 5))
-LABEL_Y = 56                  # same baseline as TEMNY SIGNAL in DB_DS_Kapuce
 
 
 def lit(x, y, level):
@@ -33,17 +29,6 @@ def blank():
     im = Image.new("1", (W, H), BLACK)
     ImageDraw.Draw(im).rectangle((0, 0, W - 1, TOP - 1), fill=WHITE)
     return im, ImageDraw.Draw(im)
-
-
-def label(im, text, x=None):
-    width = sum(len(FONT[c][0]) + 1 for c in text) - 1
-    x = (W - width) // 2 if x is None else x
-    for c in text:
-        for yy, row in enumerate(FONT[c]):
-            for xx, bit in enumerate(row):
-                if bit == "1":
-                    im.putpixel((x + xx, LABEL_Y + yy), WHITE)
-        x += len(FONT[c][0]) + 1
 
 
 def tunnel(i):
@@ -74,8 +59,6 @@ def tunnel(i):
     d.ellipse((cx - 2, cy - 2, cx + 2, cy + 2), outline=WHITE)
     if i % 4 < 2:
         im.putpixel((cx, cy), WHITE)
-    d.rectangle((0, 55, W - 1, H - 1), fill=BLACK)
-    label(im, "PRULET SIGNALEM")
     return im
 
 
@@ -122,7 +105,6 @@ def cube(i):
         x = round(26 + t * 30)
         y = round(26 + t * 3)
         d.rectangle((x, y, x + 1, y + 1), fill=WHITE)
-    label(im, "DEKODUJI DATA")
     return im
 
 
@@ -180,8 +162,6 @@ def planet(i):
     for n in range(3):
         rr = 4 + ((i * 2 + n * 6) % 18)
         d.arc((30 - rr, 34 - rr, 30 + rr, 34 + rr), -60, 0, fill=WHITE)
-    d.rectangle((0, 55, W - 1, H - 1), fill=BLACK)
-    label(im, "SATELIT SPOJEN")
     return im
 
 
@@ -232,8 +212,6 @@ def city(i):
     if i % 4 < 2:
         d.rectangle((91, 34, 93, 36), fill=WHITE)
         d.arc((86, 29, 98, 41), -60, 60, fill=WHITE)
-    d.rectangle((0, 55, W - 1, H - 1), fill=BLACK)
-    label(im, "NOCNI MESTO")
     return im
 
 

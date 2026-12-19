@@ -55,11 +55,11 @@ def label(draw, xy, text, color=0):
 def hood(size=(38,42)):
     im=Image.new('1',size,255);d=ImageDraw.Draw(im)
     d.polygon([(19,0),(8,9),(3,27),(3,32),(0,41),(37,41),(34,32),(34,27),(29,9)],fill=0)
-    d.line([(19,3),(11,11),(7,26),(9,32),(19,36),(29,32),(31,26),(27,11),(19,3)],fill=255,width=1)
-    # No mouth or grin line: like the Android icon, the face outline ends in the chin.
+    # The hood opening runs off the bottom edge, slanting slightly outward:
+    # no chin and no mouth, only the face framed by the hood.
+    d.line([(7,41),(6,33),(7,26),(11,11),(19,3),(27,11),(31,26),(32,33),(31,41)],fill=255,width=1)
     # The same vertical-eye identity as the animated character.
     d.rectangle((13,19,14,25),fill=255);d.rectangle((24,19,25,25),fill=255)
-    d.line([(9,35),(7,41)],fill=255);d.line([(29,35),(31,41)],fill=255)
     return im
 
 def components(im):
@@ -77,11 +77,12 @@ def components(im):
     return result
 
 def remove_mouth(im,centers):
-    """Erase the grin-like collar lines under the eyes and close the face with a chin.
+    """Erase the grin-like collar lines under the eyes.
 
-    Like the Android icon, DONNY BOY has no mouth: below the eyes the face is
-    empty down to a pointed chin that sits on the solid shoulder bar. The face
-    edges are found on the eye row, so turned heads in DB_Kluk_3D keep their hood.
+    DONNY BOY has no mouth and no chin: below the eyes the face stays empty and
+    the edges of the hood opening continue down to the shoulders, slanting
+    slightly outward. The edges are found on the eye row, so turned heads in
+    DB_Kluk_3D keep their hood.
     """
     (lx,ly),(rx,ry)=sorted(centers)
     row=(ly+ry)//2
@@ -105,8 +106,8 @@ def remove_mouth(im,centers):
     d=ImageDraw.Draw(im)
     d.rectangle((left-1,top,right+1,bar-1),fill=0)
     if hooded:
-        mid=(lx+rx+1)//2
-        d.line([(left,top),(mid,bar-1),(right,top)],fill=255)
+        d.line([(left,top),(left-2,bar-1)],fill=255)
+        d.line([(right,top),(right+2,bar-1)],fill=255)
 
 LAST_CENTERS={}
 

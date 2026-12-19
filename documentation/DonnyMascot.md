@@ -2,7 +2,8 @@
 
 Grafika používá jednotný vzhled podle ikony Android aplikace: bílá obrysová
 kapuce, černý obličej a pouze dvě svislé bílé oči. Ústa ani úsměv se nekreslí,
-ani čáry límce pod obličejem, které působily jako úsměv; obličej končí bradou.
+ani čáry límce pod obličejem, které působily jako úsměv, ani brada. Okraje
+otvoru kapuce pokračují šikmo mírně ven až k dolnímu okraji.
 Šťastný výraz má místo očí dvě šikmé anime čárky, vnitřní konce nahoře;
 naštvaný výraz má čárky šikmo dolů k nosu (zamračení) a pod každou drobnou
 svislou čárku jako náznak oka.
