@@ -33043,7 +33043,7 @@
     "id": "cd426e8f4ae91b7452e83836bab80e5f9ebe4e5bef35ce76f6824674aa5bc148",
     "path": "applications/services/desktop/views/desktop_view_quick_settings.c",
     "source": "\"Vibro\"",
-    "translation": "\"Vibr.\"",
+    "translation": "\"Vibro\"",
     "context": "- 1 , } , { 53 , 33 , 26 , - 1 , <TEXT> } , { 82 , 33 , 28",
     "origin": "reviewed-dev-20261219"
   },
@@ -33051,7 +33051,7 @@
     "id": "e265f5d21869d0f9940319bd37df76d7bb4ebeaf2b11d97aab4020d0a38dda19",
     "path": "applications/services/desktop/views/desktop_view_quick_settings.c",
     "source": "\"Right\"",
-    "translation": "\"Prav.\"",
+    "translation": "\"->\"",
     "context": "28 , 0 , } , { 53 , 49 , 25 , 0 , <TEXT> } , { 81 , 49 , 34",
     "origin": "reviewed-dev-20261219"
   },
@@ -33059,7 +33059,7 @@
     "id": "9a8bffba7ee1d0d5a12fade88f680431cc563007e536af7a8ba82f5c19edc804",
     "path": "applications/services/desktop/views/desktop_view_quick_settings.c",
     "source": "\"Left\"",
-    "translation": "\"Lev.\"",
+    "translation": "\"<-\"",
     "context": "* label = ( index = = DesktopQuickSettingsIndexHand & & m - > left_hand ) ? <TEXT> : buttons [ i ] . text ;",
     "origin": "reviewed-dev-20261219"
   }

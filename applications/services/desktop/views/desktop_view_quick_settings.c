@@ -140,16 +140,16 @@ static void desktop_quick_settings_draw_callback(Canvas* canvas, void* model) {
     } buttons[] = {
         {53, 17, 20, 0, "BT"},
         {76, 17, 36, -1, "Atrapa"},
-        {53, 33, 26, -1, "Vibr."},
+        {53, 33, 26, -1, "Vibro"},
         {82, 33, 28, 0, "Ticho"},
-        {53, 49, 25, 0, "Prav."},
+        {53, 49, 25, 0, "->"},
         {81, 49, 34, 0, "Skryty"}};
     const bool states[] = {
         m->bluetooth, m->dummy, m->vibro, m->volume == 0, m->left_hand, m->stealth};
     for(size_t i = 0; i < COUNT_OF(buttons); ++i) {
         const unsigned index = DesktopQuickSettingsIndexBluetooth + i;
         const char* label =
-            (index == DesktopQuickSettingsIndexHand && m->left_hand) ? "Lev." : buttons[i].text;
+            (index == DesktopQuickSettingsIndexHand && m->left_hand) ? "<-" : buttons[i].text;
         desktop_quick_settings_button(
             canvas,
             buttons[i].x,
