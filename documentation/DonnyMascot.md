@@ -1,9 +1,11 @@
 # DONNY BOY místo delfína
 
 Grafika používá jednotný vzhled podle ikony Android aplikace: bílá obrysová
-kapuce, černý obličej a pouze dvě svislé bílé oči. Ústa ani úsměv se nekreslí.
-Šťastný výraz používá zavřené anime oči ve tvaru obráceného V; naštvaný výraz
-má zamračené obočí a pod ním dvě krátké svislé oči.
+kapuce, černý obličej a pouze dvě svislé bílé oči. Ústa ani úsměv se nekreslí,
+ani čáry límce pod obličejem, které působily jako úsměv; obličej končí bradou.
+Šťastný výraz má místo očí dvě šikmé anime čárky, vnitřní konce nahoře;
+naštvaný výraz má čárky šikmo dolů k nosu (zamračení) a pod každou drobnou
+svislou čárku jako náznak oka.
 
 Při emulaci a vysílání DONNY BOY stojí u levého okraje, zády opřený o pomyslnou
 stěnu, s lehce skloněnou kapucí. Level-up používá jednoduchou animaci
@@ -11,7 +13,7 @@ vystupující jiskry a zachovává stávající délku i rychlost snímků.
 Úspěch, uložení, smazání a varování mají vlastní symboly.
 
 - NFC, LF RFID, Sub-GHz, iButton, infraport a sdílené dialogy.
-- Devět portrétů pasu: tři nálady × tři úrovně. Náladu odlišují pouze oči a obočí,
+- Devět portrétů pasu: tři nálady × tři úrovně. Náladu odlišují pouze oči,
   úroveň počet značek na mikině. Obličej nikdy nemá ústa.
 - Obě jednoduché animace zvýšení úrovně, úvodní průvodce, Bluetooth, U2F,
   DFU, reset PINu a odpojení USB.

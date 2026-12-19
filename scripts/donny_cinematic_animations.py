@@ -2,8 +2,9 @@
 """Generate the four DARK SIGNAL cinematic Flipper animations and the car views.
 
 The cinematic scenes share the look of DB_DS_*: black stage under the 13-row
-status bar, white line art, DONNY BOY in his hood taken from DB_DS_Kapuce and
-a short capital label on the bottom row. Each loops seamlessly over 16 frames.
+status bar, white line art and a short capital label on the bottom row in the
+5x7 alphabet of DB_DS_*. DONNY BOY himself is deliberately not in these scenes.
+Each loops seamlessly over 16 frames.
 """
 import math
 import sys
@@ -45,39 +46,8 @@ def label(im, text, x=None):
         x += len(FONT[c][0]) + 1
 
 
-def donny():
-    """DONNY BOY from DB_DS_Kapuce frame 0, plus a mask of his solid silhouette."""
-    src = Image.open(OUT / "DB_DS_Kapuce_128x64" / "frame_0.png").convert("1")
-    sprite = src.crop((42, 18, 88, 55))
-    sw, sh = sprite.size
-    # Everything not reachable from the border without crossing a white pixel is inside him.
-    outside = set()
-    todo = [(x, y) for x in range(sw) for y in (0, sh - 1)] + [(x, y) for y in range(sh) for x in (0, sw - 1)]
-    while todo:
-        p = todo.pop()
-        if p in outside or not (0 <= p[0] < sw and 0 <= p[1] < sh) or sprite.getpixel(p):
-            continue
-        outside.add(p)
-        x, y = p
-        todo += [(x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)]
-    mask = Image.new("1", (sw, sh), 0)
-    for y in range(sh):
-        for x in range(sw):
-            if (x, y) not in outside:
-                mask.putpixel((x, y), 255)
-    return sprite, mask
-
-
-SPRITE, MASK = donny()
-
-
-def put_donny(im, x, y):
-    im.paste(BLACK, (x, y), MASK)
-    im.paste(WHITE, (x, y), SPRITE)
-
-
 def tunnel(i):
-    """Signal tunnel: frames rush past DONNY BOY standing at its mouth."""
+    """Signal tunnel: frames rush toward the viewer from a light at its end."""
     im, d = blank()
     cx, cy = 64, 33
     for k in range(6):
@@ -93,23 +63,25 @@ def tunnel(i):
             d.line((box[2], max(TOP + 1, box[1]), box[2], min(54, box[3])), fill=WHITE)
     for sx, sy in ((-1, -1), (1, -1), (-1, 1), (1, 1)):
         d.line((cx + sx * 4, cy + sy * 2, cx + sx * 74, cy + sy * 28), fill=WHITE)
-    # Chevrons from DB_DS_Kapuce pulse outward on both sides.
+    # Chevrons from DB_DS_Kapuce pulse on both sides.
     phase = (i // 2) % 4
     for n in range(3):
         if n <= phase:
             ox = 6 + n * 6
             d.line((ox + 4, 27, ox, 31, ox + 4, 35), fill=WHITE)
             d.line((W - 1 - ox - 4, 27, W - 1 - ox, 31, W - 1 - ox - 4, 35), fill=WHITE)
+    d.rectangle((cx - 3, cy - 2, cx + 3, cy + 2), fill=BLACK)
+    d.ellipse((cx - 2, cy - 2, cx + 2, cy + 2), outline=WHITE)
+    if i % 4 < 2:
+        im.putpixel((cx, cy), WHITE)
     d.rectangle((0, 55, W - 1, H - 1), fill=BLACK)
-    put_donny(im, 41, 18)
     label(im, "PRULET SIGNALEM")
     return im
 
 
 def cube(i):
-    """DONNY BOY decodes a rotating data cube."""
+    """A mast streams data into a rotating wireframe cube."""
     im, d = blank()
-    put_donny(im, 2, 18)
     a = i * (math.tau / 4) / FRAMES               # a quarter turn; a cube repeats after it
     tilt = 0.5
     pts = []
@@ -121,7 +93,7 @@ def cube(i):
                 Y = y * math.cos(tilt) - Z * math.sin(tilt)
                 Z = y * math.sin(tilt) + Z * math.cos(tilt) + 4.0
                 pts.append((X, Y, Z))
-    cx, cy = 90, 30
+    cx, cy = 76, 30
     proj = [(cx + p[0] * 52 / p[2], cy + p[1] * 52 / p[2]) for p in pts]
     edges = [(0, 1), (0, 2), (0, 4), (1, 3), (1, 5), (2, 3), (2, 6), (3, 7), (4, 5), (4, 6), (5, 7), (6, 7)]
     far = max(range(8), key=lambda k: pts[k][2])
@@ -137,18 +109,25 @@ def cube(i):
         if k != far:
             x, y = proj[k]
             d.rectangle((round(x) - 1, round(y) - 1, round(x) + 1, round(y) + 1), fill=WHITE)
-    # Bits stream from his hand into the cube.
+    # A mast on the left streams bits into the cube.
+    d.line((14, 50, 14, 24), fill=WHITE)
+    d.line((10, 50, 14, 40, 18, 50), fill=WHITE)
+    d.rectangle((13, 22, 15, 24), fill=WHITE)
+    for n in range(1, 3):
+        if (i // 2 + n) % 2:
+            r = 3 + n * 3
+            d.arc((14 - r, 23 - r, 14 + r, 23 + r), -50, 50, fill=WHITE)
     for n in range(4):
         t = ((n + i / 4) % 4) / 4
-        x = round(46 + t * 26)
-        y = round(43 - t * 9)
+        x = round(26 + t * 30)
+        y = round(26 + t * 3)
         d.rectangle((x, y, x + 1, y + 1), fill=WHITE)
     label(im, "DEKODUJI DATA")
     return im
 
 
 def planet(i):
-    """A ringed planet with a satellite answering DONNY BOY's call."""
+    """A ringed planet with a satellite answering a ground dish."""
     im, d = blank()
     a = i * math.tau / FRAMES
     for k, (x, y) in enumerate(((60, 16), (75, 44), (121, 18), (117, 50), (66, 30), (126, 36))):
@@ -192,18 +171,22 @@ def planet(i):
     ring(front=True)
     if sat_front:
         satellite()
-    # Signal arcs travel from DONNY BOY toward the planet.
-    for n in range(2):
-        rr = 6 + ((i * 2 + n * 8) % 16)
-        d.arc((44 - rr, 30 - rr, 44 + rr, 30 + rr), -35, 35, fill=WHITE)
+    # A ground dish sends arcs toward the planet.
+    d.line((6, 52, 40, 52), fill=WHITE)
+    d.line((18, 52, 22, 44, 26, 52), fill=WHITE)
+    d.chord((10, 30, 34, 54), 200, 340, outline=WHITE)
+    d.line((22, 44, 30, 34), fill=WHITE)
+    d.rectangle((29, 33, 31, 35), fill=WHITE)
+    for n in range(3):
+        rr = 4 + ((i * 2 + n * 6) % 18)
+        d.arc((30 - rr, 34 - rr, 30 + rr, 34 + rr), -60, 0, fill=WHITE)
     d.rectangle((0, 55, W - 1, H - 1), fill=BLACK)
-    put_donny(im, 2, 18)
     label(im, "SATELIT SPOJEN")
     return im
 
 
 def city(i):
-    """DONNY BOY on a rooftop while the night city slides past."""
+    """The night city slides past a rooftop antenna."""
     im, d = blank()
     d.ellipse((108, 15, 117, 24), fill=WHITE)
     d.ellipse((105, 13, 114, 22), fill=BLACK)
@@ -242,15 +225,14 @@ def city(i):
     near, near_mask = row(128, 2, 6, 19, True)
     for ox in (-((i * 8) % 128), 128 - ((i * 8) % 128)):
         im.paste(near, (ox, 0), near_mask)
-    # Rooftop with a blinking antenna next to him.
-    d.rectangle((30, 49, 97, 54), fill=BLACK, outline=WHITE)
-    d.line((92, 49, 92, 36), fill=WHITE)
+    # A blinking antenna on the nearest roof.
+    d.line((92, 54, 92, 36), fill=WHITE)
+    d.line((88, 54, 92, 46, 96, 54), fill=WHITE)
     d.line((89, 40, 95, 40), fill=WHITE)
     if i % 4 < 2:
         d.rectangle((91, 34, 93, 36), fill=WHITE)
         d.arc((86, 29, 98, 41), -60, 60, fill=WHITE)
     d.rectangle((0, 55, W - 1, H - 1), fill=BLACK)
-    put_donny(im, 41, 18)
     label(im, "NOCNI MESTO")
     return im
 

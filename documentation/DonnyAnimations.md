@@ -78,11 +78,13 @@ kamery. Každá má 16 snímků při 8 fps v rozlišení 128 × 64 px:
 
 | Název | Složka | Efekt |
 | --- | --- | --- |
-| Perspektivní tunel | `DB_Cinema_Tunel_128x64` | Průlet do hloubky tunelu |
-| Rotující kostka | `DB_Cinema_Kostka_128x64` | Otáčení prostorového objektu |
-| Orbit | `DB_Cinema_Planeta_128x64` | Planeta a obíhající měsíc |
-| Noční město | `DB_Cinema_Mesto_128x64` | Pohyb kamery nad městem a perspektivní silnice |
+| Perspektivní tunel | `DB_Cinema_Tunel_128x64` | PRULET SIGNALEM: rámy letí ze světla na konci tunelu |
+| Rotující kostka | `DB_Cinema_Kostka_128x64` | DEKODUJI DATA: stožár posílá data do otáčející se drátěné kostky |
+| Orbit | `DB_Cinema_Planeta_128x64` | SATELIT SPOJEN: planeta s prstencem, satelit a pozemní anténa |
+| Noční město | `DB_Cinema_Mesto_128x64` | NOCNI MESTO: dvě vrstvy paralaxy a blikající anténa na střeše |
 
+Scény jsou v motivu DARK SIGNAL (černé pozadí, bílá linková kresba, popisek
+písmem TEMNY SIGNAL) a záměrně v nich není postava DONNY BOYE.
 Jde o předrenderované 3D/pseudo-3D filmové sekvence, nikoli o běžící 3D engine.
 Animace garáže byla odstraněna z manifestu i zdrojových assetů.
 

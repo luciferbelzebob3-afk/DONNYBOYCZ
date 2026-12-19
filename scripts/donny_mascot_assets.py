@@ -33,20 +33,22 @@ def character(level=1, mood='okay', blink=False):
     # Keep both eyes at the same fixed height and make them clearly vertical.
     eye_y = 19
     if mood == 'happy':
-        # Anime-style closed eyes: both inner corners rise toward the centre.
-        d.line([(11, 24), (14, 21), (17, 24)], fill=255, width=2)
-        d.line([(21, 24), (24, 21), (27, 24)], fill=255, width=2)
+        # Anime-style closed eyes: one slanted stroke each, inner ends raised.
+        d.line([(11, 24), (16, 20)], fill=255, width=2)
+        d.line([(22, 20), (27, 24)], fill=255, width=2)
+    elif mood == 'bad':
+        # Frown: the strokes slope down toward the nose, with a tiny tick
+        # under each one as a hint of the eye.
+        d.line([(11, 19), (16, 22)], fill=255, width=2)
+        d.line([(22, 22), (27, 19)], fill=255, width=2)
+        d.line((13, 22, 13, 24), fill=255)
+        d.line((25, 22, 25, 24), fill=255)
+    elif blink:
+        d.line((13, 22, 15, 22), fill=255, width=2)
+        d.line((23, 22, 25, 22), fill=255, width=2)
     else:
-        if mood == 'bad':
-            # Angry brows sit above, not over, the vertical eyes.
-            d.line([(11, 17), (17, 19)], fill=255, width=2)
-            d.line([(21, 19), (27, 17)], fill=255, width=2)
-        if blink and mood != 'bad':
-            d.line((13, 22, 15, 22), fill=255, width=2)
-            d.line((23, 22, 25, 22), fill=255, width=2)
-        else:
-            d.rectangle((13, eye_y, 14, 25 if mood != 'bad' else 24), fill=255)
-            d.rectangle((23, eye_y, 24, 25 if mood != 'bad' else 24), fill=255)
+        d.rectangle((13, eye_y, 14, 25), fill=255)
+        d.rectangle((23, eye_y, 24, 25), fill=255)
     # Sleeve marks identify levels; the face remains identical in every state.
     for n in range(level):
         d.line((14+n*4, 38, 15+n*4, 39), fill=255)

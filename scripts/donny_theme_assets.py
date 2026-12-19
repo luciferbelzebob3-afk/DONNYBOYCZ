@@ -56,7 +56,7 @@ def hood(size=(38,42)):
     im=Image.new('1',size,255);d=ImageDraw.Draw(im)
     d.polygon([(19,0),(8,9),(3,27),(3,32),(0,41),(37,41),(34,32),(34,27),(29,9)],fill=0)
     d.line([(19,3),(11,11),(7,26),(9,32),(19,36),(29,32),(31,26),(27,11),(19,3)],fill=255,width=1)
-    d.line([(8,30),(18,34),(29,30)],fill=255,width=2)
+    # No mouth or grin line: like the Android icon, the face outline ends in the chin.
     # The same vertical-eye identity as the animated character.
     d.rectangle((13,19,14,25),fill=255);d.rectangle((24,19,25,25),fill=255)
     d.line([(9,35),(7,41)],fill=255);d.line([(29,35),(31,41)],fill=255)
@@ -76,6 +76,40 @@ def components(im):
         xs,ys=zip(*points);result.append(((min(xs),min(ys),max(xs),max(ys)),points))
     return result
 
+def remove_mouth(im,centers):
+    """Erase the grin-like collar lines under the eyes and close the face with a chin.
+
+    Like the Android icon, DONNY BOY has no mouth: below the eyes the face is
+    empty down to a pointed chin that sits on the solid shoulder bar. The face
+    edges are found on the eye row, so turned heads in DB_Kluk_3D keep their hood.
+    """
+    (lx,ly),(rx,ry)=sorted(centers)
+    row=(ly+ry)//2
+    left=lx-1
+    while left>0 and not im.getpixel((left,row)):left-=1
+    right=rx+2
+    while right<127 and not im.getpixel((right,row)):right+=1
+    hooded=lx-left<=12 and right-rx<=12
+    if not hooded:
+        # The hood edge is not on the eye row yet (DB_Kluk_Stin while it rises):
+        # clear the usual face width and leave out the chin, which would float.
+        left,right=lx-7,rx+8
+    eye_bottom=max(ly,ry)+2
+    bar=None
+    for y in range(eye_bottom+4,min(64,eye_bottom+19)):
+        if sum(1 for x in range(left,right+1) if im.getpixel((x,y)))>=0.9*(right-left+1):
+            bar=y;break
+    if bar is None:
+        return
+    top=eye_bottom+3
+    d=ImageDraw.Draw(im)
+    d.rectangle((left-1,top,right+1,bar-1),fill=0)
+    if hooded:
+        mid=(lx+rx+1)//2
+        d.line([(left,top),(mid,bar-1),(right,top)],fill=255)
+
+LAST_CENTERS={}
+
 def patch_eyes(source,name,index):
     im=source.copy();d=ImageDraw.Draw(im)
     if name=='DB_Kluk_Matrix_128x64':
@@ -92,7 +126,9 @@ def patch_eyes(source,name,index):
             if 50<=x0<=74 and x1<=77 and expected-1<=y0<=expected+1 and 3<=x1-x0<=7 and 0<=y1-y0<=3 and 4<=len(pts)<=14:
                 eyes.append(((x0+x1)//2,(y0+y1)//2,pts))
         if not eyes and ((name=='DB_DS_Kapuce_128x64' and index in (22,23)) or (name=='DB_Kluk_3D_128x64' and index in (28,29))):
-            return im  # Preserve the original fully closed blink.
+            # Preserve the original fully closed blink; only the mouth goes.
+            remove_mouth(im,LAST_CENTERS[name])
+            return im
         assert len(eyes)==2,(name,index,[(x,y) for x,y,_ in eyes])
         closed=all(len({p[1] for p in pts})==1 for _,_,pts in eyes)
         centers=[]
@@ -103,6 +139,8 @@ def patch_eyes(source,name,index):
     height=1 if closed else 3 if index in (blink-1,blink+2) else 6
     for x,y in centers:
         d.rectangle((x,y-height//2,x+1,y+(height-1)//2),fill=255)
+    LAST_CENTERS[name]=centers
+    remove_mouth(im,centers)
     assert im.mode=='1' and im.size==(128,64)
     assert im.crop((0,0,128,13)).tobytes()==source.crop((0,0,128,13)).tobytes()
     return im
@@ -111,7 +149,7 @@ def main():
     parser=argparse.ArgumentParser();parser.add_argument('--source-ref',default=SOURCE_REF);args=parser.parse_args()
     for name in NAMES:
         folder=ROOT/'assets/dolphin/external'/name
-        for file in sorted(folder.glob('frame_*.png')):
+        for file in sorted(folder.glob('frame_*.png'),key=lambda f:int(f.stem.split('_')[1])):
             path=file.relative_to(ROOT).as_posix()
             original=subprocess.check_output(['git','show',args.source_ref+':'+path],cwd=ROOT)
             with Image.open(io.BytesIO(original)) as source:
