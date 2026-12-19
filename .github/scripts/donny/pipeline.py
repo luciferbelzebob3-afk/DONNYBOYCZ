@@ -92,12 +92,14 @@ def find_release(version):
     raise RuntimeError('Seznam vydani prekrocil bezpecny limit stranek')
 
 
+CONTROL_PREFIXES = ('.github/scripts/donny/', '.github/workflows/', '.github/tests/')
+
+
 def controls_only(source, head):
     if run('git', 'merge-base', '--is-ancestor', source, head, check=False).returncode:
         return False
     paths = git('diff', '--name-only', source, head).splitlines()
-    return all(x.startswith(('.github/scripts/donny/', '.github/workflows/', '.github/tests/'))
-               or x == '.donny/README.md' for x in paths)
+    return all(x.startswith(CONTROL_PREFIXES) or x == '.donny/README.md' for x in paths)
 
 
 PREPARATION_FILES = frozenset({
@@ -126,8 +128,14 @@ def candidate_has_no_source_changes(pending, candidate):
 
 
 def presentation_only(older, newer):
+    """Dev moved only by web/README edits or pipeline controls since the candidate's base.
+
+    Neither touches firmware sources, so the saved candidate stays valid and can absorb
+    them. Without the controls, every pipeline fix merged mid-release would strand the
+    candidate for good: it is never an ancestor of dev, so controls_only() cannot match.
+    """
     return is_ancestor(older, newer) and all(
-        path in ('README.md', '.donny/README.md') or path.startswith('site/')
+        path in ('README.md', '.donny/README.md') or path.startswith(('site/', *CONTROL_PREFIXES))
         for path in changed_paths(older, newer)
     )
 
@@ -140,10 +148,10 @@ def integrate_presentation_changes(pending, candidate, base):
         conflicts = git('diff', '--name-only', '--diff-filter=U').splitlines()
         save(OUT / 'conflicts.json', {'paths': conflicts, 'stderr': merged.stderr})
         run('git', 'merge', '--abort', check=False)
-        raise RuntimeError('Zmeny webu nelze bez konfliktu pripojit ke kandidatu; kandidat zachovan')
+        raise RuntimeError('Zmeny webu nebo pipeline nelze bez konfliktu pripojit ke kandidatu; kandidat zachovan')
     saved = dict(pending, base_sha=base)
     save(ROOT / 'pending.json', saved)
-    sha = commit('Zahrnout novejsi zmeny webu do kandidata', ['.donny/pending.json'])
+    sha = commit('Zahrnout novejsi zmeny webu a pipeline do kandidata', ['.donny/pending.json'])
     push_candidate()
     return saved, sha
 

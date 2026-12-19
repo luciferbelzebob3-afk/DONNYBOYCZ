@@ -313,6 +313,25 @@ class PrepareCandidateTests(unittest.TestCase):
         self.assertEqual((Path('site') / 'new.gif').read_bytes(), b'GIF89a')
         self.assertEqual(pipeline.load(self.root / 'model-cache.json'), {'previous': 'verified'})
 
+    def test_real_candidate_absorbs_pipeline_fixes_merged_on_dev(self):
+        # 1.0.7 was stranded this way: dev gained only pipeline fixes after the
+        # candidate was saved, and the candidate is never an ancestor of dev.
+        self.setup_candidate(with_source_change=True)
+        self.g('checkout', '--detach', self.base)
+        script = Path('.github/scripts/donny/model_runtime.py')
+        script.parent.mkdir(parents=True)
+        script.write_text('FIXED = True\n')
+        self.dev = self.commit('Pipeline fix on dev')
+        out, pushes = self.call_prepare()
+        self.assertEqual(out, dict(changed=True, sha=self.g('rev-parse', 'HEAD'),
+                                   version='1.0.6', published=False))
+        self.assertEqual(pushes, 1)
+        self.assertEqual(pipeline.load(self.root / 'pending.json')['base_sha'], self.dev)
+        self.g('merge-base', '--is-ancestor', self.dev, out['sha'])
+        self.g('merge-base', '--is-ancestor', self.candidate, out['sha'])
+        self.assertEqual(Path('firmware.c').read_text(), 'int value = 2;\n')
+        self.assertEqual(script.read_text(), 'FIXED = True\n')
+
     def test_concurrent_firmware_edits_still_block_nonempty_candidate(self):
         self.setup_candidate(with_source_change=True)
         Path('firmware.c').write_text('int value = 9;\n')
