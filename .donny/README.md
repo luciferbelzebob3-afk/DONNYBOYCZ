@@ -38,58 +38,6 @@ buildu nebo nového releasu. Záznam zůstává na integrační větvi. Další 
 stabilní vydání se zpracuje z aktuální větve `dev` a předchozí kandidát zůstane
 v historii.
 
-## Překlad přímo na serveru GitHubu
-
-Analýzu, překlad a české poznámky vytváří otevřený Qwen3-8B Q4_K_M přes
-`llama.cpp` spuštěný na CPU stejného GitHub Actions runneru. Není potřeba
-Codespace, vlastní zapnutý počítač, účet u AI poskytovatele ani AI API klíč.
-OpenAI a Gemini se z překladového řetězce nevolají; žádná placená záloha není.
-GitHub token slouží nadále pouze k práci s repozitářem a vydáním.
-
-Model se stáhne až při prvním neznámém textu a zkontroluje se celý SHA-256.
-Soubory a licence modelu i přesný commit runtime jsou v `local-model.lock.json`.
-Váhy mají přibližně 5 GB a zůstávají ve složce runneru, nikoli v repozitáři,
-na počítači uživatele nebo v distribučním balíčku firmwaru. Cache vah a připnutého CPU runtime využívá běžný bezplatný limit GitHub Actions;
-limit úložiště nezvyšujeme. Runtime se sestavuje bez optimalizace pro konkrétní
-procesor a jeho cache je omezená na standardní Ubuntu 24 x64.
-Inference přijímá požadavky pouze přes `127.0.0.1`. Není veřejně vystavená.
-Stažení vah a zdrojů runtime stále vyžaduje internet.
-
-Používají se standardní linuxové runnery veřejného repozitáře, nikoli placené
-větší/GPU runnery. Provoz podléhá pravidlům, časovým a úložným limitům GitHubu.
-Změna repozitáře na soukromý by změnila podmínky bezplatného výpočetního času.
-
-Programové kontroly celých literálů, ASCII, printf parametrů, řídicích sekvencí,
-délek a otisků zdrojových souborů zůstávají zachované. Model vrací jen malé
-JSON dávky (nejvýše čtyři položky), nesmí přepisovat celé zdrojové soubory.
-Známé české diakritické znaky v překladech displeje se deterministicky převedou
-na ASCII; poznámky k vydání zůstávají s diakritikou. Technické názvy a klíče
-souborových formátů se nepřekládají. Nejasná klasifikace blokuje vydání.
-Čisté formátovací řetězce, přímé logovací a serializační volání chrání také
-syntaktická kontrola nezávislá na modelu. U jednoznačného `snprintf` s lokálním
-bufferem omezuje délku jeho skutečná kapacita po odečtení ukončovací nuly.
-
-Hotové odpovědi se ukládají do `model-cache.json` podle přesného modelu,
-runtime, vstupu i schématu; překladová paměť v `memory.json` se zachovává.
-Pokud pozdější dávka selže, už ověřené odpovědi se uloží do integrační větve.
-Dočasná nedostupnost runner-local modelu odloží kandidáta přes `deferred.json`;
-další plánovaný běh respektuje čas obnovení a nevytváří další verzi.
-Chybný SHA-256 modelu, neplatná/neúplná odpověď nebo porušené placeholdery
-nesmějí povolit publikaci nepřeloženého nebo neověřeného vydání. Model upravuje jen slovní části. Program sám zachovává původní printf
-parametry, C escape sekvence, okolní mezery a interpunkci a přeložené části
-sestaví zpět do celého literálu. Rozpočet slovních částí odečítá pevné technické
-znaky z povolené délky. Nevalidní překlad dostane nejvýše jeden lokální opravný
-požadavek; text se nikdy násilně neořezává a všechny stejné kontroly se provedou
-i po opravě. Do cache se ukládá až ověřený celek; ID zdroje ani technické značky
-model měnit nemůže.
-
-Workflow `check-local-model.yml` skutečně spustí váhy na CPU a ověří krátké
-české překlady, formátovaný text a odlišení UI od logů a serializovaných klíčů.
-Výsledek a čas běhu jsou uložené jako diagnostický artefakt. Tato kontrola
-není zárukou bezchybného překladu libovolného budoucího textu; nejasné nebo
-nevalidní výsledky vyžadují opravu před vydáním. První stažení a sestavení
-runtime může trvat několik minut; CPU je pomalejší než velké hostované modely.
-
 ## Distribuce a web
 
 Build a tag používají stejný commit a verzi. Povinné jsou firmware DFU, updater
