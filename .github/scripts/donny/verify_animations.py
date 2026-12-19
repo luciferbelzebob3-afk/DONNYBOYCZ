@@ -1,9 +1,10 @@
-"""Verify the twelve original animations inside the actual firmware update archive."""
+"""Verify the fifteen DONNY BOY animations inside the actual firmware update archive."""
 from pathlib import Path
 import hashlib
 import io
 import json
 import struct
+import sys
 import tarfile
 
 import heatshrink2
@@ -19,9 +20,12 @@ ANIMATIONS = {
     'DB_Kluk_Stin_128x64': (40, 10),
     'DB_Kluk_3D_128x64': (40, 10),
     'DB_Auto_Noc_128x64': (8, 6),
-    'DB_Auto_Garaz_128x64': (8, 6),
     'DB_Auto_Budiky_128x64': (8, 6),
     'DB_Auto_Jizda_128x64': (8, 6),
+    'DB_Cinema_Tunel_128x64': (16, 8),
+    'DB_Cinema_Kostka_128x64': (16, 8),
+    'DB_Cinema_Planeta_128x64': (16, 8),
+    'DB_Cinema_Mesto_128x64': (16, 8),
 }
 
 
@@ -33,7 +37,8 @@ def fields(text):
 def verify():
     pending = json.loads(Path('.donny/pending.json').read_text())
     version = pending['version']
-    archive_path = Path(f'dist/f7-C/flipper-z-f7-update-{version}.tgz')
+    # An explicit archive lets the manual build workflow run the same check.
+    archive_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(f'dist/f7-C/flipper-z-f7-update-{version}.tgz')
     with tarfile.open(archive_path) as update:
         resources = [m for m in update.getmembers() if m.name.endswith('/resources.ths')
                      or m.name == 'resources.ths']
