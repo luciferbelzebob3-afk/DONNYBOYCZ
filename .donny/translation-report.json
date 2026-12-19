@@ -1,11 +1,11 @@
 {
-  "upstream_sha": "789ec24e18b20f4bba9fd0873ce5f668b832bcb0",
-  "new": 350,
-  "translated": 350,
+  "upstream_sha": "3f3cedbaf9e3f1c562cd81d82c5537f0698f812e",
+  "new": 473,
+  "translated": 473,
   "reused": 0,
   "technical": 0,
   "ambiguous": 0,
   "errors": 0,
   "manual_review": true,
-  "summary": "Ručně přeloženo 350 textových výskytů v nových a změněných obrazovkách; dřívější české překlady zůstávají zachované. Návod SIM800 rozdělen do 13 stránek. Nejde o nové úplné posouzení všech starších textů firmwaru."
+  "summary": "Ručně přeloženo 473 textových výskytů v nových a změněných obrazovkách (350 z aktualizace k 29. 11. a 123 z aktualizace k 19. 12.); dřívější české překlady zůstávají zachované. Texty jsou bez diakritiky a jejich šířka je změřená podle písem displeje. Nejde o nové úplné posouzení všech starších textů firmwaru."
 }

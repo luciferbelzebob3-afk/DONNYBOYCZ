@@ -1,12 +1,17 @@
 [
-  "Aktualizovaný základ Unleashed dev k 29. listopadu 2026, commit 789ec24e: 55 nových commitů proti předchozímu základu 53818b18. Stabilní release zůstává unlshd-095; API je nadále 88.27.",
+  "Nový maskot DONNY BOY v celém rozhraní a 15 animací ve výchozí kolekci, nově čtyři filmové scény (Tunel, Kostka, Planeta, Město). Level-up animace ukazují DONNY BOYE i po přesunu na SD kartu.",
+  "Základ Unleashed dev aktualizovaný k 19. prosinci 2026, commit 3f3cedba: 101 nových commitů proti 789ec24e. Stabilní release Unleashed je stále unlshd-097 a jeho obsah je v tomto základu zahrnutý.",
+  "Nová aplikace Main Menu: pořadí a skrývání položek hlavního menu, připnutí externích aplikací FAP a výběr stylu menu. Výchozí styl je DARK SIGNAL.",
+  "Rychlé nastavení na ploše nahrazuje zamykací menu: jas, hlasitost, vibrace, Bluetooth, atrapa, ticho, levá/pravá ruka a skrytý režim.",
+  "NFC: obnova a vrácení klíče padělané karty MIFARE Ultralight-C, režimy nonce pro emulaci MIFARE Classic (Hard / Weak / Static), záznam emulace do souborů Proxmark3 .trace, lepší emulace pro čtečky IronLogic a DESFire a opravy pádů parserů Opal, Myki, ITSO, NDEF a SmartRider.",
+  "Sub-GHz: ruční zadání libovolné frekvence, lepší podpora CAME TWEE a TWIN, nové protokoly PPA, Nero Radio, Holtek a KeeLoq Pecinin, Rosh a Rossi, procházení signálů šipkami a 11 KB uvolněné flash paměti bez odebrání funkcí.",
+  "Mouse Jiggler má volitelný časovač automatického vypnutí. Opravené zavírání aplikací, které mohlo Flipper restartovat nebo nechat zapnutý hardware v RFID, Infrared a Sub-GHz.",
+  "Ručně přeloženo 473 textových výskytů v nových a změněných obrazovkách. Kde se doslovný překlad nevešel na displej, je zkrácený se stejným významem. Logy, klíče souborů a názvy protokolů zůstávají anglicky.",
   "Přibalený Sub-GHz RAW Editor 2.0: otevření uloženého RAW přímo z nabídky Další, úpravy se SD pracovní kopií, kopírování, vkládání, historie vracení, dekódování a nalezení části signálu. Rozhraní editoru je přeložené.",
   "Nová aplikace SIM800 pro externí GSM modul na GPIO UART: hovory, SMS, přijaté zprávy, kontakty, vzory zpráv, USSD, DTMF, zvuk, napájení a terminál AT. Český návod je rozdělen do 13 čitelných stránek.",
   "Archiv má záložku Telefon pro kontakty SIM800. BadUSB může příkazem DUCKY_LANG zvolit rozložení klávesnice skriptu; opravené je i zpracování příkazů myši bez argumentů.",
   "Sub-GHz přebírá úpravy FAAC FIX, Alutech AT4L/AT-4N, Stilmatic, KeeLoq HR a Security+ 1.0/2.0, kontrolu součtu Feron a další opravy dekódování a ukládání parametrů. Technické názvy protokolů a datové klíče se nepřekládají.",
   "Nastavení rádia a signálu Sub-GHz jsou nyní zásuvné .fal moduly načítané jen při otevření příslušné obrazovky. Zachované jsou naše české texty i nové kontroly kompatibility modulů.",
   "Opravy souběžného přístupu k historii Sub-GHz, dlouhých názvů souborů, kurzoru a dlouhých textů, callbacků GPS a sítě, BLE HID, RFID Gallagher/EM4305 a NFC Texkom.",
-  "JavaScript přidává usbdisk.createImage(path, size) a opravu zjištění externího CC1101. Správa paměti bezpečněji řeší realloc a kontroluje přetečení calloc.",
-  "Ručně přeloženo 350 textových výskytů v nových a změněných obrazovkách; zachované existující překlady a jejich paměť. Kontrola zachovává formátovací parametry, AT příkazy a nativní značky formátování displeje.",
-  "Zachovaný motiv DONNY BOY, nápis NAHRAVAM, portréty nálad a úrovní, vestavěná záloha a výchozí kolekce 12 animací. Původní kolekce delfína se nevrací. Build, GitHub Actions ani release v této přípravě nebyly spuštěné."
+  "JavaScript přidává usbdisk.createImage(path, size) a opravu zjištění externího CC1101. Správa paměti bezpečněji řeší realloc a kontroluje přetečení calloc."
 ]
