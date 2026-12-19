@@ -120,6 +120,24 @@ class LocalModelTests(unittest.TestCase):
         with patch.object(local,'ensure_server',return_value=('http://127.0.0.1:8765/v1/chat/completions',wrong)):
             with self.assertRaises(RuntimeError):local.model_json('check',[],SCHEMA)
 
+    def test_headless_runtime_disables_remote_prebuilt_ui(self):
+        config = dict(self.config, runtime_repository='https://example.invalid/llama.cpp.git',
+                      runtime_commit='pinned-commit')
+        binary = self.root/'llama.cpp/build/bin/llama-server'
+
+        def fake_run(command, **kwargs):
+            if command[:2] == ['cmake', '--build']:
+                binary.parent.mkdir(parents=True, exist_ok=True)
+                binary.write_bytes(b'fake server')
+            return Mock(returncode=0)
+
+        with patch.object(runtime.subprocess, 'run', side_effect=fake_run) as run:
+            self.assertEqual(runtime.build_runtime(config, self.root), binary)
+
+        configure = next(call.args[0] for call in run.call_args_list
+                         if call.args[0][:2] == ['cmake', '-S'])
+        self.assertIn('-DLLAMA_USE_PREBUILT_UI=OFF', configure)
+
     def test_pinned_weights_have_to_match_sha256(self):
         p=self.root/'weights.gguf';p.write_bytes(b'bad model')
         self.assertFalse(runtime.verify_model(p,self.config['model_sha256']))

@@ -66,13 +66,6 @@ Min level: 1
 Max level: 3
 Weight: 5
 
-Name: DB_Auto_Garaz_128x64
-Min butthurt: 0
-Max butthurt: 14
-Min level: 1
-Max level: 3
-Weight: 5
-
 Name: DB_Auto_Budiky_128x64
 Min butthurt: 0
 Max butthurt: 14
@@ -81,6 +74,34 @@ Max level: 3
 Weight: 5
 
 Name: DB_Auto_Jizda_128x64
+Min butthurt: 0
+Max butthurt: 14
+Min level: 1
+Max level: 3
+Weight: 5
+
+Name: DB_Cinema_Tunel_128x64
+Min butthurt: 0
+Max butthurt: 14
+Min level: 1
+Max level: 3
+Weight: 5
+
+Name: DB_Cinema_Kostka_128x64
+Min butthurt: 0
+Max butthurt: 14
+Min level: 1
+Max level: 3
+Weight: 5
+
+Name: DB_Cinema_Planeta_128x64
+Min butthurt: 0
+Max butthurt: 14
+Min level: 1
+Max level: 3
+Weight: 5
+
+Name: DB_Cinema_Mesto_128x64
 Min butthurt: 0
 Max butthurt: 14
 Min level: 1

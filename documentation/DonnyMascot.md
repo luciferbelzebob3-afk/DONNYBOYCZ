@@ -1,15 +1,21 @@
 # DONNY BOY místo delfína
 
-Grafika používá původní pixelovou kapuci DONNY BOY se svislýma očima.
-Emulace a vysílání mají ruční vysílač, příjem opačný směr šipky.
+Grafika používá jednotný vzhled podle ikony Android aplikace: bílá obrysová
+kapuce, černý obličej a pouze dvě svislé bílé oči. Ústa ani úsměv se nekreslí.
+Šťastný výraz používá zavřené anime oči ve tvaru obráceného V; naštvaný výraz
+má zamračené obočí a pod ním dvě krátké svislé oči.
+
+Při emulaci a vysílání DONNY BOY stojí u levého okraje, zády opřený o pomyslnou
+stěnu, s lehce skloněnou kapucí. Level-up používá jednoduchou animaci
+vystupující jiskry a zachovává stávající délku i rychlost snímků.
 Úspěch, uložení, smazání a varování mají vlastní symboly.
 
 - NFC, LF RFID, Sub-GHz, iButton, infraport a sdílené dialogy.
-- Devět portrétů pasu: tři nálady × tři úrovně. Náladu odlišují oči
-  a ústa, úroveň počet značek na mikině.
-- Obě animace zvýšení úrovně, úvodní průvodce, Bluetooth, U2F,
+- Devět portrétů pasu: tři nálady × tři úrovně. Náladu odlišují pouze oči a obočí,
+  úroveň počet značek na mikině. Obličej nikdy nemá ústa.
+- Obě jednoduché animace zvýšení úrovně, úvodní průvodce, Bluetooth, U2F,
   DFU, reset PINu a odpojení USB.
-- Plocha používá výchozí kolekci dvanácti scén `DB_*`. Starých 38 složek
+- Plocha používá výchozí kolekci šestnácti scén `DB_*`. Starých 38 složek
   animací je ze zdrojů odstraněných a do SD balíčku se nezahrnují.
   Blokující stavy a vestavěné záložní animace mají kapuci s mrkáním a pohybem.
 - Soukromé kopie obrázků v přibalených aplikacích HID, T5577,

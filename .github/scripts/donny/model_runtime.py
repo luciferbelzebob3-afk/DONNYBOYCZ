@@ -76,6 +76,8 @@ def build_runtime(config, root):
     if binary.is_file() and stamp.is_file() and stamp.read_text().strip() == config['runtime_commit']:
         return binary
     source.mkdir(parents=True, exist_ok=True)
+    # Keep compiler diagnostics beside the cached runtime. Both model workflows
+    # archive this directory, while DONNY_OUTPUT is reserved for analysis reports.
     log = root / 'runtime-build.log'
     commands = [
         ['git', 'init', str(source)],
@@ -84,7 +86,8 @@ def build_runtime(config, root):
         ['cmake', '-S', str(source), '-B', str(build), '-DCMAKE_BUILD_TYPE=Release',
          '-DGGML_NATIVE=OFF', '-DGGML_CUDA=OFF', '-DGGML_VULKAN=OFF',
          '-DLLAMA_BUILD_TESTS=OFF', '-DLLAMA_BUILD_EXAMPLES=OFF', '-DLLAMA_BUILD_SERVER=ON',
-         '-DLLAMA_CURL=OFF', '-DLLAMA_OPENSSL=OFF'],
+         '-DLLAMA_CURL=OFF', '-DLLAMA_OPENSSL=OFF',
+         '-DLLAMA_USE_PREBUILT_UI=OFF'],
         ['cmake', '--build', str(build), '--config', 'Release', '--target', 'llama-server', '-j', '4'],
     ]
     print('Sestavuji pripnuty llama.cpp pro CPU.', flush=True)
