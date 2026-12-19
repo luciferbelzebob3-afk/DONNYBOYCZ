@@ -41,7 +41,6 @@ jobs:
             python3 \
             python3-pip \
             python3-venv \
-            python3-pil \
             git \
             make \
             cmake \
@@ -57,12 +56,19 @@ jobs:
 
       - name: Regenerate DONNY BOY artwork
         run: |
+          # apt python3-pil on ubuntu-22.04 is 9.0 and lacks Image.Resampling.
+          python3 -m pip install --user "Pillow>=9.1"
           python3 scripts/donny_theme_assets.py
           python3 scripts/donny_mascot_assets.py
           python3 scripts/donny_cinematic_animations.py
 
       - name: Build compact release firmware and updater
         run: ./fbt -j "$(nproc)" COMPACT=1 DEBUG=0 updater_package
+
+      - name: Verify DONNY BOY animations in the update package
+        run: |
+          python3 -m pip install --user heatshrink2
+          python3 .github/scripts/donny/verify_animations.py "$(ls dist/f7-C/flipper-z-f7-update-*.tgz | head -n1)"
 
       - name: Upload firmware output
         if: always()

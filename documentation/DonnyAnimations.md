@@ -1,7 +1,7 @@
-# DONNY BOY CZ — dvanáct animací
+# DONNY BOY CZ — patnáct animací
 
-Výchozí kolekce motivu DARK SIGNAL obsahuje osm scén Donny Boye a čtyři
-automobilové scény. Původní kolekce animací Unleashed se už nebalí.
+Výchozí kolekce motivu DARK SIGNAL obsahuje osm scén Donny Boye, tři
+automobilové scény a čtyři cinematic scény. Původní kolekce animací Unleashed se už nebalí.
 
 | Název | Složka v `/ext/dolphin` | Snímky / rychlost |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ automobilové scény. Původní kolekce animací Unleashed se už nebalí.
 | Přístrojová deska | `DB_Auto_Budiky_128x64` | 8 / 6 fps |
 | Noční jízda | `DB_Auto_Jizda_128x64` | 8 / 6 fps |
 
-Všech 320 snímků má 128 × 64 pixelů a 1bitové barvy. Horních 13 řádků je
+Všech 376 snímků má 128 × 64 pixelů a 1bitové barvy. Horních 13 řádků je
 ponechaných stavovému pruhu. Smyčka původních osmi animací trvá 4 sekundy;
 automobilové scény mají 8 snímků při 6 fps, tedy přibližně 1,33 sekundy na smyčku.
 Vybraná animace se přehrává 12 sekund. Výběr je náhodný a může vybrat stejnou scénu opakovaně.
@@ -37,7 +37,7 @@ Barva náhledů pouze napodobuje podsvícení. Skutečný displej je monochromat
 1. Zálohuj data Flipperu, vlastní `/ext/dolphin` a nastavení plochy.
 2. Z příslušného vydání stáhni soubor `flipper-z-f7-update-<verze>.tgz`.
 3. Použij aktualizaci ze souboru přes qFlipper. Aktualizační balíček obsahuje
-   firmware, aktualizátor a SD prostředky se všemi dvanácti animacemi.
+   firmware, aktualizátor a SD prostředky se všemi patnácti animacemi.
 4. Nech dokončit i instalaci SD prostředků. Samotné nahrání DFU animace na SD
    nedoplní. Po restartu jsou naše animace výchozí, bez dalšího nastavování.
 
@@ -56,14 +56,14 @@ Zdrojové PNG a metadata jsou přímo v `assets/dolphin/external`. Standardní
 `DolphinExtBuilder` je při sestavení převede do `.bm` a zahrne do SD prostředků.
 Výběr plochy již nevrací vždy jednu původní animaci: pokud jsou v manifestu
 dostupné nové scény, přednostně losuje mezi nimi. Instalační manifest nyní
-obsahuje pouze těchto dvanáct scén. Při chybě načtení použije vestavěného Donnyho.
+obsahuje pouze těchto patnáct scén. Při chybě načtení použije vestavěného Donnyho.
 
 Aktualizátor odstraňuje staré systémové soubory podle `/ext/Manifest`.
 Pokud byl manifest ztracen nebo se staré animace kopírovaly ručně, jejich
 soubory mohou zůstat na SD, ale nový výchozí manifest je nevybírá.
 
-Build ověřuje všech dvanáct animací přímo v dokončeném `.tgz`: rozbalí
-`resources.ths`, zkontroluje manifest, metadata a přítomnost 320 bitmap a každou
+Build ověřuje všech patnáct animací přímo v dokončeném `.tgz`: rozbalí
+`resources.ths`, zkontroluje manifest, metadata a přítomnost 376 bitmap a každou
 dekóduje a porovná se zdrojovým PNG po jednotlivých pixelech. Výsledný report je
 součástí souborů vydání jako `animace-overeni.json`.
 Kontrola zároveň odmítne původní animace navíc v manifestu nebo SD balíčku.
@@ -85,3 +85,7 @@ kamery. Každá má 16 snímků při 8 fps v rozlišení 128 × 64 px:
 
 Jde o předrenderované 3D/pseudo-3D filmové sekvence, nikoli o běžící 3D engine.
 Animace garáže byla odstraněna z manifestu i zdrojových assetů.
+
+Snímky generuje `scripts/donny_cinematic_animations.py` a vygenerované PNG jsou
+uložené v repozitáři, protože release workflow generátory nespouští. Generátor
+odmítne snímek, který kreslí do horních 13 řádků stavového pruhu.
