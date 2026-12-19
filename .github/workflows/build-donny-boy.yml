@@ -65,6 +65,11 @@ jobs:
       - name: Build compact release firmware and updater
         run: ./fbt -j "$(nproc)" COMPACT=1 DEBUG=0 updater_package
 
+      - name: Verify DONNY BOY animations in the update package
+        run: |
+          python3 -m pip install --user heatshrink2
+          python3 .github/scripts/donny/verify_animations.py "$(ls dist/f7-C/flipper-z-f7-update-*.tgz | head -n1)"
+
       - name: Upload firmware output
         if: always()
         uses: actions/upload-artifact@v4
