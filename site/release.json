@@ -1,68 +1,68 @@
 {
-  "version": "1.0.6",
-  "source_sha": "11ec8e94c5f335fab4ca0851db785094fb125325",
-  "upstream_tag": "dev@53818b18",
-  "release_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/tag/v1.0.6",
-  "published_at": "2026-11-23T18:21:09Z",
+  "version": "1.0.7",
+  "source_sha": "636c0dfa3ac9bc678cd1c9a5609b151cf31d95ad",
+  "upstream_tag": "dev@3f3cedba",
+  "release_url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/tag/v1.0.7",
+  "published_at": "2026-12-19T04:18:29Z",
   "assets": [
     {
       "name": "ANIMACE-instalace.md",
-      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.6/ANIMACE-instalace.md",
-      "size": 4231
+      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.7/ANIMACE-instalace.md",
+      "size": 5671
     },
     {
       "name": "animace-overeni.json",
-      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.6/animace-overeni.json",
-      "size": 1516
+      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.7/animace-overeni.json",
+      "size": 1864
     },
     {
       "name": "DARK-SIGNAL-instalace.md",
-      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.6/DARK-SIGNAL-instalace.md",
+      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.7/DARK-SIGNAL-instalace.md",
       "size": 4679
     },
     {
       "name": "DARK-SIGNAL-nahled.png",
-      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.6/DARK-SIGNAL-nahled.png",
+      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.7/DARK-SIGNAL-nahled.png",
       "size": 25401
     },
     {
-      "name": "DONNY-BOY-1.0.6-firmware-package.zip",
-      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.6/DONNY-BOY-1.0.6-firmware-package.zip",
-      "size": 32394230
+      "name": "DONNY-BOY-1.0.7-firmware-package.zip",
+      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.7/DONNY-BOY-1.0.7-firmware-package.zip",
+      "size": 32986012
     },
     {
-      "name": "flipper-z-f7-full-1.0.6.dfu",
-      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.6/flipper-z-f7-full-1.0.6.dfu",
-      "size": 869209
+      "name": "flipper-z-f7-full-1.0.7.dfu",
+      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.7/flipper-z-f7-full-1.0.7.dfu",
+      "size": 866977
     },
     {
-      "name": "flipper-z-f7-full-1.0.6.json",
-      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.6/flipper-z-f7-full-1.0.6.json",
+      "name": "flipper-z-f7-full-1.0.7.json",
+      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.7/flipper-z-f7-full-1.0.7.json",
       "size": 170
     },
     {
-      "name": "flipper-z-f7-sdk-1.0.6.zip",
-      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.6/flipper-z-f7-sdk-1.0.6.zip",
-      "size": 21252584
+      "name": "flipper-z-f7-sdk-1.0.7.zip",
+      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.7/flipper-z-f7-sdk-1.0.7.zip",
+      "size": 21466091
     },
     {
-      "name": "flipper-z-f7-update-1.0.6.tgz",
-      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.6/flipper-z-f7-update-1.0.6.tgz",
-      "size": 2355557
+      "name": "flipper-z-f7-update-1.0.7.tgz",
+      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.7/flipper-z-f7-update-1.0.7.tgz",
+      "size": 2542334
     },
     {
-      "name": "flipper-z-f7-updater-1.0.6.dfu",
-      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.6/flipper-z-f7-updater-1.0.6.dfu",
-      "size": 120602
+      "name": "flipper-z-f7-updater-1.0.7.dfu",
+      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.7/flipper-z-f7-updater-1.0.7.dfu",
+      "size": 119302
     },
     {
       "name": "sestaveni.json",
-      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.6/sestaveni.json",
-      "size": 3114
+      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.7/sestaveni.json",
+      "size": 7047
     },
     {
       "name": "SHA256SUMS.txt",
-      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.6/SHA256SUMS.txt",
+      "url": "https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/download/v1.0.7/SHA256SUMS.txt",
       "size": 1013
     }
   ],
