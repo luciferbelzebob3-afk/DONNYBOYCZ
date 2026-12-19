@@ -128,15 +128,16 @@ def candidate_has_no_source_changes(pending, candidate):
 
 
 def presentation_only(older, newer):
-    """Dev moved only by web/README edits or pipeline controls since the candidate's base.
+    """Dev moved since the candidate's base without touching translatable source.
 
-    Neither touches firmware sources, so the saved candidate stays valid and can absorb
-    them. Without the controls, every pipeline fix merged mid-release would strand the
-    candidate for good: it is never an ancestor of dev, so controls_only() cannot match.
+    Web pages, images, documentation, generators and pipeline controls carry nothing the
+    candidate's translation memory covers, so the saved candidate stays valid and absorbs
+    them by a merge. Any change to a SOURCE_EXT file still blocks: its Czech texts were
+    never analysed. Pipeline fixes alone used to strand a candidate for good, because the
+    candidate is never an ancestor of dev and controls_only() cannot match.
     """
-    return is_ancestor(older, newer) and all(
-        path in ('README.md', '.donny/README.md') or path.startswith(('site/', *CONTROL_PREFIXES))
-        for path in changed_paths(older, newer)
+    return is_ancestor(older, newer) and not any(
+        Path(path).suffix in SOURCE_EXT for path in changed_paths(older, newer)
     )
 
 
@@ -148,10 +149,10 @@ def integrate_presentation_changes(pending, candidate, base):
         conflicts = git('diff', '--name-only', '--diff-filter=U').splitlines()
         save(OUT / 'conflicts.json', {'paths': conflicts, 'stderr': merged.stderr})
         run('git', 'merge', '--abort', check=False)
-        raise RuntimeError('Zmeny webu nebo pipeline nelze bez konfliktu pripojit ke kandidatu; kandidat zachovan')
+        raise RuntimeError('Novejsi zmeny z dev nelze bez konfliktu pripojit ke kandidatu; kandidat zachovan')
     saved = dict(pending, base_sha=base)
     save(ROOT / 'pending.json', saved)
-    sha = commit('Zahrnout novejsi zmeny webu a pipeline do kandidata', ['.donny/pending.json'])
+    sha = commit('Zahrnout novejsi zmeny z dev bez prekladu do kandidata', ['.donny/pending.json'])
     push_candidate()
     return saved, sha
 

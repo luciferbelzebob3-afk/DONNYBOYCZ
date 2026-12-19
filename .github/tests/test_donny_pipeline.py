@@ -332,6 +332,30 @@ class PrepareCandidateTests(unittest.TestCase):
         self.assertEqual(Path('firmware.c').read_text(), 'int value = 2;\n')
         self.assertEqual(script.read_text(), 'FIXED = True\n')
 
+    def test_real_candidate_absorbs_new_assets_merged_on_dev(self):
+        self.setup_candidate(with_source_change=True)
+        self.g('checkout', '--detach', self.base)
+        frame = Path('assets/dolphin/external/donny/frame_0.png')
+        frame.parent.mkdir(parents=True)
+        frame.write_bytes(b'PNG')
+        Path('scripts').mkdir()
+        (Path('scripts') / 'donny_mascot_assets.py').write_text('GENERATED = 1\n')
+        self.dev = self.commit('New mascot on dev')
+        out, pushes = self.call_prepare()
+        self.assertEqual(out['version'], '1.0.6')
+        self.assertEqual(pushes, 1)
+        self.assertEqual(pipeline.load(self.root / 'pending.json')['base_sha'], self.dev)
+        self.assertEqual(Path('firmware.c').read_text(), 'int value = 2;\n')
+        self.assertEqual(frame.read_bytes(), b'PNG')
+
+    def test_new_app_manifest_on_dev_still_blocks_nonempty_candidate(self):
+        self.setup_candidate(with_source_change=True)
+        self.g('checkout', '--detach', self.base)
+        Path('application.fam').write_text('App(appid="new", name="New app")\n')
+        self.dev = self.commit('New app on dev')
+        _, pushes = self.call_prepare(expected_error='nedokonceny kandidat s jinym zakladem')
+        self.assertEqual(pushes, 0)
+
     def test_concurrent_firmware_edits_still_block_nonempty_candidate(self):
         self.setup_candidate(with_source_change=True)
         Path('firmware.c').write_text('int value = 9;\n')
