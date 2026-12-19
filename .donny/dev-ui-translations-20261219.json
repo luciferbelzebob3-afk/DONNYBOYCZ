@@ -1,0 +1,1138 @@
+[
+  {
+    "id": "0388bb15bb5ba751ce4734d14bfb9e32e9a3f95625e27a7e9e010cd305610988",
+    "path": "applications/main/nfc/helpers/mf_ultralight_key_recovery.c",
+    "source": "\"Card was not checked.\\nKey NOT erased.\"",
+    "translation": "\"Karta nebyla overena.\\nKlic NEBYL smazan.\"",
+    "context": "{ switch ( gate ) { case MfUltralightCRecoveryGateOk : return NULL ; case MfUltralightCRecoveryGateUnknown : return <TEXT> ; case MfUltralightCRecoveryGateReadFailed : return ; case",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "38b6b61948869e68622e31efc7a51025d1141944b200107931b696df47b926c5",
+    "path": "applications/main/nfc/helpers/mf_ultralight_key_recovery.c",
+    "source": "\"Card will not show its\\nconfiguration.\\nKey NOT erased.\"",
+    "translation": "\"Karta neukaze svou\\nkonfiguraci.\\nKlic NEBYL smazan.\"",
+    "context": "case MfUltralightCRecoveryGateOk : return NULL ; case MfUltralightCRecoveryGateUnknown : return ; case MfUltralightCRecoveryGateReadFailed : return <TEXT> ; case MfUltralightCRecoveryGateKeyLocked : return ; case",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "72c9171a1d4925827d7db3f513ed1e9866a239d697a1bf9dde7789de2610c80a",
+    "path": "applications/main/nfc/helpers/mf_ultralight_key_recovery.c",
+    "source": "\"Key pages are OTP-locked.\\nAttack cannot run.\\nKey NOT erased.\"",
+    "translation": "\"Stranky klice: zamek OTP.\\nUtok nelze spustit.\\nKlic NEBYL smazan.\"",
+    "context": "case MfUltralightCRecoveryGateUnknown : return ; case MfUltralightCRecoveryGateReadFailed : return ; case MfUltralightCRecoveryGateKeyLocked : return <TEXT> ; case MfUltralightCRecoveryGateAuth0Protected : return ; case",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "cb91cbcbc5cf214b48a2039949d49839ac9f93dd7bea15ded15ee0d18fef98ec",
+    "path": "applications/main/nfc/helpers/mf_ultralight_key_recovery.c",
+    "source": "\"AUTH0 protects the key.\\nNeeds a reader unlock.\\nKey NOT erased.\"",
+    "translation": "\"Klic chrani AUTH0.\\nNutne odemknout ctecku.\\nKlic NEBYL smazan.\"",
+    "context": "case MfUltralightCRecoveryGateReadFailed : return ; case MfUltralightCRecoveryGateKeyLocked : return ; case MfUltralightCRecoveryGateAuth0Protected : return <TEXT> ; case MfUltralightCRecoveryGatePrngGenuine : return ; case",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "b754154a3edc752272048d6deb5b2fa58ecfd7ffbaedfba2645ce114ededfa9e",
+    "path": "applications/main/nfc/helpers/mf_ultralight_key_recovery.c",
+    "source": "\"Genuine card: nonces do\\nnot repeat. No attack.\\nKey NOT erased.\"",
+    "translation": "\"Prava karta: nonce se\\nneopakuji. Bez utoku.\\nKlic NEBYL smazan.\"",
+    "context": "case MfUltralightCRecoveryGateKeyLocked : return ; case MfUltralightCRecoveryGateAuth0Protected : return ; case MfUltralightCRecoveryGatePrngGenuine : return <TEXT> ; case MfUltralightCRecoveryGatePrngInconclusive : return ; }",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "f16a9a70e7926d9fac8a4bc167f3de413b21ae1d9fce7d1b75a7addd39feda89",
+    "path": "applications/main/nfc/helpers/mf_ultralight_key_recovery.c",
+    "source": "\"Could not prove weak RNG.\\nKey NOT erased.\"",
+    "translation": "\"Slaby RNG neprokazan.\\nKlic NEBYL smazan.\"",
+    "context": "case MfUltralightCRecoveryGateAuth0Protected : return ; case MfUltralightCRecoveryGatePrngGenuine : return ; case MfUltralightCRecoveryGatePrngInconclusive : return <TEXT> ; } return ; } void mf_ultralight_c_recovery_data_init",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "868e1fbd9cfa93db2a2336659b33507c202a0c81c00be4f10e37a7eebf767fcb",
+    "path": "applications/main/nfc/helpers/mf_ultralight_key_recovery.c",
+    "source": "\"Unrecognised card state.\\nKey NOT erased.\"",
+    "translation": "\"Neznamy stav karty.\\nKlic NEBYL smazan.\"",
+    "context": "; case MfUltralightCRecoveryGatePrngGenuine : return ; case MfUltralightCRecoveryGatePrngInconclusive : return ; } return <TEXT> ; } void mf_ultralight_c_recovery_data_init ( MfUltralightCRecoveryData * data",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "ec6520ade67ed714c140d8ac3e2c0380ae75a8ec2dee50627af9aac0f456842a",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"\\nKey NOT erased.\"",
+    "translation": "\"\\nKlic NEBYL smazan.\"",
+    "context": ") # define KEY_RECOVERY_PRNG_MAX_ATTEMPTS ( 60 ) # define KEY_RECOVERY_MAX_ZERO_DRAWS ( 3 ) # define KEY_RECOVERY_TAIL_INTACT <TEXT> # define KEY_RECOVERY_TAIL_PARTIAL typedef enum { MfUltralightCRecoveryStepProbe",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "e3d713b1d442c50e66a311bd47d23f4f910442f98f78499636905f45d2d30490",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"\\nKey is PARTLY ERASED -\\nre-run to continue.\"",
+    "translation": "\"\\nKlic CASTECNE SMAZAN -\\npokracuj novym spustenim.\"",
+    "context": "( 60 ) # define KEY_RECOVERY_MAX_ZERO_DRAWS ( 3 ) # define KEY_RECOVERY_TAIL_INTACT # define KEY_RECOVERY_TAIL_PARTIAL <TEXT> typedef enum { MfUltralightCRecoveryStepProbe , MfUltralightCRecoveryStepSample , MfUltralightCRecoveryStepWipe",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "c4e9bd740c5cda8705afaedd58b47a882e6f50e7bbe28e949e467f080490e071",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Different card than the\\nsaved challenges.\"",
+    "translation": "\"Jina karta nez u\\nulozenych vyzev.\"",
+    "context": "uid , ctx - > uid_len , & uid_read ) ) { mf_ultralight_scene_key_recovery_fail ( ctx , <TEXT> KEY_RECOVERY_TAIL_INTACT ) ; return ; } error =",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "4c969f0a8c278b29e17432c84c1928a158041ebc1600be44e367797be7f301c7",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Lost the card.\"",
+    "translation": "\"Karta ztracena.\"",
+    "context": "= MfUltralightErrorNone ) { if ( mf_ultralight_scene_key_recovery_error_is_transient ( error ) ) { mf_ultralight_scene_key_recovery_retry ( ctx , <TEXT> KEY_RECOVERY_TAIL_INTACT ) ; } else { FURI_LOG_E (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "cca2a5d3ea3c1bdda4b1d2daa62505305d9c2e0405ab46049d6aa5578e644a74",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"This card answers nothing.\\nA genuine card's key\\nwould be destroyed.\"",
+    "translation": "\"Karta neodpovida.\\nKlic prave karty\\nby byl znicen.\"",
+    "context": "- > data . chip ) ; mf_ultralight_scene_key_recovery_fail ( ctx , probed = = MfUltralightCRecoveryChipUnknown ? <TEXT> : ) ; return ; } mf_ultralight_scene_key_recovery_advance",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "d6f3b8fbde8d85f961fb63ec1b0de22ee810495de0a182626b998d98abe23db8",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"This card is not the\\none that was erased.\\nRefusing to continue.\"",
+    "translation": "\"Tohle neni karta,\\nktera byla smazana.\\nNepokracuji.\"",
+    "context": "data . chip ) ; mf_ultralight_scene_key_recovery_fail ( ctx , probed = = MfUltralightCRecoveryChipUnknown ? : <TEXT> ) ; return ; } mf_ultralight_scene_key_recovery_advance ( ctx",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "645516df88e9388e5aaf57ec99c2b1f0812b691ac51c51e092338a62392a0398",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Card keeps answering with\\nan empty nonce.\"",
+    "translation": "\"Karta stale odpovida\\nprazdnym nonce.\"",
+    "context": "( + + ctx - > zero_draws > = KEY_RECOVERY_MAX_ZERO_DRAWS ) { mf_ultralight_scene_key_recovery_fail ( ctx , <TEXT> KEY_RECOVERY_TAIL_INTACT ) ; return ; } } else",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "4033988910c18d1ffba1e1c075eb8500b18c5e730fdf4878daa169c3019b5d3b",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Could not write to\\nthe SD card.\"",
+    "translation": "\"Nelze zapsat\\nna SD kartu.\"",
+    "context": "( ! mf_ultralight_c_recovery_save ( & ctx - > data ) ) { mf_ultralight_scene_key_recovery_fail ( ctx , <TEXT> KEY_RECOVERY_TAIL_INTACT ) ; return ; } mf_ultralight_scene_key_recovery_advance (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "1d1a544562be167df53f43ab442a8cf596d2cf20e9fbda2c35c7671148a51e7e",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Lost the card.\"",
+    "translation": "\"Karta ztracena.\"",
+    "context": ") ; if ( mf_ultralight_scene_key_recovery_error_is_transient ( error ) ) { mf_ultralight_scene_key_recovery_retry ( ctx , partly_erased ? <TEXT> KEY_RECOVERY_TAIL_PARTIAL : KEY_RECOVERY_TAIL_INTACT ) ; return ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "ed5edfbce5143fbb31b6e6adc1d8ee8f8bf45a1dc636269e6f559ef6165e4297",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Lost the card.\"",
+    "translation": "\"Karta ztracena.\"",
+    "context": "( mf_ultralight_scene_key_recovery_error_is_transient ( error ) ) { mf_ultralight_scene_key_recovery_retry ( ctx , partly_erased ? KEY_RECOVERY_TAIL_PARTIAL : <TEXT> KEY_RECOVERY_TAIL_INTACT ) ; return ; } FURI_LOG_E (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "339998856cab3c76259fadca50af4c13ae7c5493aeeebeaede23c8553e31b359",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Card refused the write.\"",
+    "translation": "\"Karta odmitla zapis.\"",
+    "context": "( TAG , , page , error ) ; mf_ultralight_scene_key_recovery_fail ( ctx , partly_erased ? <TEXT> KEY_RECOVERY_TAIL_PARTIAL : KEY_RECOVERY_TAIL_INTACT ) ; } static",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "c9c7b3fac767a9351ed527803eed31a238ce16367d9a5b828fa73b3fc52568ab",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Card refused the write.\"",
+    "translation": "\"Karta odmitla zapis.\"",
+    "context": ", page , error ) ; mf_ultralight_scene_key_recovery_fail ( ctx , partly_erased ? KEY_RECOVERY_TAIL_PARTIAL : <TEXT> KEY_RECOVERY_TAIL_INTACT ) ; } static void mf_ultralight_scene_key_recovery_do_nonce (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "41f1d3c6edf08aa465e35fe3c03950963f3cca0445e266d3eef14840671b430a",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Lost the card.\"",
+    "translation": "\"Karta ztracena.\"",
+    "context": "= MfUltralightErrorNone ) { if ( mf_ultralight_scene_key_recovery_error_is_transient ( error ) ) { mf_ultralight_scene_key_recovery_retry ( ctx , <TEXT> KEY_RECOVERY_TAIL_PARTIAL ) ; } else { FURI_LOG_E (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "1327a0b44e4cc0db6ec291ba23b6d86b6898262b8b0cf0326e4c44a6eaf237bb",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Card stopped answering.\"",
+    "translation": "\"Karta prestala odpovidat.\"",
+    "context": "} else { FURI_LOG_E ( TAG , , error ) ; mf_ultralight_scene_key_recovery_fail ( ctx , <TEXT> KEY_RECOVERY_TAIL_PARTIAL ) ; } return ; } if",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "138252763e40ef5ff7799edf19eb63bb32de6ba73c7deb360e9185908515e4bf",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Page zeroed but the card\\nsent an empty nonce.\"",
+    "translation": "\"Stranka vynulovana, karta\\nposlala prazdny nonce.\"",
+    "context": "( + + ctx - > zero_draws > = KEY_RECOVERY_MAX_ZERO_DRAWS ) { mf_ultralight_scene_key_recovery_fail ( ctx , <TEXT> KEY_RECOVERY_TAIL_PARTIAL ) ; } return ; } mf_ultralight_c_recovery_data_add_nonce",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "f317b9a58468b653cb55f48752cee88b30158e09e47dfdb9795e0691229ba2b7",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Could not save.\\nKey is PARTLY ERASED.\\nFix the SD card and\\nreopen Recover Key.\"",
+    "translation": "\"Nelze ulozit.\\nKlic CASTECNE SMAZAN.\\nOprav SD kartu a\\notevri Obnovit klic.\"",
+    "context": "( ! mf_ultralight_c_recovery_save ( & ctx - > data ) ) { mf_ultralight_scene_key_recovery_fail ( ctx , <TEXT> ) ; return ; } mf_ultralight_scene_key_recovery_advance ( ctx",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "37c32070710fa02afbb75c3bc23330b30c327d689a69c68083386a418637b013",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"\\e#Checking the card\\e#\"",
+    "translation": "\"\\e#Kontrola karty\\e#\"",
+    "context": "; switch ( ctx - > step ) { case MfUltralightCRecoveryStepProbe : nfc_text_store_set ( instance , <TEXT> ) ; break ; case MfUltralightCRecoveryStepSample : nfc_text_store_set",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "1a4e09029342d4c0077e8e447f7baa3293d1085565d104ada87d4880aa870ca6",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"\\e#Testing the card's RNG\\e#\\n%zu of %d draws\\nKey still intact\"",
+    "translation": "\"\\e#Test RNG karty\\e#\\n%zu z %d pokusu\\nKlic zatim neporusen\"",
+    "context": "nfc_text_store_set ( instance , ) ; break ; case MfUltralightCRecoveryStepSample : nfc_text_store_set ( instance , <TEXT> , ctx - > draw_attempts , KEY_RECOVERY_PRNG_MAX_ATTEMPTS )",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "488b73e24dc8a90fd34f1eb54c9dde2fbafa7cf9cb4911e0f0954f52ba286a2a",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"%s\\n\\e#Key partly erased\\e#\\nCollected %u of %d\\n%s\"",
+    "translation": "\"%s\\n\\e#Klic castecne smazan\\e#\\nSebrano %u z %d\\n%s\"",
+    "context": ", KEY_RECOVERY_PRNG_MAX_ATTEMPTS ) ; break ; case MfUltralightCRecoveryStepWipe : case MfUltralightCRecoveryStepNonce : nfc_text_store_set ( instance , <TEXT> , mf_ultralight_c_recovery_chip_name ( ctx - > chip )",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "af2044d9597243a8ed48f11aaf4cc5820e72b68c177a90ee2919ac36ba22a1e3",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Retrying...\"",
+    "translation": "\"Opakuji...\"",
+    "context": "ctx - > data . wiped_pages + 1 , MF_ULTRALIGHT_C_RECOVERY_STEPS , ctx - > retries ? <TEXT> : ) ; break ; case MfUltralightCRecoveryStepDone",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "0e9cc745030533d9e3f0c3af0ace9236cc91cb16d883a985b4d6bfc0a48a38a4",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Keep the card still\"",
+    "translation": "\"Drz kartu v klidu\"",
+    "context": "> data . wiped_pages + 1 , MF_ULTRALIGHT_C_RECOVERY_STEPS , ctx - > retries ? : <TEXT> ) ; break ; case MfUltralightCRecoveryStepDone : nfc_text_store_set",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "4919483cb83c2b642eca5dcb9213c160b8e3f3e675df888905e01d870f692cdf",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"\\e#Challenges collected\\e#\\nThe card's key is gone. These challenges are the only way back to it - recover it in qUnleashed.\"",
+    "translation": "\"\\e#Vyzvy sebrany\\e#\\nKlic karty je pryc. Tyto vyzvy jsou jedina cesta zpet - obnov ho v aplikaci qUnleashed.\"",
+    "context": "retries ? : ) ; break ; case MfUltralightCRecoveryStepDone : nfc_text_store_set ( instance , <TEXT> ) ; break ; case MfUltralightCRecoveryStepFailed : nfc_text_store_set",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "93b7c30b00045345516a87e20e27b5984a8eb93421442d270937ce4068804620",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Challenge file for this\\ncard is unreadable.\\nErase extent unknown.\\nSee /nfc/.ulc_recovery\"",
+    "translation": "\"Soubor vyzev karty\\nnelze precist.\\nRozsah smazani neznamy.\\nViz /nfc/.ulc_recovery\"",
+    "context": "- > step = MfUltralightCRecoveryStepProbe ; } break ; case MfUltralightCRecoveryLoadDamaged : mf_ultralight_scene_key_recovery_fail ( ctx , <TEXT> ) ; start_poller = false ; break ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "fda429cf351f40cbf6be1ca23a50dc5e84f5b8c4f78ce921bc0941ab762415b2",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Erases the key!\"",
+    "translation": "\"Smaze klic!\"",
+    "context": "dialog_ex , nfc ) ; dialog_ex_set_result_callback ( dialog_ex , mf_ultralight_scene_key_recovery_warn_dialog_callback ) ; dialog_ex_set_header ( dialog_ex , <TEXT> , 64 , 4 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "1134f008f3faf930bb029d500b6efcaa3b686bdd2b8fdba1cce3953ea127dc90",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Only qUnleashed\\ncan get it back.\"",
+    "translation": "\"Vratit ho umi\\njen qUnleashed.\"",
+    "context": ", , 64 , 4 , AlignCenter , AlignTop ) ; dialog_ex_set_text ( dialog_ex , <TEXT> , 4 , 18 , AlignLeft , AlignTop",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "f170b71b489278efba7b76dd7f958614447225be1d3a3d9ce9edabaf729ccd37",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"\\nKey kept - retry.\"",
+    "translation": "\"\\nKlic zachovan - znovu.\"",
+    "context": "MfUltralightCRestoreStepCheck , MfUltralightCRestoreStepWrite , MfUltralightCRestoreStepVerify , MfUltralightCRestoreStepDone , MfUltralightCRestoreStepFailed , } MfUltralightCRestoreStep ; # define KEY_RESTORE_TAIL_KEPT <TEXT> struct MfUltralightCRestoreContext { MfUltralightCRestoreStep step ; uint8_t uid",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "e6f8e7e352e703e394259ac995f549d7f6609dcb4d65f16e1b69d195d52f40a4",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Key pages are locked.\\nThe key cannot be\\nwritten back.\"",
+    "translation": "\"Stranky klice zamceny.\\nKlic nelze\\nzapsat zpet.\"",
+    "context": "{ switch ( gate ) { case MfUltralightCRecoveryGateOk : return NULL ; case MfUltralightCRecoveryGateKeyLocked : return <TEXT> KEY_RESTORE_TAIL_KEPT ; case MfUltralightCRecoveryGateAuth0Protected : return KEY_RESTORE_TAIL_KEPT",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "0055f037c6c7fb9b6d44b1d2850e1b05a95b55409f3bf068ef1bee6bbb5e32df",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Key pages are read-\\nprotected. Unlock the\\ncard first.\"",
+    "translation": "\"Stranky klice chrani\\nproti cteni. Nejdriv\\nodemkni kartu.\"",
+    "context": "MfUltralightCRecoveryGateOk : return NULL ; case MfUltralightCRecoveryGateKeyLocked : return KEY_RESTORE_TAIL_KEPT ; case MfUltralightCRecoveryGateAuth0Protected : return <TEXT> KEY_RESTORE_TAIL_KEPT ; case MfUltralightCRecoveryGateReadFailed : case MfUltralightCRecoveryGateUnknown :",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "8d153a15ac6018acae9d753628f5a2b20ae7f83998dea95e3344c14a61e951b3",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Card configuration could\\nnot be read.\"",
+    "translation": "\"Konfiguraci karty\\nnelze precist.\"",
+    "context": "case MfUltralightCRecoveryGateReadFailed : case MfUltralightCRecoveryGateUnknown : case MfUltralightCRecoveryGatePrngGenuine : case MfUltralightCRecoveryGatePrngInconclusive : break ; } return <TEXT> KEY_RESTORE_TAIL_KEPT ; } static void mf_ultralight_scene_key_restore_do_check ( MfUltralightCRestoreContext",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "e63ff7143f0f002c3981cfd2b4125ece59f7435738db56f60d89d7ff0c30970f",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Different card than the\\nrecovered key.\"",
+    "translation": "\"Jina karta nez u\\nobnoveneho klice.\"",
+    "context": "uid , ctx - > uid_len , & uid_read ) ) { mf_ultralight_scene_key_restore_fail ( ctx , <TEXT> KEY_RESTORE_TAIL_KEPT ) ; return ; } MfUltralightPageReadCommandData config_read",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "3d2c6a9fc2540811d7866e036af4628639f0dea980626613440b9c76bc9931b1",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Not a counterfeit card.\\nA genuine card's key\\nwould be destroyed.\"",
+    "translation": "\"Neni to padelek.\\nKlic prave karty\\nby byl znicen.\"",
+    "context": "( poller ) ; if ( probed = = MfUltralightCRecoveryChipUnknown ) { mf_ultralight_scene_key_restore_fail ( ctx , <TEXT> KEY_RESTORE_TAIL_KEPT ) ; return ; } if (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "8504601b2f39d1fef8a60aa3e29dd94f5ac919c1dbc547007e3e2005a6a4ea98",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Different chip than the\\nerased card.\"",
+    "translation": "\"Jiny cip nez u\\nsmazane karty.\"",
+    "context": "& ( probed ! = ctx - > chip ) ) { mf_ultralight_scene_key_restore_fail ( ctx , <TEXT> KEY_RESTORE_TAIL_KEPT ) ; return ; } mf_ultralight_scene_key_restore_advance (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "de4c14c4ea1bee7d9c44e41f53446521935f316740598597e631846544148b19",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Lost the card.\"",
+    "translation": "\"Karta ztracena.\"",
+    "context": "return ; } } if ( mf_ultralight_scene_key_recovery_error_is_transient ( error ) ) { mf_ultralight_scene_key_restore_retry ( ctx , <TEXT> KEY_RESTORE_TAIL_KEPT ) ; } else { mf_ultralight_scene_key_restore_fail (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "034095a1c2ca6d6e2914271d99260102b7cdcb7da0e732b4aabf8fd77d76e99b",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Card stopped answering.\\nKey not written.\"",
+    "translation": "\"Karta neodpovida.\\nKlic nezapsan.\"",
+    "context": "{ mf_ultralight_scene_key_restore_retry ( ctx , KEY_RESTORE_TAIL_KEPT ) ; } else { mf_ultralight_scene_key_restore_fail ( ctx , <TEXT> KEY_RESTORE_TAIL_KEPT ) ; } } static void mf_ultralight_scene_key_restore_do_write",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "45e765c04cde66f657ad16609ea7a2c892a798187e4f93ec6ccadfbc056ba077",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Lost the card mid-write.\\nKey is PART written.\"",
+    "translation": "\"Karta ztracena pri zapisu.\\nKlic CASTECNE zapsan.\"",
+    "context": ") ; if ( mf_ultralight_scene_key_recovery_error_is_transient ( error ) ) { mf_ultralight_scene_key_restore_retry ( ctx , partly_written ? <TEXT> KEY_RESTORE_TAIL_KEPT : KEY_RESTORE_TAIL_KEPT ) ; return ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "af07ef6f466226e9d35318bcbb03f1770b783b7272ce0c1b0ebe8f78d7258e72",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Lost the card.\"",
+    "translation": "\"Karta ztracena.\"",
+    "context": "( mf_ultralight_scene_key_recovery_error_is_transient ( error ) ) { mf_ultralight_scene_key_restore_retry ( ctx , partly_written ? KEY_RESTORE_TAIL_KEPT : <TEXT> KEY_RESTORE_TAIL_KEPT ) ; return ; } FURI_LOG_E (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "c8ee9e07826bc5d84adc68a779b3d39af41d25ab38453e305c83a0d0bd6152a9",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"The card refused the\\nwrite. Key is PART\\nwritten.\"",
+    "translation": "\"Karta odmitla\\nzapis. Klic CASTECNE\\nzapsan.\"",
+    "context": "page , error , ctx - > pages_written ) ; mf_ultralight_scene_key_restore_fail ( ctx , partly_written ? <TEXT> KEY_RESTORE_TAIL_KEPT : KEY_RESTORE_TAIL_KEPT ) ; } static",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "2a72f07cb90dec71e0ec86e0b3a08ee39dd4e78dcaafdc7e96a137a206ca773e",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"The card refused the\\nwrite.\"",
+    "translation": "\"Karta odmitla\\nzapis.\"",
+    "context": ", ctx - > pages_written ) ; mf_ultralight_scene_key_restore_fail ( ctx , partly_written ? KEY_RESTORE_TAIL_KEPT : <TEXT> KEY_RESTORE_TAIL_KEPT ) ; } static void mf_ultralight_scene_key_restore_do_verify (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "f2fb0b0c01d2b9ed8aad99abc97c761363e073d6423dc732213acacfdfac0564",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"The key did not work.\\nIt is on the card now,\\nbut unproven.\"",
+    "translation": "\"Klic nefungoval.\\nUz je na karte,\\nale neovereny.\"",
+    "context": "= = MfUltralightErrorAuth ) { FURI_LOG_E ( TAG , ) ; mf_ultralight_scene_key_restore_fail ( ctx , <TEXT> KEY_RESTORE_TAIL_KEPT ) ; } else if ( mf_ultralight_scene_key_recovery_error_is_transient",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "dcf6d5ef0fbfcba6a93969c3671f580ed2109936415eb62baa7eb8966a311835",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Lost the card.\"",
+    "translation": "\"Karta ztracena.\"",
+    "context": ") ; } else if ( mf_ultralight_scene_key_recovery_error_is_transient ( error ) ) { mf_ultralight_scene_key_restore_retry ( ctx , <TEXT> KEY_RESTORE_TAIL_KEPT ) ; } else { FURI_LOG_E (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "c27213ff9e380abe0bf3dc751bcf1357cac598514d2f99233699647735432b9c",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Card would not finish\\nthe check. Key written,\\nunproven.\"",
+    "translation": "\"Karta nedokoncila\\nkontrolu. Klic zapsan,\\nneovereny.\"",
+    "context": "} else { FURI_LOG_E ( TAG , , error ) ; mf_ultralight_scene_key_restore_retry ( ctx , <TEXT> KEY_RESTORE_TAIL_KEPT ) ; } } static NfcCommand mf_ultralight_scene_key_restore_worker_callback",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "86a8f9abc046b9db36aaa8b8b2a43cd1c1f898ce8a4ed4e766695a0de7731492",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"\\e#Checking the card\\e#\"",
+    "translation": "\"\\e#Kontrola karty\\e#\"",
+    "context": "; switch ( ctx - > step ) { case MfUltralightCRestoreStepCheck : nfc_text_store_set ( instance , <TEXT> ) ; break ; case MfUltralightCRestoreStepWrite : nfc_text_store_set",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "efbad916189d576219aea9fb896d7bf3414efca096ec68e141206c018bcbc811",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"\\e#Writing the key back\\e#\\nPage %u of %u\\n%s\"",
+    "translation": "\"\\e#Zapis klice zpet\\e#\\nStranka %u z %u\\n%s\"",
+    "context": "nfc_text_store_set ( instance , ) ; break ; case MfUltralightCRestoreStepWrite : nfc_text_store_set ( instance , <TEXT> , ctx - > pages_written + 1 U",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "a9b10a56389d78c6ddc5a1ecaeb780f4e0e8aa1e69cd01b0c8fa793238cf1d0f",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Retrying...\"",
+    "translation": "\"Opakuji...\"",
+    "context": ", ctx - > pages_written + 1 U , MF_ULTRALIGHT_C_RESTORE_KEY_PAGES , ctx - > retries ? <TEXT> : ) ; break ; case MfUltralightCRestoreStepVerify",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "fc36293c0e9fdb0956f84f2f704ac7d6ce477364ec2ab5b9ff0f86db0c8e44cd",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Keep the card still\"",
+    "translation": "\"Drz kartu v klidu\"",
+    "context": "- > pages_written + 1 U , MF_ULTRALIGHT_C_RESTORE_KEY_PAGES , ctx - > retries ? : <TEXT> ) ; break ; case MfUltralightCRestoreStepVerify : nfc_text_store_set",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "25bec10ffe3a7b845955d33b4ae4422e407dbbd187374986daa22a08ae5bd5ef",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"\\e#Checking the card took the key\\e#\\n%s\"",
+    "translation": "\"\\e#Kontrola, zda karta prijala klic\\e#\\n%s\"",
+    "context": "retries ? : ) ; break ; case MfUltralightCRestoreStepVerify : nfc_text_store_set ( instance , <TEXT> , ctx - > retries ? :",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "f608c20b21abd69e48ad219ba1e5ea495b6c94781e24d2cc514078c2016b1d39",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Retrying...\"",
+    "translation": "\"Opakuji...\"",
+    "context": "break ; case MfUltralightCRestoreStepVerify : nfc_text_store_set ( instance , , ctx - > retries ? <TEXT> : ) ; break ; case MfUltralightCRestoreStepDone",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "97de57049e2477578d62b119c9d0cd6a512cf3c24c75a04bc8679aa4f2cf0350",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Keep the card still\"",
+    "translation": "\"Drz kartu v klidu\"",
+    "context": "case MfUltralightCRestoreStepVerify : nfc_text_store_set ( instance , , ctx - > retries ? : <TEXT> ) ; break ; case MfUltralightCRestoreStepDone : nfc_text_store_set",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "f465653cc3910d0781f75aeca6acb6c601f008e9065a7f044fca2e43f6084cee",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"\\e#Key restored and verified\\e#\\n%s\"",
+    "translation": "\"\\e#Klic obnoven a overen\\e#\\n%s\"",
+    "context": "retries ? : ) ; break ; case MfUltralightCRestoreStepDone : nfc_text_store_set ( instance , <TEXT> , ctx - > dictionary_outcome ) ; break",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "ec583090efd55fe519c554df404865a9a2e3729f3a97e522e4183e653fcf2f0e",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Dictionary write failed:\\nkey kept in .ulc_restore\"",
+    "translation": "\"Zapis do slovniku selhal:\\nklic je v .ulc_restore\"",
+    "context": ". known ) { FURI_LOG_E ( TAG , ) ; ctx - > dictionary_outcome = <TEXT> ; return ; } ctx - > dictionary_outcome",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "4a0c8990aec473b59d8aceb999187b27aa5c8eccab0d89ffbdd01344dd076067",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Added to the UL-C dictionary.\"",
+    "translation": "\"Pridano do slovniku UL-C.\"",
+    "context": "dictionary_outcome = ; return ; } ctx - > dictionary_outcome = stats . added ? <TEXT> : ; if ( ! mf_ultralight_c_restore_delete (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "2f94e4e40f3974ab51440f41633d3112113213ac19c2bb5849e009dcf2b33ae3",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Already in the UL-C dictionary.\"",
+    "translation": "\"Uz je ve slovniku UL-C.\"",
+    "context": "; return ; } ctx - > dictionary_outcome = stats . added ? : <TEXT> ; if ( ! mf_ultralight_c_restore_delete ( ctx -",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "fd73ebb5f377fefb4799eb3b3b53abb659518fc08e367768a6ddcf6f20d247ef",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"In the dictionary.\\nCould not clear\\n.ulc_restore.\"",
+    "translation": "\"Ve slovniku.\\nNelze vycistit\\n.ulc_restore.\"",
+    "context": "- > uid , ctx - > uid_len ) ) { ctx - > dictionary_outcome = <TEXT> ; } if ( ! mf_ultralight_c_recovery_delete ( ctx",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "eb312597a2c83b0388a5a499c5425e7752a906a21b63710c4094df3ed6dca926",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"In the dictionary.\\nCould not clear\\n.ulc_recovery.\"",
+    "translation": "\"Ve slovniku.\\nNelze vycistit\\n.ulc_recovery.\"",
+    "context": "- > uid , ctx - > uid_len ) ) { ctx - > dictionary_outcome = <TEXT> ; } } static void mf_ultralight_scene_key_restore_on_enter ( NfcApp",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "74e325f8139596600109be10eaeb35b2c0026ecab73f3380738b35d9b7e58a50",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Saving the key...\"",
+    "translation": "\"Ukladam klic...\"",
+    "context": ", uid_len ) ; ctx - > uid_len = uid_len ; ctx - > dictionary_outcome = <TEXT> ; bool start_poller = true ; switch (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "66606be25b90eb2a614d6b7fc0b962d75644ff3e3f0c38d6910766b8ff1cf8b5",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"Cannot read the restore\\nfile. See /nfc/\"",
+    "translation": "\"Soubor obnovy nelze\\nprecist. Viz /nfc/\"",
+    "context": "ctx - > step = MfUltralightCRestoreStepCheck ; break ; case MfUltralightCRestoreLoadDamaged : mf_ultralight_scene_key_restore_fail ( ctx , <TEXT> KEY_RESTORE_TAIL_KEPT ) ; start_poller = false ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "f8362aec3dbd473c0f2f70a8c8a752314d6bd8675fbc956dec5a4609eae84d35",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_extra_scenes.c",
+    "source": "\"No recovered key for\\nthis card. Crack its\\nchallenges in qUnleashed.\"",
+    "translation": "\"Pro kartu neni obnoveny\\nklic. Prolom jeji vyzvy\\nv aplikaci qUnleashed.\"",
+    "context": "KEY_RESTORE_TAIL_KEPT ) ; start_poller = false ; break ; case MfUltralightCRestoreLoadNone : mf_ultralight_scene_key_restore_fail ( ctx , <TEXT> ) ; start_poller = false ; break ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "39e810fa293497efbb7cb6d80c0817f11c9edb71eeb886ccaef301ec51899b68",
+    "path": "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight.c",
+    "source": "\"Recover Key\"",
+    "translation": "\"Obnovit klic\"",
+    "context": "> type = = MfUltralightTypeMfulC ) { if ( is_locked ) { submenu_add_item ( submenu , <TEXT> , SubmenuIndexRecoverKey , nfc_protocol_support_common_submenu_callback , instance ) ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "7f0723d4351b17a9c402c690faf0b0d84576a6362e80a078d2f0e4e34f1f34d8",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Reading\"",
+    "translation": "\"Cteni\"",
+    "context": "NfcRpcStateIdle ; } static void nfc_protocol_support_scene_rpc_read_start ( NfcApp * instance ) { nfc_show_hold_card_popup ( instance , <TEXT> ) ; notification_message ( instance - > notifications",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "35af0bc822d19c1be32082afec9d388fac42784b9269510528af84eab4048d68",
+    "path": "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c",
+    "source": "\"Read\"",
+    "translation": "\"Precteno\"",
+    "context": ") , furi_string_size ( reply ) ) ; } popup_set_header ( instance - > popup , <TEXT> , 97 , 15 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "42d770137571571a6f61c2df13c3ad92227f07bd21a996732702e4480f0637f5",
+    "path": "applications/main/nfc/nfc_app.c",
+    "source": "\"Hold card next\\nto Flipper's back\"",
+    "translation": "\"Prilozte kartu\\nk zadu Flipperu\"",
+    "context": "97 , 15 , AlignCenter , AlignTop ) ; popup_set_text ( nfc - > popup , <TEXT> , 94 , 27 , AlignCenter , AlignTop",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "9000f5d57dcbbed3dedfabd0a534843133609f9e425f41ab8d0aa5b158876d33",
+    "path": "applications/main/nfc/plugins/settings/nfc_settings_page.c",
+    "source": "\"Static nonce (nT)\"",
+    "translation": "\"Staticky nonce (nT)\"",
+    "context": ") , page . nonce_bytes ) ; byte_input_set_header_text ( page . host - > byte_input , <TEXT> ) ; byte_input_set_result_callback ( page . host -",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "ef9fd0b08b046920222537c15c448f692d5cc589ecd7091c9c93a06580356729",
+    "path": "applications/main/nfc/scenes/nfc_scene_settings.c",
+    "source": "\"Cannot save\\nsettings\"",
+    "translation": "\"Nastaveni nelze\\nulozit\"",
+    "context": "! settings_page - > on_save ( ) ) { dialog_message_show_storage_error ( nfc - > dialogs , <TEXT> ) ; consumed = true ; } }",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "6b9763b7e92be14cde558964a57e75465a0343ea068ca8360c34194524f8ca5b",
+    "path": "applications/main/nfc/scenes/nfc_scene_start.c",
+    "source": "\"Settings\"",
+    "translation": "\"Nastaveni\"",
+    "context": "( submenu , , SubmenuIndexAddManually , nfc_scene_start_submenu_callback , nfc ) ; submenu_add_item ( submenu , <TEXT> , SubmenuIndexSettings , nfc_scene_start_submenu_callback , nfc ) ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "f4d4c98a618192eb171f4f5e2fb7487ae35ccbd8fc8a8d0bf11f943b19978818",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Out of range\\n281-361 MHz\"",
+    "translation": "\"Mimo rozsah\\n281-361 MHz\"",
+    "context": "band ; if ( extended ) { if ( value_khz < 370000 ) { band = <TEXT> ; } else if ( value_khz < 615000",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "28489ef9acb7ec2a16367870a18b44c96cff23b793cb6852f378c9f44f675011",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Out of range\\n378-481 MHz\"",
+    "translation": "\"Mimo rozsah\\n378-481 MHz\"",
+    "context": "{ band = ; } else if ( value_khz < 615000 ) { band = <TEXT> ; } else { band = ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "baa851c76995fa75f0b37b26130f89ac92ff534aa10e770499039de27faf3294",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Out of range\\n749-962 MHz\"",
+    "translation": "\"Mimo rozsah\\n749-962 MHz\"",
+    "context": "if ( value_khz < 615000 ) { band = ; } else { band = <TEXT> ; } } else { if ( value_khz",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "f0fb08e6fb62d26afeeed38c47e0d11316184e559b555a941564e7b46992ecf4",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Out of range\\n300-350 MHz\"",
+    "translation": "\"Mimo rozsah\\n300-350 MHz\"",
+    "context": "= ; } } else { if ( value_khz < 370000 ) { band = <TEXT> ; } else if ( value_khz < 620000",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "5ec45c015578f5a283350a73f2025d0031bae1700e15d523b615271462a17626",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Out of range\\n387-467.75 MHz\"",
+    "translation": "\"Mimo rozsah\\n387-467.75 MHz\"",
+    "context": "{ band = ; } else if ( value_khz < 620000 ) { band = <TEXT> ; } else { band = ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "b248c40b99ab446994b219768cd07b8444bb47d55da3c8bf4c52c90859c842c4",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Out of range\\n779-928 MHz\"",
+    "translation": "\"Mimo rozsah\\n779-928 MHz\"",
+    "context": "if ( value_khz < 620000 ) { band = ; } else { band = <TEXT> ; } } furi_string_set_str ( error , band",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "3205158f7ca92de233e1b5dfa1d371594cbfb86e0a28ddc7eefa7564485f02c6",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Enter %i-bits counter in HEX\"",
+    "translation": "\"Zadej %i-bit citac v HEX\"",
+    "context": "( subghz ) ; submenu_called = 1 ; byte_input_open = true ; furi_string_printf ( byte_input_text , <TEXT> , subghz_block_generic_global . cnt_length_bit ) ; ByteInput *",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "ec5b916baa40ec260408c646808a02cf3e1c1824f9aa9b9717193f360dc1b6f3",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Enter %i-bits button in HEX\"",
+    "translation": "\"Zadej %i-bit tlacitko v HEX\"",
+    "context": "( subghz ) ; submenu_called = 2 ; byte_input_open = true ; furi_string_printf ( byte_input_text , <TEXT> , subghz_block_generic_global . btn_length_bit ) ; ByteInput *",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "d4a3fbe5757aa3943559119762351b878c0109ce2e786dcf03206cd0ce7d53a1",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Edit Frequency\"",
+    "translation": "\"Upravit frekvenci\"",
+    "context": "; wheel_input_reset ( subghz - > wheel_input ) ; wheel_input_set_header_text ( subghz - > wheel_input , <TEXT> ) ; wheel_input_set_format ( subghz - > wheel_input",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "010582676ba9667c73212c84f9f68ca86326ec5fffbeb33356feb082b7305ec7",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Edit Frequency\"",
+    "translation": "\"Upravit frekvenci\"",
+    "context": "> txrx - > preset - > frequency ) ; freq_item = variable_item_list_add ( variable_item_list , <TEXT> , 1 , NULL , subghz ) ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "bf4567f34fdae55db16f30b791d08357150e00414d15c0fffdbf0b1ab743ac8f",
+    "path": "applications/main/subghz/plugins/signal_settings/subghz_scene_signal_settings.c",
+    "source": "\"Modulation\"",
+    "translation": "\"Modulace\"",
+    "context": "txrx - > preset ) ; preset_index_selected = preset_index_initial ; item = variable_item_list_add ( variable_item_list , <TEXT> , preset_count , subghz_scene_signal_settings_modulation_changed , subghz ) ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "5948911caca747600ede635ca4ffc0829d967fb469eef58ede13c672f7564d8b",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Out of range\\n281-361 MHz\"",
+    "translation": "\"Mimo rozsah\\n281-361 MHz\"",
+    "context": "band ; if ( extended ) { if ( value_khz < 370000 ) { band = <TEXT> ; } else if ( value_khz < 615000",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "2299e4179ecd91eabefd43ff5f11d1cca3cf6b386fc8b49bcabe8c1de15d5d31",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Out of range\\n378-481 MHz\"",
+    "translation": "\"Mimo rozsah\\n378-481 MHz\"",
+    "context": "{ band = ; } else if ( value_khz < 615000 ) { band = <TEXT> ; } else { band = ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "1e3b5f1271fb1ecbb77003a3ca3c684cf52f723370b5c4c7dc154aeb91c0ce5c",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Out of range\\n749-962 MHz\"",
+    "translation": "\"Mimo rozsah\\n749-962 MHz\"",
+    "context": "if ( value_khz < 615000 ) { band = ; } else { band = <TEXT> ; } } else { if ( value_khz",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "c985c38d8bf1514d4558755d70139420b05fb1b4fa8e282fdeaed6281b1def9e",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Out of range\\n300-350 MHz\"",
+    "translation": "\"Mimo rozsah\\n300-350 MHz\"",
+    "context": "= ; } } else { if ( value_khz < 370000 ) { band = <TEXT> ; } else if ( value_khz < 620000",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "b5e5357c4f4306e4bffce854b695ebc83f6a55fb404f04c7744f9482593be07a",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Out of range\\n387-467.75 MHz\"",
+    "translation": "\"Mimo rozsah\\n387-467.75 MHz\"",
+    "context": "{ band = ; } else if ( value_khz < 620000 ) { band = <TEXT> ; } else { band = ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "917325f8424b7886885ea0c145d2e3e8d68c2901ea3bab4ff364149d10efe255",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Out of range\\n779-928 MHz\"",
+    "translation": "\"Mimo rozsah\\n779-928 MHz\"",
+    "context": "if ( value_khz < 620000 ) { band = ; } else { band = <TEXT> ; } } furi_string_set_str ( error , band",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "db14e8ceb65f81570130fd13f69edd165a1a350b5636f365ccd7986730d435cd",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Manual Frequency\"",
+    "translation": "\"Rucni frekvence\"",
+    "context": "; wheel_input_reset ( subghz - > wheel_input ) ; wheel_input_set_header_text ( subghz - > wheel_input , <TEXT> ) ; wheel_input_set_format ( subghz - > wheel_input",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "f2a9d4396485a872b5a8406e3c33dfb0a87a53e7e24138802da086101f3ae1e2",
+    "path": "applications/main/subghz/scenes/subghz_scene_receiver_config.c",
+    "source": "\"Manual Freq\"",
+    "translation": "\"Rucni frekv.\"",
+    "context": "( furi_hal_rtc_is_flag_set ( FuriHalRtcFlagDebug ) ) { manual_freq_item = variable_item_list_add ( subghz - > variable_item_list , <TEXT> , 1 , NULL , subghz ) ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "cbb86aa7fb33e3e7f075029be4c3f84cbae3465d6baf794ac572555deb0af1f8",
+    "path": "applications/main/subghz/views/receiver.c",
+    "source": "\"Received at\"",
+    "translation": "\"Prijato v\"",
+    "context": "( unsigned int ) ( idx + 1 ) , ( idx < 99 ) ? <TEXT> : , furi_string_get_cstr ( item_menu - >",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "61d6fe0c8c50f3e2e1c2d1efd2fb2baa759bad28a7ff4bb416d92eee2208772b",
+    "path": "applications/main/subghz/views/receiver.c",
+    "source": "\"Received\"",
+    "translation": "\"Prijato\"",
+    "context": "int ) ( idx + 1 ) , ( idx < 99 ) ? : <TEXT> , furi_string_get_cstr ( item_menu - > time )",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "9099fea9571b1a5ff5534339ee3a247153de7f94639046050e26c40aad133c3e",
+    "path": "applications/main/subghz/views/receiver_info.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": "has_bottom_bar ) ; } if ( model - > show_save ) { elements_button_right ( canvas , <TEXT> ) ; } if ( model - >",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "f1dfe238c15c3961b9a9ff63c534ddfaddad346057b0faf40615faf6e871e161",
+    "path": "applications/main/subghz/views/receiver_info.c",
+    "source": "\"Send\"",
+    "translation": "\"Vysilat\"",
+    "context": ") ; } if ( model - > show_send ) { const char * send_label = <TEXT> ; const int32_t send_w = ( int32_t )",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "ec841dfc5d07925f1b03d72de0ae974d987c37d7a6fae9cab731c7fe0fb49657",
+    "path": "applications/main/subghz/views/receiver_info.c",
+    "source": "\"Save\"",
+    "translation": "\"Ulozit\"",
+    "context": "- > show_save ) { const int32_t save_w = ( int32_t ) canvas_string_width ( canvas , <TEXT> ) + 6 + icon_get_width ( & I_ButtonRight_4x7",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "357128687417da91296193e49838913e2be3e204f3ae357ea1f11f5775c55179",
+    "path": "applications/main/subghz/views/receiver_info.c",
+    "source": "\"Error history parse.\"",
+    "translation": "\"Chyba cteni historie.\"",
+    "context": "& I_WarningDolphinFlip_45x42 ) ; canvas_draw_str_aligned ( canvas , 13 , 8 , AlignLeft , AlignBottom , <TEXT> ) ; } if ( model - >",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "c70942d4d693745fa4d55e0d2bfb824fccfdc2b78247c183f0de1962882930c6",
+    "path": "applications/services/desktop/views/desktop_view_quick_settings.c",
+    "source": "\"Dummy\"",
+    "translation": "\"Atrapa\"",
+    "context": ", 0 , } , { 76 , 17 , 36 , - 1 , <TEXT> } , { 53 , 33 , 26",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "03210fe8232dcfdc9e0f53eecf60d68629e97da66f48dac61dbb58561b7ce3f1",
+    "path": "applications/services/desktop/views/desktop_view_quick_settings.c",
+    "source": "\"Mute\"",
+    "translation": "\"Ticho\"",
+    "context": ", - 1 , } , { 82 , 33 , 28 , 0 , <TEXT> } , { 53 , 49 , 25",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "c6857555ef199df7ed1f6b2c9f1800bb8bfda8edec8b18fec31d78df076afb1b",
+    "path": "applications/services/desktop/views/desktop_view_quick_settings.c",
+    "source": "\"Stealth\"",
+    "translation": "\"Skryty\"",
+    "context": "25 , 0 , } , { 81 , 49 , 34 , 0 , <TEXT> } } ; const bool states [ ]",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "5d38135778463bc7ab567c6e91bcc42f67030247c9eb7267dbf5889e0ba6ef49",
+    "path": "applications/services/gui/modules/wheel_input.c",
+    "source": "\"Out of range\"",
+    "translation": "\"Mimo rozsah\"",
+    "context": ") { model - > valid = false ; furi_string_set_str ( model - > error_message , <TEXT> ) ; return ; } if ( model",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "c69717a86fbf703d05f90a291e137e40e12d86e7c2daa32d3128a9443f34bd08",
+    "path": "applications/services/gui/modules/wheel_input.c",
+    "source": "\"Invalid value\"",
+    "translation": "\"Neplatna hodnota\"",
+    "context": "( ! err | | err [ 0 ] = = '\\0' ) { err = <TEXT> ; } canvas_set_font ( canvas , FontSecondary )",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "19359200c737826264edacf0045531db3e850f7c27ee7ebd54c014dbd55c4ed9",
+    "path": "applications/services/gui/modules/wheel_input.c",
+    "source": "\"Set\"",
+    "translation": "\"Nastavit\"",
+    "context": ", ColorBlack ) ; if ( model - > valid ) { elements_button_center ( canvas , <TEXT> ) ; } else { wheel_input_draw_error ( canvas",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "5336bbbaa52be510f7685852037b148a10c214d4c61f46536a2d318847f8e85d",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Zoom\"",
+    "translation": "\"Zvetsit\"",
+    "context": "MainMenuIconMode ; static const char * const main_menu_icon_mode_names [ ] = { [ MainMenuIconModeZoom ] = <TEXT> , [ MainMenuIconModeSmooth ] = , [",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "ab8fc8823e24c7acbc47d1a2a9083c8285d25f4892bf2abf15e8c581e0053e7d",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Smooth\"",
+    "translation": "\"Plynule\"",
+    "context": "const main_menu_icon_mode_names [ ] = { [ MainMenuIconModeZoom ] = , [ MainMenuIconModeSmooth ] = <TEXT> , [ MainMenuIconModeFrame ] = , [",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "1a284b1b9b0c3c677801866bbeb2e29eae1e9caadb1cf794f4c37daec6fbdcc8",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Frame\"",
+    "translation": "\"Ramecek\"",
+    "context": "[ MainMenuIconModeZoom ] = , [ MainMenuIconModeSmooth ] = , [ MainMenuIconModeFrame ] = <TEXT> , [ MainMenuIconModeNative ] = , }",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "03b16fa5675da5b5e4e7737025af114c60544b8d374f105bfc36e1b40304085c",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Style\"",
+    "translation": "\"Styl\"",
+    "context": "+ + ] = ( MainMenuEntry ) { . kind = MainMenuEntryMenuStyle , . name = <TEXT> } ; model - > items [ model",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "0626e5c4c93fa5793d1f82b2f7d5ce0f6cd4bc34065587ec32dec918a63513c6",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Ext Icon\"",
+    "translation": "\"Ikona FAP\"",
+    "context": "+ + ] = ( MainMenuEntry ) { . kind = MainMenuEntryIconMode , . name = <TEXT> } ; model - > items [ model",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "fbcbc02dff4d79fdfcebdf864f92713fdcaba11694f5861e66e440735982ae5e",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Reset to default\"",
+    "translation": "\"Obnovit vychozi\"",
+    "context": "+ + ] = ( MainMenuEntry ) { . kind = MainMenuEntryReset , . name = <TEXT> , . icon = & I_back_10px , }",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "5e9e40bd1406108c5e48995978be694b37d3bdf094e194e2e0440afcfe5d626d",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Add external app\"",
+    "translation": "\"Pridat aplikaci FAP\"",
+    "context": "+ + ] = ( MainMenuEntry ) { . kind = MainMenuEntryAddExternal , . name = <TEXT> } ; Storage * storage = furi_record_open (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "2b54d7bfd4f865a7f0967348a381bfda1bdf328cf5c804fb349651bef91c5baf",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Save Failed\"",
+    "translation": "\"Ulozeni selhalo\"",
+    "context": "; while ( ! loader_menu_config_save ( storage , layout ) & & main_menu_settings_dialog ( app , <TEXT> , , , NULL ,",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "753a3cf7ce719bd1342d17e44e515f32e1309505bc6a6a4cf1427048630959c5",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Cannot write the menu\\nlayout to the SD card.\"",
+    "translation": "\"Rozlozeni menu nelze\\nzapsat na SD kartu.\"",
+    "context": "( ! loader_menu_config_save ( storage , layout ) & & main_menu_settings_dialog ( app , , <TEXT> , , NULL , ) !",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "2d02079fb7acec94671e7d2bf33d7246c24fd60550a51b7d8b6c2c9e6b3b6f3d",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Exit\"",
+    "translation": "\"Konec\"",
+    "context": "loader_menu_config_save ( storage , layout ) & & main_menu_settings_dialog ( app , , , <TEXT> , NULL , ) ! = DialogMessageButtonLeft",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "389ffeb4f33b3a33d9c92e87e90a2a23e55c22fc515d5246c29affa700af3ea0",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Retry\"",
+    "translation": "\"Znovu\"",
+    "context": "layout ) & & main_menu_settings_dialog ( app , , , , NULL , <TEXT> ) ! = DialogMessageButtonLeft ) { } furi_record_close",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "43efa1f17f7f0e07bc32ed88f00b683a33b64414d044364c164114029904c2cb",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Default\"",
+    "translation": "\"DARK SIGNAL\"",
+    "context": ". name ) ; if ( ! model - > menu_style [ 0 ] ) return <TEXT> ; return model - > styles_loaded ?",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "e252dd1028e8354f785bfb30d67409f1cd5cf9d3cb3ac8b0c06e8a5ac16066df",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Missing\"",
+    "translation": "\"Chybi\"",
+    "context": "- > menu_style [ 0 ] ) return ; return model - > styles_loaded ? <TEXT> : ; } static void main_menu_settings_draw_frame (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "80a9f23b381906df9513b3cef7134dc9ceb2d84d25d184ed6879c637c4f2ddf5",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Unknown\"",
+    "translation": "\"Neznamy\"",
+    "context": "menu_style [ 0 ] ) return ; return model - > styles_loaded ? : <TEXT> ; } static void main_menu_settings_draw_frame ( Canvas *",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "6f26e60a711462b6f4a51fcbeda02dac18e4d656ba3bea0de3b5366f8b327e10",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Main Menu\"",
+    "translation": "\"Menu\"",
+    "context": ", 57 ) ; canvas_draw_str_aligned ( canvas , 28 , 9 , AlignCenter , AlignBottom , <TEXT> ) ; const MainMenuEntry * selected = &",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "ef6cddfeabe56e2a1d2690e9a8bd23afac5ef4bb7a8f0d478e4005802f0c2189",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Hold:Reset\"",
+    "translation": "\"Drz:Obnov\"",
+    "context": "* hint ; if ( selected - > kind = = MainMenuEntryReset ) { hint = <TEXT> ; } else if ( selected - >",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "968b349b168ee92c4841cd11a4100c154d61afcf4d06c5dde68d3712df9bb0c1",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"OK:Add\"",
+    "translation": "\"OK:Pridat\"",
+    "context": "; } else if ( selected - > kind = = MainMenuEntryAddExternal ) { hint = <TEXT> ; } else if ( selected - >",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "a866409bb3ac04c8a275a7676ba72d7a0f221fa979f9d2630f4c0fa6fe4f0a03",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Hold:Del\"",
+    "translation": "\"Drz:Smaz\"",
+    "context": "; } else if ( selected - > kind = = MainMenuEntryExternal ) { hint = <TEXT> ; } else if ( selected - >",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "28edc045ee3882a9d11af70614bee5ffc389e0c756e4e5f06277877be667d8f6",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"OK:Move\"",
+    "translation": "\"OK:Posun\"",
+    "context": "hint = ; } else if ( selected - > locked ) { hint = <TEXT> ; } else if ( selected - >",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "f2cb5c57e5fda1766b6b4ed54324d2420bd020f3c649cc48917361b43b4924ff",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Hold:Show\"",
+    "translation": "\"Drz:Ukaz\"",
+    "context": "hint = ; } else if ( selected - > hidden ) { hint = <TEXT> ; } else { hint = ;",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "72a54a804f1e027f3d8e25e7680a60e0bbe17730de8586ebd1c64fcfec4ff1a7",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Hold:Hide\"",
+    "translation": "\"Drz:Skryj\"",
+    "context": "( selected - > hidden ) { hint = ; } else { hint = <TEXT> ; } const uint8_t hint_w = canvas_string_width (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "96f34f2c2a8a1d092c1cd3aff035ad23fb8988ecc7843c2cb17f50b482d9c399",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"The menu holds %u added\\napps. Remove one first.\"",
+    "translation": "\"Menu uz ma %u aplikaci.\\nNejdriv jednu odeber.\"",
+    "context": "{ char text [ 64 ] ; snprintf ( text , sizeof ( text ) , <TEXT> , ( unsigned ) LOADER_MENU_CONFIG_MAX_PINNED ) ; main_menu_settings_dialog",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "19092441ec920c36587b83a7433ad8e65c21345f81b6a763904dd9389dd3013f",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Menu Full\"",
+    "translation": "\"Menu je plne\"",
+    "context": "( text ) , , ( unsigned ) LOADER_MENU_CONFIG_MAX_PINNED ) ; main_menu_settings_dialog ( app , <TEXT> , text , NULL , , NULL",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "e8dc1a9fbac687931930aff3e4265e2edcb498298971d4a08703bb29e109e8f1",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"This app cannot be read:\\n%s\"",
+    "translation": "\"Aplikaci nelze precist:\\n%s\"",
+    "context": "; char text [ 64 ] ; snprintf ( text , sizeof ( text ) , <TEXT> , flipper_application_preload_status_to_string ( status ) ) ; main_menu_settings_dialog",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "e0a66a4b1c4bd9a484be9542300306a98cfb9f242a67164fbce2a8a5a4bebf16",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Cannot Add\"",
+    "translation": "\"Nelze pridat\"",
+    "context": "( text ) , , flipper_application_preload_status_to_string ( status ) ) ; main_menu_settings_dialog ( app , <TEXT> , text , NULL , , NULL",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "2f9d25112472183db00030305331adfb2e10ac21cd5c9e1fd54ba2bbad8d8efe",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Layout Damaged\"",
+    "translation": "\"Rozlozeni poskozeno\"",
+    "context": "( app - > layout_read = = LoaderMenuConfigReadPartial ) { edit = main_menu_settings_dialog ( app , <TEXT> , , , NULL ,",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "e6c3d9b3417324996560e6541c7c1d9f015326d0013214189bbb08434df369b2",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Some of it cannot\\nbe read. Edit the\\nrest and save it?\"",
+    "translation": "\"Cast nelze precist.\\nUpravit zbytek\\na ulozit?\"",
+    "context": "- > layout_read = = LoaderMenuConfigReadPartial ) { edit = main_menu_settings_dialog ( app , , <TEXT> , , NULL , ) =",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "c7e6e9c1901aab407f0385cd39b57c1710bd3f829e42c9f123e33f8572983669",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Exit\"",
+    "translation": "\"Konec\"",
+    "context": "layout_read = = LoaderMenuConfigReadPartial ) { edit = main_menu_settings_dialog ( app , , , <TEXT> , NULL , ) = = DialogMessageButtonRight",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "ee7b37a759994954da00e0f9563350bc718af3db18d0a278da39b69163563125",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Edit\"",
+    "translation": "\"Upravit\"",
+    "context": ") { edit = main_menu_settings_dialog ( app , , , , NULL , <TEXT> ) = = DialogMessageButtonRight ; } else if",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "203ae4896d69dbd597c15f2098261457d48fc3f8884ff504f5148fd7d4fc618b",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Cannot Read\"",
+    "translation": "\"Nelze precist\"",
+    "context": "( app - > layout_read = = LoaderMenuConfigReadFailed ) { edit = main_menu_settings_dialog ( app , <TEXT> , , , NULL ,",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "a03c999da4cf4fb6d8b0f20cd76a073ac53d0a64e72cb2ec6bf199486ff18e69",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"The menu layout cannot\\nbe read. Start over\\nfrom the default?\"",
+    "translation": "\"Rozlozeni menu nelze\\nprecist. Zacit znovu\\nod vychoziho?\"",
+    "context": "- > layout_read = = LoaderMenuConfigReadFailed ) { edit = main_menu_settings_dialog ( app , , <TEXT> , , NULL , ) =",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "6d03917efea8d4c7b577ca74a5197239cb51ab70ce11dbb117ffd9032bda64fe",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Exit\"",
+    "translation": "\"Konec\"",
+    "context": "layout_read = = LoaderMenuConfigReadFailed ) { edit = main_menu_settings_dialog ( app , , , <TEXT> , NULL , ) = = DialogMessageButtonRight",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "72931395787ed4fbf20b4947f259ec3480cb61ebd5bd31d6a84a03072c0215c1",
+    "path": "applications/settings/main_menu_settings/main_menu_settings_app.c",
+    "source": "\"Reset\"",
+    "translation": "\"Obnovit\"",
+    "context": ") { edit = main_menu_settings_dialog ( app , , , , NULL , <TEXT> ) = = DialogMessageButtonRight ; } if (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "ed542903484082512eba87089630e0864c38f8f688d10d8b1777661370ec6776",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler.c",
+    "source": "\"Off\"",
+    "translation": "\"Vyp\"",
+    "context": "uint32_t minutes ) { if ( minutes = = 0 ) { furi_string_cat ( out , <TEXT> ) ; } else if ( minutes <",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "dfdb2b6c67542662db45f40966e37ec0aa3ffd108350c2d02e15cae275e76f9d",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler.c",
+    "source": "\"Left:\"",
+    "translation": "\"Zbyva:\"",
+    "context": "hid_mouse_jiggler_ticks_left ( model ) , furi_ms_to_ticks ( 60000 U ) ) ; furi_string_set ( timer_str , <TEXT> ) ; format_duration_minutes ( timer_str , MAX (",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "933e58453f7ba2f60c6af8ae6caa954a7a04338d36378005f03b786aed70f50b",
+    "path": "applications/system/hid_app/views/hid_mouse_jiggler.c",
+    "source": "\"Timer:\"",
+    "translation": "\"Casovac:\"",
+    "context": "MAX ( remaining_min , 1 U ) ) ; } else { furi_string_set ( timer_str , <TEXT> ) ; format_duration_minutes ( timer_str , auto_stop_minutes [",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "f3e28aa6a503ad64d0d69392387727c4a6d4b9241a3661672d550d0012ff8af1",
+    "path": "applications/system/sim800/scenes/sim800_scene_sms_source.c",
+    "source": "\"No presets\\nsaved\"",
+    "translation": "\"Zadne ulozene\\npredvolby\"",
+    "context": ", SubmenuIndexPreset , sim800_submenu_callback , app , app - > preset_count = = 0 , <TEXT> ) ; scene_manager_set_scene_state ( app - > scene_manager",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "cd426e8f4ae91b7452e83836bab80e5f9ebe4e5bef35ce76f6824674aa5bc148",
+    "path": "applications/services/desktop/views/desktop_view_quick_settings.c",
+    "source": "\"Vibro\"",
+    "translation": "\"Vibro\"",
+    "context": "- 1 , } , { 53 , 33 , 26 , - 1 , <TEXT> } , { 82 , 33 , 28",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "e265f5d21869d0f9940319bd37df76d7bb4ebeaf2b11d97aab4020d0a38dda19",
+    "path": "applications/services/desktop/views/desktop_view_quick_settings.c",
+    "source": "\"Right\"",
+    "translation": "\"Right\"",
+    "context": "28 , 0 , } , { 53 , 49 , 25 , 0 , <TEXT> } , { 81 , 49 , 34",
+    "origin": "reviewed-dev-20261219"
+  },
+  {
+    "id": "9a8bffba7ee1d0d5a12fade88f680431cc563007e536af7a8ba82f5c19edc804",
+    "path": "applications/services/desktop/views/desktop_view_quick_settings.c",
+    "source": "\"Left\"",
+    "translation": "\"Left\"",
+    "context": "* label = ( index = = DesktopQuickSettingsIndexHand & & m - > left_hand ) ? <TEXT> : buttons [ i ] . text ;",
+    "origin": "reviewed-dev-20261219"
+  }
+]
