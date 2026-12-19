@@ -29,6 +29,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: pip
+          cache-dependency-path: .github/workflows/build-release.yml
+      # Toolchain fbt (~stovky MB) se stahuje jen při změně jeho verze.
+      - name: Obnovit toolchain fbt z cache
+        uses: actions/cache@v4
+        with:
+          path: toolchain
+          key: fbt-toolchain-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('scripts/toolchain/fbtenv.sh') }}
       - name: Ověřit verzi a zdroj před sestavením
         env:
           VERSION: ${{ inputs.version }}
