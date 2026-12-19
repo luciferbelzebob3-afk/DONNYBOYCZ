@@ -22,8 +22,8 @@ class DonnyAnimationSelectionTest(unittest.TestCase):
         for prefix, length in prefixes:
             self.assertEqual(len(prefix), int(length))
         names = re.findall(r"^Name: ([^\r\n]+)$", MANIFEST.read_text(encoding="utf-8"), re.M)
-        self.assertEqual(len(names), 12)
-        self.assertEqual(len(set(names)), 12)
+        self.assertEqual(len(names), 15)
+        self.assertEqual(len(set(names)), 15)
         for name in names:
             with self.subTest(animation=name):
                 self.assertTrue(any(name.startswith(prefix) for prefix, _ in prefixes))
