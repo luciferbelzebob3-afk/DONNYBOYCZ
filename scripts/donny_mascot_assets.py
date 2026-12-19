@@ -34,8 +34,8 @@ def character(level=1, mood='okay', blink=False):
     eye_y = 19
     if mood == 'happy':
         # Anime-style closed eyes: one slanted stroke each, inner ends raised.
-        d.line([(11, 24), (16, 20)], fill=255, width=2)
-        d.line([(22, 20), (27, 24)], fill=255, width=2)
+        d.line([(11, 21), (16, 17)], fill=255, width=2)
+        d.line([(22, 17), (27, 21)], fill=255, width=2)
     elif mood == 'bad':
         # Frown: the strokes slope down toward the nose, with a tiny tick
         # under each one as a hint of the eye.
