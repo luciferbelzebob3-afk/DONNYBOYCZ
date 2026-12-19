@@ -20,15 +20,18 @@ def line3(d, points, frame, fill=0, width=1):
 
 def tunnel(i):
     im=Image.new("1",(W,H),255); d=ImageDraw.Draw(im)
-    phase=i/FRAMES
-    for k in range(7):
-        z=0.65 + ((k/7 + phase*0.42)%1.0)*5.5
-        w=1.65*z; h=0.82*z
-        pts=[project(-w,-h,z,i),project(w,-h,z,i),project(w,h,z,i),project(-w,h,z,i)]
+    # Rings keep a fixed world size and travel toward the camera, so they grow.
+    # One loop advances exactly one ring spacing, which makes frame 15 -> 0 seamless.
+    cx,cy,rings=64,39,6
+    def p(x,y,z):
+        return (round(cx+x*24/z), round(cy+y*24/z))
+    for k in range(rings):
+        z=1.0+((k+1-i/FRAMES)%rings)*0.9
+        pts=[p(-1.65,-1.0,z),p(1.65,-1.0,z),p(1.65,1.0,z),p(-1.65,1.0,z)]
         d.line(pts+[pts[0]],fill=0,width=1)
-    for x in (-1.0,0,1.0):
-        line3(d,[(x*0.3,0,0.65),(x*5,0,6.2)],i)
-    d.ellipse((61,28,67,34),outline=0)
+    for x,y in ((-1.65,-1.0),(1.65,-1.0),(1.65,1.0),(-1.65,1.0)):
+        d.line((p(x,y,1.0),p(x,y,6.4)),fill=0)
+    d.ellipse((cx-2,cy-2,cx+2,cy+2),outline=0)
     return im
 
 def cube(i):
@@ -51,14 +54,21 @@ def cube(i):
 def planet(i):
     im=Image.new("1",(W,H),255); d=ImageDraw.Draw(im)
     a=i*math.tau/FRAMES
-    d.ellipse((37,9,91,63),outline=0,width=2)
-    d.arc((39,11,89,61),190,350,fill=0,width=2)
-    # Elliptical orbital path and moving moon.
-    d.ellipse((17,18,111,48),outline=0)
-    mx=64+46*math.cos(a); my=33+15*math.sin(a)
-    d.ellipse((round(mx-4),round(my-4),round(mx+4),round(my+4)),fill=0)
-    d.ellipse((round(mx-2),round(my-2),round(mx+2),round(my+2)),fill=1)
-    for x,y,r in [(13,9,1),(108,8,1),(18,55,1),(111,55,1)]:
+    mx=64+46*math.cos(a); my=39+11*math.sin(a)
+    behind=math.sin(a)<0
+    def moon():
+        d.ellipse((round(mx-4),round(my-4),round(mx+4),round(my+4)),fill=0)
+        d.ellipse((round(mx-2),round(my-2),round(mx+2),round(my+2)),fill=1)
+    if behind:
+        moon()
+    # Back half of the orbit, then the planet disc hides whatever is behind it.
+    d.arc((18,28,110,50),180,360,fill=0)
+    d.ellipse((43,18,85,60),fill=1,outline=0,width=2)
+    d.arc((45,20,83,58),190,350,fill=0,width=2)
+    d.arc((18,28,110,50),0,180,fill=0)
+    if not behind:
+        moon()
+    for x,y in [(13,17),(108,16),(18,58),(111,58),(30,22),(98,61)]:
         d.point((x,y),fill=0)
     return im
 
@@ -108,9 +118,14 @@ def car(i):
         d.rectangle((92,44,106,49),fill=0)
         d.rectangle((51,45,77,49),outline=0)
         d.line((42,50,85,50),fill=0)
+    # Spinning hubs, so the four frames of each view are not identical.
+    spin=i*math.pi/8
     for x in (34,91):
         d.ellipse((x-8,48,x+8,63),outline=0,width=2)
-        d.ellipse((x-3,53,x+3,59),fill=0)
+        d.ellipse((x-4,52,x+4,60),outline=0)
+        for off in (0,math.pi/2):
+            dx=round(3*math.cos(spin+off)); dy=round(3*math.sin(spin+off))
+            d.line((x-dx,56-dy,x+dx,56+dy),fill=0)
     return im
 
 SCENES = {
@@ -126,6 +141,8 @@ def write_scene(name, fn, fps):
     for i in range(FRAMES):
         im=fn(i)
         assert im.size==(W,H) and im.mode=="1"
+        # verify_animations.py requires the status bar rows to stay empty.
+        assert im.crop((0,0,W,13)).getextrema()==(255,255), f"{name}/{i} kresli do stavoveho radku"
         im.save(folder/f"frame_{i}.png",optimize=False)
     (folder/"meta.txt").write_text(
         "Filetype: Flipper Animation\nVersion: 1\n\n"

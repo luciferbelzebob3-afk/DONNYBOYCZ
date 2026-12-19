@@ -41,7 +41,6 @@ jobs:
             python3 \
             python3-pip \
             python3-venv \
-            python3-pil \
             git \
             make \
             cmake \
@@ -57,6 +56,8 @@ jobs:
 
       - name: Regenerate DONNY BOY artwork
         run: |
+          # apt python3-pil on ubuntu-22.04 is 9.0 and lacks Image.Resampling.
+          python3 -m pip install --user "Pillow>=9.1"
           python3 scripts/donny_theme_assets.py
           python3 scripts/donny_mascot_assets.py
           python3 scripts/donny_cinematic_animations.py
