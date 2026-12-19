@@ -221,10 +221,10 @@ void dark_signal_invert(Canvas* canvas) {
 }
 
 void dark_signal_logo(Canvas* canvas, int32_t x, int32_t y) {
-    /* Interlocked DB monogram; drawn on the native pixel grid. */
+    /* Side-by-side D and B with a gap and a notched B waist, so it cannot read as "DP". */
     static const uint16_t pixels[] = {
-        0x7E00, 0xFF00, 0xC380, 0xC180, 0xC180, 0xC180, 0xC180, 0xC180, 0xCFFC, 0xDFFE,
-        0xDE06, 0xDC06, 0xFC06, 0xFC0C, 0xDC1C, 0xDC0E, 0x1C06, 0x1C06, 0x1FFE, 0x0FFC,
+        0xF8FC, 0xFCFE, 0xCEC6, 0xC6C6, 0xC6C6, 0xC6C6, 0xC6CC, 0xC6F8, 0xC6FC, 0xC6CE,
+        0xC6C6, 0xC6C6, 0xC6C6, 0xC6C6, 0xC6C6, 0xC6C6, 0xC6C6, 0xCECE, 0xFCFE, 0xF8FC,
     };
     for(size_t row = 0; row < COUNT_OF(pixels); row++) {
         for(size_t col = 0; col < 16; col++) {
