@@ -1,97 +1,219 @@
 #!/usr/bin/env python3
-"""Generate four 1-bit pseudo-3D cinematic Flipper animations and correct car views."""
+"""Generate the four DARK SIGNAL cinematic Flipper animations and the car views.
+
+The cinematic scenes share the look of DB_DS_*: black stage under the 13-row
+status bar and white line art, with no caption. DONNY BOY himself is
+deliberately not in these scenes.
+Each loops seamlessly over 16 frames.
+"""
 import math
 from pathlib import Path
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "assets/dolphin/external"
+
 W, H = 128, 64
 FRAMES = 16
+TOP = 13                      # rows reserved for the status bar
+BLACK, WHITE = 0, 255
+BAYER = ((0, 8, 2, 10), (12, 4, 14, 6), (3, 11, 1, 9), (15, 7, 13, 5))
 
-def project(x, y, z, frame):
-    # Perspective projection from a moving camera.
-    depth = max(0.35, z)
-    scale = 34.0 / depth
-    return (round(64 + x * scale), round(31 + y * scale))
 
-def line3(d, points, frame, fill=0, width=1):
-    d.line([project(x,y,z,frame) for x,y,z in points], fill=fill, width=width)
+def lit(x, y, level):
+    """Ordered 4x4 dither: True when a pixel of brightness 0..1 is white."""
+    return level * 16 > BAYER[y & 3][x & 3] + 0.5
+
+
+def blank():
+    im = Image.new("1", (W, H), BLACK)
+    ImageDraw.Draw(im).rectangle((0, 0, W - 1, TOP - 1), fill=WHITE)
+    return im, ImageDraw.Draw(im)
+
 
 def tunnel(i):
-    im=Image.new("1",(W,H),255); d=ImageDraw.Draw(im)
-    # Rings keep a fixed world size and travel toward the camera, so they grow.
-    # One loop advances exactly one ring spacing, which makes frame 15 -> 0 seamless.
-    cx,cy,rings=64,39,6
-    def p(x,y,z):
-        return (round(cx+x*24/z), round(cy+y*24/z))
-    for k in range(rings):
-        z=1.0+((k+1-i/FRAMES)%rings)*0.9
-        pts=[p(-1.65,-1.0,z),p(1.65,-1.0,z),p(1.65,1.0,z),p(-1.65,1.0,z)]
-        d.line(pts+[pts[0]],fill=0,width=1)
-    for x,y in ((-1.65,-1.0),(1.65,-1.0),(1.65,1.0),(-1.65,1.0)):
-        d.line((p(x,y,1.0),p(x,y,6.4)),fill=0)
-    d.ellipse((cx-2,cy-2,cx+2,cy+2),outline=0)
+    """Signal tunnel: frames rush toward the viewer from a light at its end."""
+    im, d = blank()
+    cx, cy = 64, 33
+    for k in range(6):
+        z = ((k + i / FRAMES * 2) % 6) / 6          # 0 far .. 1 near; two rings per loop
+        s = 0.06 + 0.94 * z ** 2.2
+        hw, hh = round(4 + 70 * s), round(2 + 26 * s)
+        box = (cx - hw, cy - hh, cx + hw, cy + hh)
+        if box[1] >= TOP:
+            d.rounded_rectangle(box, radius=max(1, hh // 4), outline=WHITE)
+        else:
+            # Near rings leave the stage: draw only their sides.
+            d.line((box[0], max(TOP + 1, box[1]), box[0], min(54, box[3])), fill=WHITE)
+            d.line((box[2], max(TOP + 1, box[1]), box[2], min(54, box[3])), fill=WHITE)
+    for sx, sy in ((-1, -1), (1, -1), (-1, 1), (1, 1)):
+        d.line((cx + sx * 4, cy + sy * 2, cx + sx * 74, cy + sy * 28), fill=WHITE)
+    # Chevrons from DB_DS_Kapuce pulse on both sides.
+    phase = (i // 2) % 4
+    for n in range(3):
+        if n <= phase:
+            ox = 6 + n * 6
+            d.line((ox + 4, 27, ox, 31, ox + 4, 35), fill=WHITE)
+            d.line((W - 1 - ox - 4, 27, W - 1 - ox, 31, W - 1 - ox - 4, 35), fill=WHITE)
+    d.rectangle((cx - 3, cy - 2, cx + 3, cy + 2), fill=BLACK)
+    d.ellipse((cx - 2, cy - 2, cx + 2, cy + 2), outline=WHITE)
+    if i % 4 < 2:
+        im.putpixel((cx, cy), WHITE)
     return im
+
 
 def cube(i):
-    im=Image.new("1",(W,H),255); d=ImageDraw.Draw(im)
-    a=i*math.tau/FRAMES
-    verts=[]
-    for z in (-1,1):
-        for y in (-1,1):
-            for x in (-1,1):
-                X=x*math.cos(a)-z*math.sin(a)
-                Z=x*math.sin(a)+z*math.cos(a)
-                Y=y*math.cos(a*0.7)-Z*math.sin(a*0.7)
-                ZZ=y*math.sin(a*0.7)+Z*math.cos(a*0.7)+4.2
-                verts.append(project(X*0.9,Y*0.9,ZZ,i))
-    edges=[(0,1),(0,2),(0,4),(1,3),(1,5),(2,3),(2,6),(3,7),(4,5),(4,6),(5,7),(6,7)]
-    for a0,b0 in edges:d.line((verts[a0],verts[b0]),fill=0,width=2)
-    d.ellipse((59,27,69,37),outline=0)
+    """A mast streams data into a rotating wireframe cube."""
+    im, d = blank()
+    a = i * (math.tau / 4) / FRAMES               # a quarter turn; a cube repeats after it
+    tilt = 0.5
+    pts = []
+    for x in (-1, 1):
+        for y in (-1, 1):
+            for z in (-1, 1):
+                X = x * math.cos(a) + z * math.sin(a)
+                Z = -x * math.sin(a) + z * math.cos(a)
+                Y = y * math.cos(tilt) - Z * math.sin(tilt)
+                Z = y * math.sin(tilt) + Z * math.cos(tilt) + 4.0
+                pts.append((X, Y, Z))
+    cx, cy = 76, 30
+    proj = [(cx + p[0] * 52 / p[2], cy + p[1] * 52 / p[2]) for p in pts]
+    edges = [(0, 1), (0, 2), (0, 4), (1, 3), (1, 5), (2, 3), (2, 6), (3, 7), (4, 5), (4, 6), (5, 7), (6, 7)]
+    far = max(range(8), key=lambda k: pts[k][2])
+    for e in edges:
+        (x0, y0), (x1, y1) = proj[e[0]], proj[e[1]]
+        if far in e:      # hidden edges are dotted
+            steps = int(max(abs(x1 - x0), abs(y1 - y0)))
+            for s in range(0, steps + 1, 2):
+                im.putpixel((round(x0 + (x1 - x0) * s / steps), round(y0 + (y1 - y0) * s / steps)), WHITE)
+        else:
+            d.line((x0, y0, x1, y1), fill=WHITE)
+    for k in range(8):
+        if k != far:
+            x, y = proj[k]
+            d.rectangle((round(x) - 1, round(y) - 1, round(x) + 1, round(y) + 1), fill=WHITE)
+    # A mast on the left streams bits into the cube.
+    d.line((14, 50, 14, 24), fill=WHITE)
+    d.line((10, 50, 14, 40, 18, 50), fill=WHITE)
+    d.rectangle((13, 22, 15, 24), fill=WHITE)
+    for n in range(1, 3):
+        if (i // 2 + n) % 2:
+            r = 3 + n * 3
+            d.arc((14 - r, 23 - r, 14 + r, 23 + r), -50, 50, fill=WHITE)
+    for n in range(4):
+        t = ((n + i / 4) % 4) / 4
+        x = round(26 + t * 30)
+        y = round(26 + t * 3)
+        d.rectangle((x, y, x + 1, y + 1), fill=WHITE)
     return im
+
 
 def planet(i):
-    im=Image.new("1",(W,H),255); d=ImageDraw.Draw(im)
-    a=i*math.tau/FRAMES
-    mx=64+46*math.cos(a); my=39+11*math.sin(a)
-    behind=math.sin(a)<0
-    def moon():
-        d.ellipse((round(mx-4),round(my-4),round(mx+4),round(my+4)),fill=0)
-        d.ellipse((round(mx-2),round(my-2),round(mx+2),round(my+2)),fill=1)
-    if behind:
-        moon()
-    # Back half of the orbit, then the planet disc hides whatever is behind it.
-    d.arc((18,28,110,50),180,360,fill=0)
-    d.ellipse((43,18,85,60),fill=1,outline=0,width=2)
-    d.arc((45,20,83,58),190,350,fill=0,width=2)
-    d.arc((18,28,110,50),0,180,fill=0)
-    if not behind:
-        moon()
-    for x,y in [(13,17),(108,16),(18,58),(111,58),(30,22),(98,61)]:
-        d.point((x,y),fill=0)
+    """A ringed planet with a satellite answering a ground dish."""
+    im, d = blank()
+    a = i * math.tau / FRAMES
+    for k, (x, y) in enumerate(((60, 16), (75, 44), (121, 18), (117, 50), (66, 30), (126, 36))):
+        if (k + i) % 6:
+            im.putpixel((x, y), WHITE)
+    cx, cy, r = 96, 33, 12
+    tilt = 0.3
+
+    def ring_xy(t, rad):
+        return cx + rad * math.cos(t), cy + rad * math.sin(t) * tilt - rad * math.cos(t) * 0.1
+
+    def ring(front):
+        for rad in (18, 21):
+            pts = [ring_xy(math.pi * s / 90 + (0 if front else math.pi), rad) for s in range(91)]
+            d.line(pts, fill=WHITE)
+
+    sx, sy = ring_xy(a + math.pi, 26)
+    sat_front = math.sin(a + math.pi) > 0
+
+    def satellite():
+        x, y = round(sx), round(sy)
+        d.rectangle((x - 1, y - 1, x + 1, y + 1), fill=WHITE)
+        d.line((x - 4, y, x - 2, y), fill=WHITE)
+        d.line((x + 2, y, x + 4, y), fill=WHITE)
+
+    if not sat_front:
+        satellite()
+    ring(front=False)
+    for y in range(cy - r, cy + r + 1):
+        for x in range(cx - r, cx + r + 1):
+            nx, ny = (x - cx) / r, (y - cy) / r
+            q = 1 - nx * nx - ny * ny
+            if q < 0:
+                continue
+            nz = math.sqrt(q)
+            lon = math.atan2(nx, nz) + a
+            shade = max(0.0, -0.55 * nx - 0.45 * ny + 0.7 * nz)
+            band = 0.6 + 0.4 * math.sin(3 * lon + 2 * ny)
+            im.putpixel((x, y), WHITE if lit(x, y, shade * band * 1.2) else BLACK)
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=WHITE)
+    ring(front=True)
+    if sat_front:
+        satellite()
+    # A ground dish sends arcs toward the planet.
+    d.line((6, 52, 40, 52), fill=WHITE)
+    d.line((18, 52, 22, 44, 26, 52), fill=WHITE)
+    d.chord((10, 30, 34, 54), 200, 340, outline=WHITE)
+    d.line((22, 44, 30, 34), fill=WHITE)
+    d.rectangle((29, 33, 31, 35), fill=WHITE)
+    for n in range(3):
+        rr = 4 + ((i * 2 + n * 6) % 18)
+        d.arc((30 - rr, 34 - rr, 30 + rr, 34 + rr), -60, 0, fill=WHITE)
     return im
 
+
 def city(i):
-    im=Image.new("1",(W,H),255); d=ImageDraw.Draw(im)
-    shift=(i*5)%24
-    # Deep parallax skyline, moving toward the viewer.
-    for layer,(base,step) in enumerate(((40,19),(48,15),(57,12))):
-        for n in range(-1,11):
-            x=n*step-(shift*(layer+1)//3)
-            height=8+((n*7+layer*11)%18)
-            d.rectangle((x,base-height,x+step-3,base),outline=0)
-            for wy in range(base-height+3,base-2,5):
-                for wx in range(x+3,x+step-4,5):
-                    if (wx+wy+i)%3:d.point((wx,wy),fill=0)
-    # Camera dolly: converging road markings.
-    d.polygon([(49,40),(79,40),(127,63),(0,63)],outline=0)
-    d.line((64,41,64,63),fill=0)
-    for n in range(4):
-        y=43+n*6
-        half=1+n*2
-        d.line((64-half,y,64+half,y),fill=0)
+    """The night city slides past a rooftop antenna."""
+    im, d = blank()
+    d.ellipse((108, 15, 117, 24), fill=WHITE)
+    d.ellipse((105, 13, 114, 22), fill=BLACK)
+    horizon = 52
+
+    def row(period, seed, lo, hi, solid):
+        tile = Image.new("1", (period, H), BLACK)
+        mask = Image.new("1", (period, H), 0)
+        td, md = ImageDraw.Draw(tile), ImageDraw.Draw(mask)
+        x, n = 0, 0
+        while x < period:
+            k = (n * 7 + seed) % 13
+            w = min(9 + (k % 3) * 4, period - x)
+            top = horizon - (lo + (k * 5) % (hi - lo))
+            md.rectangle((x, top, x + w - 2, horizon), fill=255)
+            if solid:
+                td.rectangle((x, top, x + w - 2, horizon), outline=WHITE)
+                for wy in range(top + 3, horizon - 2, 4):
+                    for wx in range(x + 2, x + w - 3, 3):
+                        if (wx * 13 + wy * 7 + n) % 5 < 2:
+                            td.point((wx, wy), fill=WHITE)
+                if k % 4 == 0:
+                    td.line((x + 2, top - 4, x + 2, top), fill=WHITE)
+            else:
+                for yy in range(top, horizon + 1):
+                    for xx in range(x, x + w - 1):
+                        if lit(xx, yy, 0.19):
+                            td.point((xx, yy), fill=WHITE)
+            x += w
+            n += 1
+        return tile, mask
+
+    far, far_mask = row(64, 3, 16, 30, False)
+    for ox in range(-((i * 4) % 64), W, 64):
+        im.paste(far, (ox, 0), far_mask)
+    near, near_mask = row(128, 2, 6, 19, True)
+    for ox in (-((i * 8) % 128), 128 - ((i * 8) % 128)):
+        im.paste(near, (ox, 0), near_mask)
+    # A blinking antenna on the nearest roof.
+    d.line((92, 54, 92, 36), fill=WHITE)
+    d.line((88, 54, 92, 46, 96, 54), fill=WHITE)
+    d.line((89, 40, 95, 40), fill=WHITE)
+    if i % 4 < 2:
+        d.rectangle((91, 34, 93, 36), fill=WHITE)
+        d.arc((86, 29, 98, 41), -60, 60, fill=WHITE)
     return im
+
 
 def car(i):
     im=Image.new("1",(W,H),255); d=ImageDraw.Draw(im)
