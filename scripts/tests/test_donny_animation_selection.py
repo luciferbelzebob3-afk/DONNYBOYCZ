@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 MANAGER = ROOT / "applications/services/desktop/animations/animation_manager.c"
 MANIFEST = ROOT / "assets/dolphin/external/manifest.txt"
+LEVELUP = {"Levelup1_128x64", "Levelup2_128x64"}
 
 
 class DonnyAnimationSelectionTest(unittest.TestCase):
@@ -22,6 +23,7 @@ class DonnyAnimationSelectionTest(unittest.TestCase):
         for prefix, length in prefixes:
             self.assertEqual(len(prefix), int(length))
         names = re.findall(r"^Name: ([^\r\n]+)$", MANIFEST.read_text(encoding="utf-8"), re.M)
+        names = [name for name in names if name not in LEVELUP]
         self.assertEqual(len(names), 15)
         self.assertEqual(len(set(names)), 15)
         for name in names:
@@ -33,6 +35,9 @@ class DonnyAnimationSelectionTest(unittest.TestCase):
         names = set(re.findall(r"^Name: ([^\r\n]+)$", MANIFEST.read_text(), re.M))
         folders = {p.name for p in MANIFEST.parent.iterdir() if p.is_dir()}
         self.assertEqual(folders, names)
+        # Level-up scenes are packed through the manifest but played by name, outside the rotation.
+        self.assertLessEqual(LEVELUP, folders)
+        folders -= LEVELUP
         self.assertTrue(all(name.startswith('DB_') for name in folders))
 
     def test_default_frames_and_fallback_exist(self):
