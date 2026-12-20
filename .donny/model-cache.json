@@ -1,0 +1,42 @@
+{
+  "aed3ffc45e44f743ee17a4b3524dc431b1a6084ff94b6c664de7e1c0296f06d9": {
+    "items": [
+      {
+        "change": "Slou\u010den\u00ed v\u011btve 'dev' do vyd\u00e1n\u00ed"
+      },
+      {
+        "change": "Zm\u011bna: uzn\u00e1n\u00ed v\u00fdkonu marco8154 pro opravy KeeLoq a BinRAW [ci skip]"
+      },
+      {
+        "change": "Zv\u00fd\u0161en\u00ed tagu aplikac\u00ed"
+      },
+      {
+        "change": "NFC: Oprava odpov\u011bd\u00ed emulace ISO14443-A p\u0159es 117 bajt\u016f a p\u00e1d p\u0159i \u010dten\u00ed 64 str\u00e1nek FAST_READ (#1313)"
+      },
+      {
+        "change": "NFC: Vybr\u00e1n\u00ed kl\u00ed\u010de AES AUTHENTICATE pro MIFARE Ultralight podle \u010d\u00edsla kl\u00ed\u010de (#1310)"
+      },
+      {
+        "change": "NFC: Udr\u017eov\u00e1n\u00ed emulace ISO14443-3A v zastaven\u00e9m stavu po HLTA dokud nen\u00ed WUPA (#1309)"
+      },
+      {
+        "change": "NFC: Oprava zastaven\u00ed emulace po DESELECT, AUTHENTICATE Ultralight a ztr\u00e1t\u011b pole (#1304)"
+      },
+      {
+        "change": "Odstran\u011bn\u00ed podmodul\u016f"
+      },
+      {
+        "change": "Nastaven\u00ed aktualizace podmodul\u016f"
+      },
+      {
+        "change": " Oprava aktualizace podmodul\u016f"
+      },
+      {
+        "change": "Slou\u010den\u00ed v\u011btve 'dev' do vyd\u00e1n\u00ed"
+      },
+      {
+        "change": "Slou\u010den\u00ed v\u011btve 'dev' do vyd\u00e1n\u00ed"
+      }
+    ]
+  }
+}
