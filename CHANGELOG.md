@@ -1,6 +1,6 @@
 ## Main changes
 - Current API: 88.39
-- Apps: Build tag (**19dec2026**) - **Check out more Apps updates and fixes by following** [this link](https://github.com/xMasterX/all-the-plugins/commits/dev)
+- Apps: Build tag (**19dec2026p2**) - **Check out more Apps updates and fixes by following** [this link](https://github.com/xMasterX/all-the-plugins/commits/dev)
 - GUI: Add reusable `WheelInput` big-digit numeric picker module to firmware API
 - SubGHz: Add manual frequency entry in Read Config (Debug) and frequency/modulation editing in Signal Settings
 - SubGHz: Add **PPA** protocol with Add Manually support (56-bit dynamic)
@@ -47,6 +47,16 @@
 - HID: **Mouse Jiggler can stop itself after 15 min to 12 h, with the time left on screen** (Up/Down while stopped; Off by default) (by @kwaadrat & @mishamyte | PR #1283)
 - NFC: **Fix MIFARE Classic emulation failing IronLogic readers with OTP 1 on and ZERO off** (by @mishamyte | PR #1298)
 - NFC: **Fix MIFARE Ultralight and NTAG emulation still answering REQA after a reader halts it; only WUPA wakes it, as on a real card** (by @mishamyte | PR #1299 | Fixes #1275)
+- NFC: **Fix ISO14443-4A, DESFire, NTAG 4xx, MIFARE Plus and Type 4 Tag emulation still answering REQA after a reader halts or deselects it; only WUPA wakes it** (by @mishamyte | PR #1304 | Fixes #1300)
+- NFC: **Fix a crash when a reader sends AUTHENTICATE with a non-zero argument to an emulated MIFARE Ultralight or NTAG** (by @mishamyte | PR #1304 | Fixes #1302)
+- NFC: **MIFARE Ultralight C and AES emulation now NAK an AUTHENTICATE with the wrong key, as a real card does** (by @mishamyte | PR #1304 | Fixes #1303)
+- NFC: **ISO14443-A and FeliCa emulation no longer miss a field drop during a reply, which kept the card's session into the next field** (by @mishamyte | PR #1304 | Fixes #1301)
+- NFC: **Emulation ignores a reader frame it failed to read instead of handling the previous frame again** (by @mishamyte | PR #1304 | Fixes #1278)
+- NFC: **Fix ISO14443-3A emulation still answering REQA after a reader halts it; only WUPA wakes it** (by @mishamyte | PR #1309 | Fixes #1305)
+- NFC: **MIFARE Ultralight AES emulation picks the AUTHENTICATE key by its key number instead of always using DataProtKey**; OriginalityKey always fails, as no dump holds it (by @mishamyte | PR #1310 | Fixes #1306)
+- NFC: **Fix ISO14443-A emulation treating a reply over ~117 bytes as a failed TX, which left it out of Emu Trace** (by @mishamyte | PR #1313 | Fixes #1307)
+- NFC: **Fix a 64-page FAST_READ crashing NTAG215/216 and NTAG I2C emulation** (by @mishamyte | PR #1313 | Fixes #1312)
+- SubGHz: Fix KeeLoq showing a wrong or empty manufacturer name after a KeeLoq key was freed (by @marco8154 | PR #1291)
 ## Other changes
 - NFC: **RPC exit answers once emulation has saved its files (the shadow and .mfc_emulation.log), so a companion app can read them right after** (by @mishamyte | PR #1285)
 - OFW: NFC: emit genuine-NXP CL1 SAK `0x24` for 7-byte UID DESFire tag emulation
@@ -55,6 +65,7 @@
 - OFW: FuriHal: RTC: keep the running second on boot instead of resetting it
 - OFW: FatFs: store `seconds / 2` in `get_fattime()` to fix SD card file modification timestamps
 - OFW: LFRFID: add `PyramidExt` protocol for non-26-bit Pyramid cards
+- OFW: SubGHz: reject BinRAW signals that do not fit the upload buffer instead of crashing
 <br><br>
 
 ----
