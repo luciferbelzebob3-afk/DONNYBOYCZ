@@ -1,36 +1,36 @@
 <div align="center">
 
-# ☠ DONNY BOY 1.0.7
+# ☠ DONNY BOY 1.0.8
 <!-- GALERIE:ZACATEK -->
 ### DARK SIGNAL
 
 | Kapuce | Noční vysílač | Radar | DONNY BOY |
 | :---: | :---: | :---: | :---: |
-| <img src="site/assets/1.0.7/kapuce.gif" alt="Kapuce" width="256"> | <img src="site/assets/1.0.7/nocni-vysilac.gif" alt="Noční vysílač" width="256"> | <img src="site/assets/1.0.7/radar.gif" alt="Radar" width="256"> | <img src="site/assets/1.0.7/donny-boy.gif" alt="DONNY BOY" width="256"> |
+| <img src="site/assets/1.0.8/kapuce.gif" alt="Kapuce" width="256"> | <img src="site/assets/1.0.8/nocni-vysilac.gif" alt="Noční vysílač" width="256"> | <img src="site/assets/1.0.8/radar.gif" alt="Radar" width="256"> | <img src="site/assets/1.0.8/donny-boy.gif" alt="DONNY BOY" width="256"> |
 
 ### Kluk v kapuci
 
 | Dech a pohled | Matrix | Kluk ve stínu | Prostorová kapuce |
 | :---: | :---: | :---: | :---: |
-| <img src="site/assets/1.0.7/dech-a-pohled.gif" alt="Dech a pohled" width="256"> | <img src="site/assets/1.0.7/matrix.gif" alt="Matrix" width="256"> | <img src="site/assets/1.0.7/kluk-ve-stinu.gif" alt="Kluk ve stínu" width="256"> | <img src="site/assets/1.0.7/prostorova-kapuce.gif" alt="Prostorová kapuce" width="256"> |
+| <img src="site/assets/1.0.8/dech-a-pohled.gif" alt="Dech a pohled" width="256"> | <img src="site/assets/1.0.8/matrix.gif" alt="Matrix" width="256"> | <img src="site/assets/1.0.8/kluk-ve-stinu.gif" alt="Kluk ve stínu" width="256"> | <img src="site/assets/1.0.8/prostorova-kapuce.gif" alt="Prostorová kapuce" width="256"> |
 
 ### Automobilové scény
 
 | Noční auto | Přístrojová deska | Noční jízda |
 | :---: | :---: | :---: |
-| <img src="site/assets/1.0.7/nocni-auto.gif" alt="Noční auto" width="256"> | <img src="site/assets/1.0.7/pristrojova-deska.gif" alt="Přístrojová deska" width="256"> | <img src="site/assets/1.0.7/nocni-jizda.gif" alt="Noční jízda" width="256"> |
+| <img src="site/assets/1.0.8/nocni-auto.gif" alt="Noční auto" width="256"> | <img src="site/assets/1.0.8/pristrojova-deska.gif" alt="Přístrojová deska" width="256"> | <img src="site/assets/1.0.8/nocni-jizda.gif" alt="Noční jízda" width="256"> |
 
 ### Filmové scény
 
 | Tunel | Kostka | Planeta | Město |
 | :---: | :---: | :---: | :---: |
-| <img src="site/assets/1.0.7/tunel.gif" alt="Tunel" width="256"> | <img src="site/assets/1.0.7/kostka.gif" alt="Kostka" width="256"> | <img src="site/assets/1.0.7/planeta.gif" alt="Planeta" width="256"> | <img src="site/assets/1.0.7/mesto.gif" alt="Město" width="256"> |
+| <img src="site/assets/1.0.8/tunel.gif" alt="Tunel" width="256"> | <img src="site/assets/1.0.8/kostka.gif" alt="Kostka" width="256"> | <img src="site/assets/1.0.8/planeta.gif" alt="Planeta" width="256"> | <img src="site/assets/1.0.8/mesto.gif" alt="Město" width="256"> |
 
 <!-- GALERIE:KONEC -->
 
-GIFy vycházejí ze snímků přímo z vydání 1.0.7. Barvy simulují podsvícení displeje. Pro animace na microSD použij aktualizační balíček `.tgz`.
+GIFy vycházejí ze snímků přímo z vydání 1.0.8. Barvy simulují podsvícení displeje. Pro animace na microSD použij aktualizační balíček `.tgz`.
 
-[Instalace a přehled animací](documentation/DonnyAnimations.md) · [Vydání DONNY BOY 1.0.7](https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/tag/v1.0.7)
+[Instalace a přehled animací](documentation/DonnyAnimations.md) · [Vydání DONNY BOY 1.0.8](https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/tag/v1.0.8)
 
 ## Hlavní cíle
 
@@ -44,7 +44,7 @@ GIFy vycházejí ze snímků přímo z vydání 1.0.7. Barvy simulují podsvíce
 
 ### Nejjednodušší cesta
 
-➡️ **[Otevřít stránku vydání a stáhnout dostupné soubory](https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/tag/v1.0.7)**
+➡️ **[Otevřít stránku vydání a stáhnout dostupné soubory](https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/tag/v1.0.8)**
 
 V části **Soubory ke stažení** vyber soubor firmwaru nebo balíček sestavení. Pokud chceš pouze zdrojové kódy, použij tlačítko **Code → Download ZIP** nebo si repozitář naklonuj.
 
@@ -52,7 +52,7 @@ V části **Soubory ke stažení** vyber soubor firmwaru nebo balíček sestaven
 
 ## Zachované funkce z dřívějších verzí
 
-Aktuální základ: **Unleashed dev@3f3cedba z 19. 12. 2026.** Funkce přidané ve verzi 1.0.5 zůstávají součástí firmwaru.
+Aktuální základ: **Unleashed unlshd-098 z 19. 12. 2026.** Funkce přidané ve verzi 1.0.5 zůstávají součástí firmwaru.
 
 ### Protokoly převzaté ve verzi 1.0.5
 
@@ -77,7 +77,7 @@ Aktuální základ: **Unleashed dev@3f3cedba z 19. 12. 2026.** Funkce přidané 
 
 **Ověření vydání:** kompilace, metadata a instalační balíčky byly ověřené automaticky; fyzický test této verze zatím neproběhl. Historické fyzické ověření se týkalo 1.0.1.
 
-**[Otevřít vydání 1.0.7](https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/tag/v1.0.7)** · [Úplné poznámky k verzi](documentation/Release-1.0.7.md)
+**[Otevřít vydání 1.0.8](https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/tag/v1.0.8)** · [Úplné poznámky k verzi](documentation/Release-1.0.8.md)
 
 ## Instalace
 
@@ -90,7 +90,7 @@ Aktuální základ: **Unleashed dev@3f3cedba z 19. 12. 2026.** Funkce přidané 
 Užitečné odkazy:
 - [Oficiální dokumentace Flipper Zero](https://docs.flipper.net/)
 - [Návod k instalaci v projektu Unleashed](https://github.com/DarkFlippers/unleashed-firmware/blob/dev/documentation/HowToInstall.md)
-- [Vydání tohoto forku](https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/tag/v1.0.7)
+- [Vydání tohoto forku](https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/tag/v1.0.8)
 
 Pokud si nejsi jistý, který soubor vybrat, neinstaluj ho naslepo. Nejprve otevři issue a uveď model zařízení, název souboru a postup, který chceš použít.
 
@@ -106,7 +106,7 @@ Při překladu dodržujeme několik pravidel:
 - Nepřidávat diakritiku do textů určených pro firmware, pokud by mohla způsobit problém se zobrazením.
 - Po změně textů kontrolovat kompilaci, protože i zdánlivě drobná změna může odhalit chybu v kódu.
 
-Překlad se vyvíjí postupně. **Vydání 1.0.7 neznamená, že je každá obrazovka firmwaru již kompletně přeložená.** Pokud narazíš na anglický text v uživatelském rozhraní, můžeš ho nahlásit v [hlášení problémů](https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/issues) včetně názvu nabídky nebo aplikace.
+Překlad se vyvíjí postupně. **Vydání 1.0.8 neznamená, že je každá obrazovka firmwaru již kompletně přeložená.** Pokud narazíš na anglický text v uživatelském rozhraní, můžeš ho nahlásit v [hlášení problémů](https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/issues) včetně názvu nabídky nebo aplikace.
 
 ## Funkce a možnosti
 
@@ -131,21 +131,21 @@ Ne všechny funkce vyžadují nebo podporují externí příslušenství. Před 
 - Používání vestavěných aplikací a kompatibilních doplňků.
 - Možnost sledovat změny zdrojového kódu a sestavovat vlastní varianty.
 
-Tento seznam popisuje oblasti funkcí základního projektu, nikoli záruku, že každá jednotlivá funkce byla samostatně otestována v DONNY BOY 1.0.7.
+Tento seznam popisuje oblasti funkcí základního projektu, nikoli záruku, že každá jednotlivá funkce byla samostatně otestována v DONNY BOY 1.0.8.
 
 ## Stav projektu a sestavení
 
 | Položka | Stav |
 |---|---|
 | Projekt | DONNY BOY |
-| Verze sestavení | 1.0.7 |
+| Verze sestavení | 1.0.8 |
 | Cílové zařízení | Flipper Zero |
 | Větev vývoje | `dev` |
 | Fyzický test aktuální verze | Zatím neproveden; starší 1.0.1 byla fyzicky otestována |
-| Sestavení 1.0.7 | Úspěšné; vydání je zveřejněné |
+| Sestavení 1.0.8 | Úspěšné; vydání je zveřejněné |
 | Automatická kompilace a kontroly | Spouštění podle nastavení pracovního postupu |
 | Automatické nasazení webu | Povoleno |
-| Zdrojový commit sestavení | `636c0dfa3ac9bc678cd1c9a5609b151cf31d95ad` |
+| Zdrojový commit sestavení | `07b1bbfd0b9be49c42f13cc59872af6f930c4528` |
 | Stav českého překladu | Průběžně rozpracovaný |
 | Distribuce | GitHub Releases |
 
@@ -163,7 +163,7 @@ Tyto odkazy slouží jako záznam dřívějších běhů. Stav současných prac
 - Nepřerušuj aktualizaci a neodpojuj zařízení v průběhu zápisu.
 
 ### V menu zůstává angličtina
-Překlad není ve verzi 1.0.7 kompletní. Otevři issue a připoj přesný text, název aplikace a cestu v menu, kde se zobrazuje.
+Překlad není ve verzi 1.0.8 kompletní. Otevři issue a připoj přesný text, název aplikace a cestu v menu, kde se zobrazuje.
 
 ### Kompilace selže
 1. Otevři kartu **Actions** a vyber neúspěšný běh.
@@ -208,11 +208,11 @@ Tento fork je nezávislý komunitní projekt. Ochranné známky a názvy přísl
 
 <div align="center">
 
-**DONNY BOY 1.0.7 — DARK SIGNAL pro Flipper Zero.**
+**DONNY BOY 1.0.8 — DARK SIGNAL pro Flipper Zero.**
 
 `ZŮSTAŇ ZVĚDAVÝ · TESTUJ ODPOVĚDNĚ · PODPORUJ OTEVŘENÝ KÓD`
 
-[⬇ Stáhnout vydání](https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/tag/v1.0.7) ·
+[⬇ Stáhnout vydání](https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/releases/tag/v1.0.8) ·
 [Prohlédnout zdrojový kód](https://github.com/luciferbelzebob3-afk/DONNYBOYCZ) ·
 [Nahlásit chybu](https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/issues)
 
