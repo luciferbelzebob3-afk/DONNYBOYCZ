@@ -658,6 +658,9 @@ def web():
         metadata['theme'] = p['theme']
         metadata['theme_in_firmware'] = True
     save('site/release.json', metadata)
+    # README and web point at site/assets/<version>/*.gif; render them for every release,
+    # automatic ones included, so the gallery never links to files that do not exist.
+    run(sys.executable, 'scripts/donny_site_gallery.py', v)
     # Explicit template slots keep historical release references intact.
     for template, destination in [('README.md.in', 'README.md'), ('index.html.in', 'site/index.html')]:
         text = (ROOT / 'templates' / template).read_text()
@@ -673,7 +676,7 @@ def web():
         Path(destination).write_text(text)
     run(sys.executable, '.github/scripts/bump_issue_template_version.py', 'v' + v)
     sha = commit(f'Aktualizovat web a odkazy pro DONNY BOY CZ {v}',
-                 ['README.md', 'site', '.github/ISSUE_TEMPLATE/01_bug_report.yml'])
+                 ['README.md', 'site', '.donny/templates', '.github/ISSUE_TEMPLATE/01_bug_report.yml'])
     git('push', 'origin', 'HEAD:refs/heads/dev')
     output(sha=sha, version=v)
 
