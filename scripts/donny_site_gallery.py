@@ -116,10 +116,10 @@ def main(version):
             f'<figure><img src="assets/{{{{VERSION}}}}/{slug}.gif" width="384" height="192" '
             f'alt="Animace plochy {text}" loading="lazy" decoding="async"><figcaption>{text}</figcaption></figure>\n'
             for _, slug, text in items) + '</div>\n')
-        markdown.append(f'### {title}\n\n| ' + ' | '.join(t for _, _, t in items) + ' |\n| '
-                        + ' | '.join(':---:' for _ in items) + ' |\n| ' + ' | '.join(
-            f'<img src="site/assets/{{{{VERSION}}}}/{slug}.gif" alt="{text}" width="256">'
-            for _, slug, text in items) + ' |\n\n')
+        # Inline images wrap on narrow screens; a Markdown table would scroll sideways.
+        markdown.append(f'<p><b>{title}</b><br>\n' + ''.join(
+            f'<img src="site/assets/{{{{VERSION}}}}/{slug}.gif" alt="{text}" title="{text}" width="180">\n'
+            for _, slug, text in items) + '</p>\n\n')
     replace_block(TEMPLATES / 'index.html.in', ''.join(html))
     replace_block(TEMPLATES / 'README.md.in', ''.join(markdown))
     print(f'Galerie {version}: {len(names)} animaci ve {len(groups)} skupinach.')
