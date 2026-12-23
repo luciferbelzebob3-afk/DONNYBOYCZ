@@ -1,11 +1,9 @@
 {
-  "upstream_sha": "3f3cedbaf9e3f1c562cd81d82c5537f0698f812e",
-  "new": 473,
-  "translated": 473,
+  "upstream_sha": "61c2ebf14d177128529fa8a1721f0302863a965e",
+  "new": 0,
+  "translated": 0,
   "reused": 0,
-  "technical": 0,
+  "technical": 1,
   "ambiguous": 0,
-  "errors": 0,
-  "manual_review": true,
-  "summary": "Ručně přeloženo 473 textových výskytů v nových a změněných obrazovkách (350 z aktualizace k 29. 11. a 123 z aktualizace k 19. 12.); dřívější české překlady zůstávají zachované. Texty jsou bez diakritiky a jejich šířka je změřená podle písem displeje. Nejde o nové úplné posouzení všech starších textů firmwaru."
+  "errors": 0
 }
