@@ -1,6 +1,6 @@
 App(
     appid="main_menu_settings",
-    name="Main Menu",
+    name="Hlavni Menu",
     apptype=FlipperAppType.EXTSETTINGS,
     entry_point="main_menu_settings_app",
     requires=[
