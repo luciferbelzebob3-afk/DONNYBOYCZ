@@ -29,7 +29,7 @@
 #define LOADER_MENU_CONFIG_END       "!end"
 
 /** Opens the settings list; it can be moved but not hidden, or the layout could never be undone */
-#define LOADER_MENU_CONFIG_SETTINGS_NAME "Settings"
+#define LOADER_MENU_CONFIG_SETTINGS_NAME "Nastaveni"
 
 /** Most .faps the menu holds besides the built-ins */
 #define LOADER_MENU_CONFIG_MAX_PINNED (30U)
