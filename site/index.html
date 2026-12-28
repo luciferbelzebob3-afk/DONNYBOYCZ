@@ -81,6 +81,10 @@ table th,table td{padding:10px;border-bottom:1px solid var(--line);vertical-alig
 .android-app .app-download{background:#ff9700;border-color:#ff9700;color:#08090b}
 .android-app .secondary{border-color:#5a4328;background:#111013;color:#ffae47}
 .android-app .app-notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.android-app .app-catalog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.android-app .app-catalog div{padding:16px;border:1px solid #624020;background:#161109;min-width:0}
+.android-app .app-catalog strong{display:block;color:#ff9700;font-size:clamp(1.8rem,6vw,2.6rem);line-height:1.1}
+.android-app .app-catalog span{color:#eef0f4}
 .android-app h3{font-size:1rem;color:#eef0f4;margin:0 0 8px}
 .android-app ul{padding-left:20px;margin:0}
 .android-app .app-note{padding:16px;border:1px solid #30343d;background:#101216;min-width:0}
@@ -106,25 +110,30 @@ table th,table td{padding:10px;border-bottom:1px solid var(--line);vertical-alig
 <section class="android-app" id="android" aria-labelledby="android-title">
 <div class="app-intro">
 <img class="app-icon" src="https://raw.githubusercontent.com/luciferbelzebob3-afk/DONNYBOYCZAPK/e77ea17261c99d4e6a402468ac5286d3b215ee1d/assets/img/donnyboy_icon.png" width="1254" height="1254" alt="Ikona DonnyBoy: kluk v kapuci s tenkou černou konturou" loading="lazy" decoding="async">
-<div><span class="tag">ANDROID APLIKACE · 1.0.2 · NQLSH</span>
+<div><span class="tag">ANDROID APLIKACE · 1.0.4 · NQLSH</span>
 <h2 id="android-title">DonnyBoy pro Android</h2>
 <p>Flipper, soubory a aktualizace na jednom místě. Aplikace se otevře rovnou na panelu instalace a aktualizace DONNY BOY CZ. Nový vzhled má černý podklad, stříbrný text a oranžové detaily.</p></div>
 </div>
 <div class="actions">
-<a class="btn app-download" href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/releases/download/v1.0.2/DonnyBoy-1.0.2.apk">⬇ STÁHNOUT APK 1.0.2</a>
-<a class="btn secondary" href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/releases/tag/v1.0.2">POZNÁMKY K VYDÁNÍ</a>
+<a class="btn app-download" href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/releases/download/v1.0.4/DonnyBoy-1.0.4.apk">⬇ STÁHNOUT APK 1.0.4</a>
+<a class="btn secondary" href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/releases/tag/v1.0.4">POZNÁMKY K VYDÁNÍ</a>
 <a class="btn secondary" href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/tree/dev">ZDROJOVÝ KÓD APLIKACE</a>
 </div>
-<p class="small">Android 10 a novější · APK 106,3 MB · vydáno 2. prosince 2026. Aplikace a firmware mají vlastní číslování verzí.</p>
+<p class="small">Android 10 a novější · APK @SIZE@ MB · vydáno 28. prosince 2026. Aplikace a firmware mají vlastní číslování verzí.</p>
+<div class="app-catalog" aria-label="Katalog aplikací">
+<div><strong id="apps-total">979</strong><span>aplikací v našem katalogu</span></div>
+<div><strong id="apps-czech">434</strong><span>přeloženo do češtiny</span></div>
+</div>
+<p class="small" id="apps-date">Aplikace sestavené pro DONNY BOY CZ, stav k 28. prosinci 2026.</p>
 <div class="app-notes">
-<div class="app-note"><h3>Českej Flipper dostává novej level!</h3><ul><li>Černobílej animovanej DonnyBoy na hlavní obrazovce.</li><li>Vlastní automatickej překlad aplikací: vybereš aplikaci v katalogu, klikneš na instalaci a pokud česká verze ještě není připravená, požadavek putuje na náš překladovej a build server. Ten zpracuje dostupnej zdrojovej kód, přeloží rozhraní do češtiny a sestaví FAP pro DONNY BOY CZ. Po schválení a zveřejnění kompatibilního balíčku ho aplikace stáhne a nainstaluje přímo do připojenýho Flipperu. Měj proto trochu strpení – za jedním kliknutím se může skrývat komplet překlad a kompilace.</li><li>Katalog už není jenom oficiální nabídka Flipperu: přidali jsme několik komunitních katalogů, repozitářů a dalších zdrojů neoficiálních aplikací. Všechno pěkně na jednom místě.</li><li>Aplikace z jinejch firmwarů? Náš build server má pravidla pro portování vybraných aplikací a úpravu jejich zdrojáku pro DONNY BOY CZ. Ne každá aplikace půjde převést, ale cílem je rozšířit nabídku i o původně nekompatibilní kousky.</li><li>Pokud licenci pro českou verzi nelze schválit, aplikace má nabídnout kompatibilní originál, pokud je dostupnej.</li></ul><p class="small">Produkční katalog, nasazení API a celý instalační proces zatím nejsou ověřený. Dodatečný testy byly vynechaný.</p></div>
+<div class="app-note"><h3>Co je nového v 1.0.4</h3><ul><li>Aplikace s českým překladem mají v katalogu přednost před originálem.</li><li>Přeložená aplikace má na své stránce českou vlaječku.</li><li>U nainstalované aplikace bez češtiny si o překlad řekneš volbou „Navrhnout český překlad“.</li><li>Když je firmware aktuální, aplikace to řekne jasně: „Aktuální verze“.</li></ul></div>
 <div class="app-note"><h3>Upozornění na nový firmware</h3>
 <p>Na panelu otevři <strong>ⓘ → Zapnout oznámení</strong> a povol oznámení v Androidu. Aplikace pak na pozadí sleduje nová stabilní vydání DONNY BOY CZ.</p>
 <p>První kontrola uloží současnou verzi; upozorní až na další. Android plánuje kontroly přibližně po 15 minutách a úspora baterie je může odložit. Sledování můžeš ve stejném místě vypnout.</p>
 </div>
 </div>
 <p class="small">APK je podepsané stejným klíčem jako verze 1.0.0, takže ho lze nainstalovat jako aktualizaci. U starého preview s jiným podpisem může Android vyžadovat odinstalování; tím se smažou místní data aplikace. Ověřený je podpis a kontrolní součet. Připojení k fyzickému Flipperu zatím nebylo ověřené.</p>
-<p class="small"><a href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/releases/download/v1.0.2/SHA256SUMS">Kontrolní součet SHA-256</a> · <a href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/issues">Nahlásit chybu aplikace</a></p>
+<p class="small"><a href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/releases/download/v1.0.4/SHA256SUMS">Kontrolní součet SHA-256</a> · <a href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK/issues">Nahlásit chybu aplikace</a></p>
 </section>
 <script>
 (async () => {
@@ -136,7 +145,7 @@ table th,table td{padding:10px;border-bottom:1px solid var(--line);vertical-alig
     const v = r.tag_name.slice(1);
     const base = 'https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK';
     const apk = r.assets.find(a => a.name === 'DonnyBoy-'+v+'.apk' && a.size > 0 && a.browser_download_url === base+'/releases/download/'+r.tag_name+'/'+a.name);
-    if (!apk || v === '1.0.2') return;
+    if (!apk || v === '1.0.4') return;
     const root = document.querySelector('#android');
     root.querySelector('.tag').textContent = 'ANDROID APLIKACE · '+v+' · NQLSH';
     const download = root.querySelector('.app-download');
@@ -151,6 +160,21 @@ table th,table td{padding:10px;border-bottom:1px solid var(--line);vertical-alig
     const checksum = root.querySelector('a[href$="/SHA256SUMS"]');
     if (checksum) checksum.href = base+'/releases/download/'+r.tag_name+'/SHA256SUMS';
   } catch (_) { /* Keep the last published static version. */ }
+})();
+</script>
+<script>
+(async () => {
+  try {
+    const response = await fetch('https://raw.githubusercontent.com/luciferbelzebob3-afk/DONNYBOYCZ-BUILD-SERVER/main/distribution/donny-apps.json');
+    if (!response.ok) return;
+    const index = await response.json();
+    const apps = index.applications;
+    const date = new Date(index.generated_at);
+    if (!Array.isArray(apps) || !apps.length || isNaN(date)) return;
+    document.querySelector('#apps-total').textContent = apps.length;
+    document.querySelector('#apps-czech').textContent = apps.filter(a => a.language === 'cs').length;
+    document.querySelector('#apps-date').textContent = 'Aplikace sestavené pro DONNY BOY CZ, stav k '+date.toLocaleDateString('cs-CZ')+'.';
+  } catch (_) { /* Keep the last published static counts. */ }
 })();
 </script>
 <section class="section" id="novinky-verze"><h2>Novinky DONNY BOY 1.0.8</h2><p>Vydání navazuje na 1.0.6: nový vzhled, nové funkce z Unleashed a další čeština.</p><ul><li><b>Nový Donny Boy v celém systému.</b> Sjednocený maskot na ploše, při emulaci, čtení a vysílání, v pasu s náladami a úrovněmi, v průvodci, U2F, Bluetooth a DFU. Obě animace zvýšení úrovně ukazují Donnyho i poté, co je Unleashed přesunul na SD kartu.</li><li><b>15 animací ve výchozí kolekci.</b> DARK SIGNAL, Kluk v kapuci, tři automobilové scény a nově čtyři filmové scény Tunel, Kostka, Planeta a Město. Vše je přímo v aktualizačním balíčku, bez ručního kopírování.</li><li><b>Aktuální Unleashed.</b> Základ je vývojová větev Unleashed z 19. prosince 2026 (commit 3f3cedba), celkem 148 nových commitů od 1.0.6. Obsah posledního stabilního vydání unlshd-097 je v ní zahrnutý.</li><li><b>Nová aplikace Main Menu.</b> V Nastavení si srovnáš a skryješ položky hlavního menu, připneš do něj vlastní aplikace FAP a vybereš styl menu. Výchozí styl je DARK SIGNAL.</li><li><b>Rychlé nastavení na ploše.</b> Místo zamykacího menu je panel s jasem, hlasitostí, vibracemi, Bluetooth, režimem atrapy, ztlumením, přepnutím pro leváky a skrytým režimem.</li><li><b>NFC.</b> Obnova a vrácení klíče padělané karty MIFARE Ultralight-C, režimy nonce pro emulaci MIFARE Classic (Hard, Weak, Static), záznam emulace do souborů Proxmark3 .trace, spolehlivější emulace pro čtečky IronLogic a DESFire a opravy pádů parserů Opal, Myki, ITSO, NDEF a SmartRider.</li><li><b>Sub-GHz.</b> Ruční zadání libovolné frekvence, lepší podpora CAME TWEE a TWIN, nové protokoly PPA, Nero Radio a Holtek, KeeLoq Pecinin, Rosh a Rossi, procházení přijatých signálů šipkami a 11 KB uvolněné flash paměti bez odebrání funkcí. Mouse Jiggler má časovač automatického vypnutí.</li><li><b>Další aplikace z aktualizace k 29. 11.</b> SIM800 pro GSM modul (hovory, SMS, kontakty, USSD, terminál AT, český návod na 13 stránkách), Sub-GHz RAW Editor 2.0, záložka Telefon v Archivu a výběr rozložení klávesnice v BadUSB příkazem DUCKY_LANG.</li><li><b>Čeština.</b> Ručně přeloženo 473 nových textových výskytů bez diakritiky. Šířka textů je změřená podle písem displeje a kde se doslovný překlad nevešel, je zkrácený se stejným významem. Technické názvy, logy a klíče souborů zůstávají anglicky.</li><li><b>Ověření.</b> Kompilace, metadata, instalační balíčky a všech 15 animací v balíčku jsou ověřené automaticky. Fyzický test této verze na zařízení zatím neproběhl.</li></ul><figure><img src="assets/donny-mascot-preview.png" width="1536" height="400" alt="Donny Boy při emulaci a příjmu, portréty nálad a český průvodce" style="display:block;width:100%;height:auto;image-rendering:pixelated" loading="lazy"></figure><p><a href="https://github.com/luciferbelzebob3-afk/DONNYBOYCZ/blob/dev/documentation/Release-1.0.8.md">Úplné poznámky k vydání a instalace</a></p></section>
