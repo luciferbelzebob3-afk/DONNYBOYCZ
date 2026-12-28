@@ -203,6 +203,50 @@ class LocalizationTests(unittest.TestCase):
             self.assertFalse(result['draft'])
             self.assertEqual(run_mock.call_count,1)
 
+class WebGalleryTests(unittest.TestCase):
+    def test_web_renders_the_release_gallery_before_the_readme(self):
+        """An automatic release must not publish a README that links to missing GIFs."""
+        with tempfile.TemporaryDirectory() as directory:
+            previous = os.getcwd()
+            os.chdir(directory)
+            try:
+                root = Path('.donny')
+                (root / 'templates').mkdir(parents=True)
+                (root / 'templates' / 'README.md.in').write_text('<img src="site/assets/{{VERSION}}/kapuce.gif">\n')
+                (root / 'templates' / 'index.html.in').write_text('VERZE {{VERSION}}\n')
+                Path('site').mkdir()
+                Path('README.md').write_text('old\n')
+                Path('site/index.html').write_text('old\n')
+                pipeline.save(root / 'pending.json', dict(version='1.0.9', upstream_tag='unlshd-099'))
+                calls = []
+
+                def run(*args, **kwargs):
+                    calls.append(args)
+                    if args[1:] == ('scripts/donny_site_gallery.py', '1.0.9'):
+                        Path('site/assets/1.0.9').mkdir(parents=True)
+                        Path('site/assets/1.0.9/kapuce.gif').write_bytes(b'GIF89a')
+                    return None
+
+                def api(path, *args, **kwargs):
+                    if '/releases/tags/' in path:
+                        return dict(draft=False, html_url='release', published_at='now', assets=[])
+                    return dict(object=dict(sha='source'))
+
+                committed = []
+                with patch.object(pipeline, 'ROOT', root), patch.object(pipeline, 'git', return_value='source'), \
+                        patch.object(pipeline, 'api', side_effect=api), patch.object(pipeline, 'run', side_effect=run), \
+                        patch.object(pipeline, 'read', return_value='old\n'), patch.object(pipeline, 'output'), \
+                        patch.object(pipeline, 'commit', side_effect=lambda m, paths: committed.extend(paths) or 'sha'):
+                    pipeline.web()
+                self.assertIn((sys.executable, 'scripts/donny_site_gallery.py', '1.0.9'), calls)
+                gif = Path('README.md').read_text().split('src="')[1].split('"')[0]
+                self.assertTrue(Path(gif).is_file(), gif)
+                self.assertIn('site', committed)
+                self.assertIn('.donny/templates', committed)
+            finally:
+                os.chdir(previous)
+
+
 class PrepareCandidateTests(unittest.TestCase):
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
