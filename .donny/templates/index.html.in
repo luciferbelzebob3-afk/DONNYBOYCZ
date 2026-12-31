@@ -121,10 +121,11 @@ table th,table td{padding:10px;border-bottom:1px solid var(--line);vertical-alig
 </div>
 <p class="small">Android 10 a novější · APK 106,3 MB · vydáno 28. prosince 2026. Aplikace a firmware mají vlastní číslování verzí.</p>
 <div class="app-catalog" aria-label="Katalog aplikací">
-<div><strong id="apps-total">979</strong><span>aplikací v našem katalogu</span></div>
-<div><strong id="apps-czech">434</strong><span>přeloženo do češtiny</span></div>
+<div><strong id="apps-total">997</strong><span>aplikací v našem katalogu</span></div>
+<div><strong id="apps-czech">903</strong><span>přeloženo do češtiny</span></div>
 </div>
-<p class="small" id="apps-date">Aplikace sestavené pro DONNY BOY CZ, stav k 28. prosinci 2026.</p>
+<p class="small" id="apps-date">Aplikace sestavené pro DONNY BOY CZ, stav k 31. prosinci 2026.</p>
+<p class="small">Novinka: do katalogu přibyla čeština u desítek dalších aplikací. Česky je teď přes 900 aplikací z bezmála tisíce, včetně těch, které dřív češtinu neměly.</p>
 <div class="app-notes">
 <div class="app-note"><h3>Co je nového v 1.0.4</h3><ul><li>Aplikace s českým překladem mají v katalogu přednost před originálem.</li><li>Přeložená aplikace má na své stránce českou vlaječku.</li><li>U nainstalované aplikace bez češtiny si o překlad řekneš volbou „Navrhnout český překlad“.</li><li>Když je firmware aktuální, aplikace to řekne jasně: „Aktuální verze“.</li></ul></div>
 <div class="app-note"><h3>Upozornění na nový firmware</h3>
