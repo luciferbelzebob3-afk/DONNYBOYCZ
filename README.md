@@ -32,6 +32,10 @@
 
 > Verze 1.0.8 prošla automatickou kompilací a kontrolami, na skutečném zařízení zatím otestovaná není.
 
+## Katalog aplikací
+
+K firmwaru patří katalog aplikací pro Flipper, který instaluje [Android aplikace DonnyBoy](https://github.com/luciferbelzebob3-afk/DONNYBOYCZAPK). Z bezmála tisíce aplikací je jich přes 900 přeložených do češtiny, včetně těch, které češtinu dřív neměly. Aktuální počty jsou na [webu](https://luciferbelzebob3-afk.github.io/DONNYBOYCZ/). Překládají se jen texty na displeji; chování aplikací se nemění.
+
 ## Animace
 
 <div align="center">
